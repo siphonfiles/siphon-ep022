@@ -1,12 +1,12 @@
 {
- "photo": "assets/commons/pam_bondi_doj_2025.jpg",
- "pre": [1030, 0, 1920, 1280],
- "pw": 760, "px": 520, "feather": 200,
- "focus": [0.5, 0.33],
+ "photo": "assets/commons/john_eisenberg_doj_2026.jpg",
+ "pw": 720, "px": 560, "feather": 200,
+ "focus": [0.5, 0.3],
+ "vignette": [0.48, 0.36, 330, 150],
  "side": "left",
- "dark": [700, 420],
+ "dark": [700, 430],
  "maxw": 600,
  "y": 70,
- "bright": 1.03,
- "lines": [["$15 BILLION", "Y", 150], ["IN BITCOIN.", "W", 120], ["WHO HAS", "W", 120], ["THE KEYS?", "R", 130]]
+ "bright": 1.02,
+ "lines": [["$15 BILLION", "Y", 150], ["IN BITCOIN", "W", 120], ["SEIZED.", "W", 120], ["BUT HOW?", "R", 130]]
 }
