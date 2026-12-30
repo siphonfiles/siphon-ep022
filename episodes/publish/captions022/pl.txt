@@ -1,0 +1,158 @@
+Na początku stycznia w Pekinie wyprowadzono z samolotu pewnego mężczyznę.
+Chińska telewizja państwowa sfilmowała każdy krok.
+Trzy miesiące wcześniej
+był jednym z najpotężniejszych biznesmenów w Kambodży.
+Doradcą przywódców kraju.
+Filantropem.
+A w październiku Stany Zjednoczone ogłosiły, że mają jego pieniądze.
+127 000 bitcoinów.
+Około 15 miliardów dolarów.
+Największa konfiskata w historii Departamentu Sprawiedliwości.
+Ale oto część, której nikt nie wyjaśnił.
+Te monety nie ruszały się od lat.
+Nikt nie włamał się do banku.
+Nikt nie przejął laptopa.
+Jak więc rząd USA wszedł w posiadanie kluczy?
+Chiny mają jedną odpowiedź.
+Departament Sprawiedliwości ma drugą.
+A człowiek w kajdankach ma trzecią.
+To historia największej sterty zajętych pieniędzy w historii.
+I wszystkich, którzy jej chcą.
+Nazywa się Chen Zhi.
+Urodzony w Chinach, dorobił się majątku w Kambodży,
+a później miał paszporty kilku innych państw.
+Około 2015 roku założył Prince Group.
+Nieruchomości. Bankowość. Hotele. Nawet lotnictwo.
+Oficjalnie była to jedna z największych firm w kraju.
+Dziesiątki spółek w ponad 30 krajach.
+Obracał się w najwyższych kręgach władzy i biznesu.
+A w Londynie jego firmy kupiły biurowiec za 100 milionów funtów w City
+i rezydencję za 12 milionów funtów.
+Prokuratorzy twierdzą, że za te pieniądze kupiono też jachty, prywatne odrzutowce,
+luksusowe zegarki i obraz Picassa, przez dom aukcyjny w Nowym Jorku.
+Ale amerykańscy prokuratorzy mówią, że prawdziwy biznes był gdzie indziej.
+Za wysokimi murami i drutem kolczastym, w kompleksach w całej Kambodży.
+Według aktu oskarżenia
+pracownicy zostali przemyceni do tych kompleksów i zmuszeni do oszustw.
+To oszustwa zwane „pig butchering”.
+Nieznajomy pisze do ciebie. Zostaje twoim przyjacielem.
+Potem pokazuje ci inwestycję, która tylko rośnie.
+Każda wpłata jest prawdziwa.
+Każdy zysk na ekranie nie.
+Według prokuratury jedna siatka w Brooklynie obsługiwała pieniądze ponad 250 ofiar.
+Prokuratorzy twierdzą, że kompleksy działały jak brutalne obozy pracy.
+Że tych, którzy sprawiali kłopoty, bito.
+I że w pewnym momencie
+operacja przynosiła ponad 30 milionów dolarów dziennie.
+Chen Zhi zaprzeczył temu wszystkiemu.
+Prince Group nazywa zarzuty fałszywymi.
+Ale pieniądze na taką skalę mają problem.
+Muszą wyglądać na czyste.
+A według prokuratorów
+jednym ze sposobów ich prania była maszyna, która robi pieniądze z prądu.
+Kopanie bitcoina.
+Sale pełne komputerów rywalizujących o zabezpieczanie sieci.
+Zwycięzca dostaje nowiutkie monety.
+Nowe monety nie mają historii. Ani ofiary.
+Ani śladu.
+W 2020 roku pula wydobywcza LuBian kontrolowała prawie 6% całego wydobycia bitcoina na świecie.
+Miała maszyny w Chinach i w Iranie.
+Departament Sprawiedliwości twierdzi, że LuBian był częścią imperium Chen Zhi.
+I że pieniądze z oszustw zamieniano w wydobycie, a wydobycie w czyste bitcoiny.
+Prokuratorzy cytują, jak się tym chwalił.
+Zysk, miał powiedzieć, jest znaczny, bo nie ma kosztów.
+Pod koniec 2020 roku pula LuBian miała znacznie ponad 100 000 bitcoinów.
+A potem, 28 grudnia, prawie wszystko zniknęło.
+127 000 bitcoinów opuściło portfele LuBian.
+Wtedy było to około 3,5 miliarda dolarów.
+Nikt tego nie ogłosił. Żadnego zgłoszenia na policję.
+Żadnego nagłówka.
+Lata później analitycy blockchaina znaleźli prawdopodobny powód.
+Klucze prywatne puli utworzono słabym generatorem liczb losowych.
+Na tyle słabym, że ktoś z wystarczającą mocą obliczeniową mógł je odgadnąć.
+To, co LuBian zrobił potem, wciąż jest zapisane w blockchainie.
+Wydał dziesiątki tysięcy dolarów na setki drobnych transakcji na adresy złodzieja.
+Każda niosła tę samą wiadomość.
+Prosimy o zwrot środków. Zapłacimy nagrodę.
+Nikt nie odpowiedział.
+Dwa miesiące później LuBian zniknął z sieci.
+A monety? Nie ruszyły się.
+Przez 3,5 roku leżały w tych samych portfelach.
+Nietknięte.
+Większość złodziei szybko spienięża łup. Ci po prostu czekali.
+Ktokolwiek miał te klucze, wcale się nie spieszył.
+Latem 2024 roku monety w końcu się ruszyły.
+Nie na giełdę. Tylko do nowych portfeli.
+W sierpniu 2025 roku firma analityczna Arkham ujawniła kradzież.
+Największy hack bitcoina w historii, stwierdziła.
+Ukrywany przez prawie 5 lat.
+Dwa miesiące później, 14 października,
+Departament Sprawiedliwości ogłosił zarzuty wobec Chen Zhi.
+I oświadczył, że rząd już ma te monety.
+127 271 bitcoinów. Pod amerykańskim nadzorem.
+Akt oskarżenia wymieniał 25 adresów portfeli.
+Analitycy blockchaina powiązali je z monetami, które opuściły LuBian.
+Te same monety, które opuściły pulę LuBian w 2020 roku.
+Departament Sprawiedliwości nie wyjaśnił, jak je zdobył.
+Ani kiedy. Odmawia odpowiedzi.
+W listopadzie 2025 roku chińskie krajowe centrum reagowania na wirusy komputerowe opublikowało własną wersję.
+Twierdziło, że hack z 2020 roku wyglądał na dzieło państwa.
+Być może Stanów Zjednoczonych.
+Złodzieje, jak napisano, okradający złodziei.
+Raport nie wspominał o kompleksach oszustów.
+Departament Sprawiedliwości utrzymuje, że konfiskata była legalna.
+A jedna firma analityczna wskazała trzecią możliwość.
+Że nieznany haker zabrał monety pierwszy, a śledczy znaleźli je później.
+Trzy wersje.
+Żadnych dowodów upublicznionych dla żadnej z nich.
+W dniu ogłoszenia zarzutów Waszyngton i Londyn nałożyły sankcje na Prince Group.
+Ponad 140 osób i firm.
+W Londynie zamrożono 19 nieruchomości.
+Biurowiec. Rezydencję. 17 mieszkań.
+Później zamrożono nawet helikopter.
+Chen Zhi został oskarżony w Nowym Jorku.
+Ale nie było go w Nowym Jorku.
+6 stycznia Kambodża go aresztowała.
+Odebrała mu kambodżańskie obywatelstwo.
+A następnego dnia wysłała go nie do Ameryki, lecz do Chin.
+Chińska policja zapowiada, że będzie ścigany według chińskiego prawa.
+Do końca grudnia nie ogłoszono publicznie żadnego wyroku.
+A z daleka jego prawnicy walczą o bitcoiny przed amerykańskim sądem.
+Ich argument: rząd nigdy nie wyjaśnił, jak przejął monety nieruszane od 2020 roku,
+i powołuje się na oszustwa z późniejszych lat, by je zatrzymać.
+Prince Group nazywa całą sprawę przykrywką dla gigantycznego zagarnięcia pieniędzy.
+Kto więc dostanie pieniądze?
+Ludzie, którzy je stracili, wydają się oczywistą odpowiedzią.
+Setki rzekomych ofiar wynajęły prawników.
+Prawnicy tysięcy ofiar irańskiego terroryzmu również złożyli roszczenia.
+We wrześniu sędzia federalna w Brooklynie odrzuciła 9 ofiar, które próbowały walczyć o monety.
+Straciły prawdziwe pieniądze.
+Ale nie potrafiły prześledzić swoich pieniędzy do tych konkretnych portfeli.
+Więc w oczach sądu nie miały do nich prawa.
+Sędzia wskazała im inne drzwi.
+Jeśli rząd wygra, ofiary mogą poprosić Departament Sprawiedliwości o część.
+To się nazywa remisja. I nie jest gwarantowana.
+A nawet wtedy to, co dostaną ofiary, zależy od wartości monet w chwili ich sprzedaży.
+Inni obawiają się, że monety trafią do nowej strategicznej rezerwy bitcoina Ameryki.
+Rozporządzenie, które ją utworzyło, robi wyjątek dla pieniędzy należnych identyfikowalnym ofiarom.
+A gdy wszyscy się kłócą, sterta wciąż zmienia rozmiar.
+W październiku 2025 roku była warta 15 miliardów dolarów.
+Pod koniec grudnia 2026 roku, przy bitcoinie bliskim 50 000 dolarów, około 6 miliardów.
+9 miliardów dolarów wartości przepadło.
+Bez wydania choćby jednej monety.
+A więc na koniec grudnia:
+127 000 bitcoinów jest w rękach Stanów Zjednoczonych.
+Konfiskata nie jest ostateczna.
+Chen Zhi przebywa w areszcie w Chinach, gdzie również usłyszał zarzuty.
+Żaden wyrok nie został upubliczniony.
+Jego firma zaprzecza zarzutom.
+Chiny mówią, że Ameryka ukradła monety.
+Ameryka mówi, że przejęła je legalnie.
+Żadna ze stron nie pokazała, jak klucze zmieniły właściciela.
+Ofiary wciąż czekają na drzwi, które mogą się otworzyć albo nie.
+Gdzieś ktoś w 2020 roku odgadł słaby klucz.
+Wciąż nie wiemy kto.
+A wiadomość wciąż tam jest, zapisana w blockchainie.
+Prosimy o zwrot środków.
+To jest Siphon Files.
+Każde stwierdzenie w tym filmie ma źródło w opisie.

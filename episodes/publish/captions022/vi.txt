@@ -1,0 +1,158 @@
+Đầu tháng Một, một người đàn ông bị áp giải xuống máy bay ở Bắc Kinh.
+Truyền hình nhà nước Trung Quốc quay lại từng bước.
+Ba tháng trước đó,
+ông từng là một trong những doanh nhân quyền lực nhất Campuchia.
+Cố vấn của giới lãnh đạo nước này.
+Một nhà từ thiện.
+Và vào tháng Mười, Hoa Kỳ đã thông báo rằng họ đang giữ tiền của ông.
+127.000 bitcoin.
+Khoảng 15 tỷ đô la.
+Vụ tịch thu lớn nhất trong lịch sử Bộ Tư pháp.
+Nhưng đây là phần chưa ai giải thích.
+Những đồng coin đó đã nằm yên nhiều năm.
+Không ai đột nhập ngân hàng.
+Không ai thu giữ máy tính xách tay.
+Vậy làm sao chính phủ Mỹ lại nắm được chìa khóa?
+Trung Quốc có một câu trả lời.
+Bộ Tư pháp có câu trả lời khác.
+Và người đàn ông bị còng tay có câu trả lời thứ ba.
+Đây là câu chuyện về đống tiền bị thu giữ lớn nhất lịch sử.
+Và về tất cả những ai muốn có nó.
+Ông tên là Chen Zhi.
+Sinh ra ở Trung Quốc, ông làm giàu ở Campuchia,
+và sau đó có hộ chiếu của nhiều nước khác.
+Khoảng năm 2015, ông thành lập Prince Group.
+Bất động sản. Ngân hàng. Khách sạn. Cả hàng không.
+Trên giấy tờ, đó là một trong những công ty lớn nhất nước.
+Hàng chục doanh nghiệp, ở hơn 30 quốc gia.
+Ông lui tới những giới cao nhất của chính quyền và kinh doanh.
+Và ở London, các công ty của ông mua một tòa văn phòng trị giá 100 triệu bảng ở khu City,
+và một dinh thự trị giá 12 triệu bảng.
+Công tố viên nói số tiền đó còn mua du thuyền, máy bay riêng,
+đồng hồ xa xỉ và một bức Picasso, qua một nhà đấu giá ở New York.
+Nhưng công tố viên Mỹ nói việc kinh doanh thật sự nằm ở chỗ khác.
+Sau những bức tường cao và dây thép gai, trong các khu phức hợp khắp Campuchia.
+Theo cáo trạng,
+người lao động bị buôn bán vào các khu này và bị ép thực hiện lừa đảo.
+Kiểu lừa đảo này được gọi là "pig butchering".
+Một người lạ nhắn tin cho bạn. Trở thành bạn của bạn.
+Rồi cho bạn xem một khoản đầu tư chỉ có tăng.
+Mỗi khoản nạp tiền là thật.
+Mỗi khoản lời trên màn hình thì không.
+Công tố viên nói riêng một mạng lưới tiền ở Brooklyn đã xử lý tiền của hơn 250 nạn nhân.
+Công tố viên cáo buộc các khu này hoạt động như trại lao động bạo lực.
+Rằng ai gây rắc rối thì bị đánh.
+Và rằng, có thời điểm,
+đường dây này thu về hơn 30 triệu đô la mỗi ngày.
+Chen Zhi đã phủ nhận tất cả.
+Prince Group gọi các cáo buộc là sai sự thật.
+Nhưng tiền ở quy mô đó có một vấn đề.
+Nó phải trông sạch sẽ.
+Và theo công tố viên,
+một trong những cách rửa nó là một cỗ máy biến điện thành tiền.
+Đào bitcoin.
+Những căn phòng đầy máy tính cạnh tranh để bảo vệ mạng lưới.
+Người thắng nhận được coin mới tinh.
+Coin mới không có lịch sử. Không có nạn nhân.
+Không có dấu vết.
+Năm 2020, một pool đào tên LuBian kiểm soát gần 6% toàn bộ hoạt động đào bitcoin trên thế giới.
+Pool này có máy ở Trung Quốc và Iran.
+Bộ Tư pháp nói LuBian là một phần trong đế chế của Chen Zhi.
+Và tiền lừa đảo được biến thành hoạt động đào, rồi hoạt động đào thành bitcoin sạch.
+Công tố viên trích lời ông khoe khoang về việc này.
+Lợi nhuận, ông bị cho là đã nói, rất lớn, vì không có chi phí.
+Đến cuối năm 2020, pool LuBian nắm giữ hơn hẳn 100.000 bitcoin.
+Rồi, vào ngày 28 tháng Mười Hai, gần như tất cả biến mất.
+127.000 bitcoin rời khỏi các ví của LuBian.
+Khi đó, khoảng 3,5 tỷ đô la.
+Không ai thông báo. Không có báo cáo với cảnh sát.
+Không có tin tức.
+Nhiều năm sau, các nhà điều tra blockchain tìm ra một lý do có khả năng.
+Khóa riêng của pool được tạo bằng một bộ sinh số ngẫu nhiên yếu.
+Đủ yếu để ai đó có đủ sức mạnh tính toán có thể đoán ra.
+Những gì LuBian làm sau đó vẫn còn ghi trên blockchain.
+Họ chi hàng chục nghìn đô la cho hàng trăm giao dịch nhỏ đến địa chỉ của kẻ trộm.
+Mỗi giao dịch mang cùng một thông điệp.
+Xin hãy trả lại tiền cho chúng tôi. Chúng tôi sẽ trả thưởng.
+Không ai trả lời.
+Hai tháng sau, LuBian biến mất khỏi mạng lưới.
+Còn những đồng coin? Chúng không hề di chuyển.
+Suốt 3 năm rưỡi, chúng nằm trong cùng những chiếc ví.
+Không ai chạm tới.
+Phần lớn kẻ trộm rút tiền ngay. Những kẻ này chỉ chờ đợi.
+Ai giữ những chiếc khóa đó cũng chẳng hề vội vàng.
+Vào giữa năm 2024, những đồng coin cuối cùng cũng di chuyển.
+Không phải lên sàn giao dịch. Chỉ sang ví mới.
+Tháng Tám năm 2025, công ty theo dõi Arkham công khai vụ trộm.
+Vụ hack bitcoin lớn nhất lịch sử, họ nói.
+Bị che giấu gần 5 năm.
+Hai tháng sau, vào ngày 14 tháng Mười,
+Bộ Tư pháp công bố cáo buộc đối với Chen Zhi.
+Và nói rằng chính phủ đã có số coin đó.
+127.271 bitcoin. Do Mỹ quản lý.
+Cáo trạng liệt kê 25 địa chỉ ví.
+Các nhà phân tích blockchain khớp chúng với số coin đã rời LuBian.
+Chính những đồng coin đã rời pool LuBian năm 2020.
+Bộ Tư pháp không giải thích họ có được chúng bằng cách nào.
+Hay khi nào. Họ từ chối trả lời.
+Tháng Mười Một năm 2025, trung tâm ứng phó virus máy tính quốc gia của Trung Quốc công bố phiên bản riêng.
+Họ cho rằng vụ hack năm 2020 trông như việc làm của một nhà nước.
+Có thể là Hoa Kỳ.
+Trộm, họ nói, ăn cắp của trộm.
+Báo cáo không nhắc đến các khu lừa đảo.
+Bộ Tư pháp khẳng định việc thu giữ là hợp pháp.
+Và một công ty phân tích nêu ra khả năng thứ ba.
+Rằng một hacker vô danh đã lấy coin trước, và các nhà điều tra tìm thấy chúng sau.
+Ba phiên bản.
+Không có bằng chứng nào được công khai cho bất kỳ phiên bản nào.
+Cùng ngày với cáo buộc, Washington và London trừng phạt Prince Group.
+Hơn 140 cá nhân và công ty.
+Ở London, 19 bất động sản bị phong tỏa.
+Tòa văn phòng. Dinh thự. 17 căn hộ.
+Sau đó, cả một chiếc trực thăng cũng bị phong tỏa.
+Chen Zhi bị buộc tội ở New York.
+Nhưng ông không ở New York.
+Ngày 6 tháng Một, Campuchia bắt giữ ông.
+Tước quốc tịch Campuchia của ông.
+Và ngày hôm sau, gửi ông không phải sang Mỹ, mà sang Trung Quốc.
+Cảnh sát Trung Quốc nói ông sẽ bị truy tố theo luật Trung Quốc.
+Tính đến cuối tháng Mười Hai, chưa có phán quyết nào được công bố.
+Và từ xa, các luật sư của ông đấu tranh giành số bitcoin tại một tòa án Mỹ.
+Lập luận của họ: chính phủ chưa bao giờ giải thích làm sao lấy được số coin nằm yên từ năm 2020,
+và dùng các vụ lừa đảo của những năm sau để biện minh cho việc giữ chúng.
+Prince Group gọi cả vụ án là vỏ bọc cho một cuộc chiếm đoạt tiền khổng lồ.
+Vậy ai sẽ nhận được tiền?
+Những người bị mất tiền có vẻ là câu trả lời hiển nhiên.
+Hàng trăm người được cho là nạn nhân đã thuê luật sư.
+Luật sư của hàng nghìn nạn nhân khủng bố Iran cũng nộp yêu cầu.
+Tháng Chín, một thẩm phán liên bang ở Brooklyn bác yêu cầu của 9 nạn nhân muốn tranh giành số coin.
+Họ đã mất tiền thật.
+Nhưng họ không thể lần theo tiền của mình đến đúng những chiếc ví này.
+Vì vậy, trong mắt tòa án, họ không có quyền với số coin đó.
+Thẩm phán chỉ cho họ một cánh cửa khác.
+Nếu chính phủ thắng, nạn nhân có thể xin Bộ Tư pháp một phần.
+Thủ tục này gọi là "remission". Và không có gì bảo đảm.
+Và ngay cả khi đó, nạn nhân nhận được bao nhiêu còn tùy vào giá coin lúc được bán.
+Những người khác lo rằng số coin có thể vào kho dự trữ bitcoin chiến lược mới của Mỹ.
+Sắc lệnh lập ra kho này có ngoại lệ cho tiền nợ các nạn nhân xác định được.
+Và trong lúc mọi người tranh cãi, đống tiền liên tục thay đổi kích thước.
+Tháng Mười năm 2025, nó trị giá 15 tỷ đô la.
+Cuối tháng Mười Hai năm 2026, khi bitcoin gần 50.000 đô la, khoảng 6 tỷ.
+9 tỷ đô la giá trị đã bốc hơi.
+Mà không một đồng coin nào được tiêu.
+Vậy tính đến cuối tháng Mười Hai.
+127.000 bitcoin đang do Hoa Kỳ nắm giữ.
+Việc tịch thu chưa phải là cuối cùng.
+Chen Zhi bị giam ở Trung Quốc, nơi ông cũng đã bị truy tố.
+Chưa có phán quyết nào được công khai.
+Công ty của ông phủ nhận các cáo buộc.
+Trung Quốc nói Mỹ đã đánh cắp số coin.
+Mỹ nói họ đã thu giữ hợp pháp.
+Không bên nào cho thấy những chiếc khóa đã đổi chủ như thế nào.
+Các nạn nhân vẫn chờ một cánh cửa có thể mở, cũng có thể không.
+Ở đâu đó, có người đã đoán ra một chiếc khóa yếu vào năm 2020.
+Chúng ta vẫn chưa biết là ai.
+Và thông điệp vẫn còn đó, ghi trên blockchain.
+Xin hãy trả lại tiền cho chúng tôi.
+Đây là Siphon Files.
+Mọi thông tin trong video này đều có nguồn trong phần mô tả.

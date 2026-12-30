@@ -1,0 +1,158 @@
+No início de janeiro, um homem foi escoltado para fora de um avião em Pequim.
+A televisão estatal chinesa filmou cada passo.
+Três meses antes,
+ele era um dos empresários mais poderosos do Camboja.
+Conselheiro dos líderes do país.
+Um filantropo.
+E em outubro, os Estados Unidos tinham anunciado que estavam com o dinheiro dele.
+127.000 bitcoins.
+Cerca de US$ 15 bilhões.
+O maior confisco da história do Departamento de Justiça.
+Mas esta é a parte que ninguém explicou.
+Aquelas moedas não se moviam havia anos.
+Ninguém tinha invadido um banco.
+Ninguém tinha apreendido um laptop.
+Então, como o governo americano acabou com as chaves?
+A China tem uma resposta.
+O Departamento de Justiça tem outra.
+E o homem algemado tem uma terceira.
+Esta é a história da maior pilha de dinheiro apreendido da história.
+E de todos que a querem.
+O nome dele é Chen Zhi.
+Nascido na China, ele fez fortuna no Camboja,
+e mais tarde teve passaportes de vários outros países.
+Por volta de 2015, ele fundou o Prince Group.
+Imóveis. Bancos. Hotéis. Até aviação.
+Oficialmente, era uma das maiores empresas do país.
+Dezenas de negócios, em mais de 30 países.
+Ele circulava nos mais altos círculos do governo e dos negócios.
+E em Londres, as empresas dele compraram uma torre de escritórios de 100 milhões de libras na City,
+e uma mansão de 12 milhões de libras.
+Os promotores dizem que o dinheiro também comprou iates, jatos particulares,
+relógios de luxo e um Picasso, por meio de uma casa de leilões em Nova York.
+Mas os promotores americanos dizem que o verdadeiro negócio estava em outro lugar.
+Atrás de muros altos e arame farpado, em complexos por todo o Camboja.
+Segundo a acusação,
+trabalhadores foram traficados para esses complexos e forçados a aplicar golpes.
+Os golpes são conhecidos como "pig butchering".
+Um estranho manda mensagem. Vira seu amigo.
+Depois mostra um investimento que só sobe.
+Cada depósito é real.
+Cada lucro na tela não é.
+Os promotores dizem que uma única rede de dinheiro no Brooklyn movimentou fundos de mais de 250 vítimas.
+Os promotores alegam que os complexos funcionavam como campos de trabalho violentos.
+Que quem causava problemas era espancado.
+E que, em certo momento,
+a operação faturava mais de US$ 30 milhões por dia.
+Chen Zhi negou tudo isso.
+O Prince Group diz que as acusações são falsas.
+Mas dinheiro nessa escala tem um problema.
+Precisa parecer limpo.
+E segundo os promotores,
+uma das formas de limpá-lo era uma máquina que transforma eletricidade em dinheiro.
+A mineração de bitcoin.
+Salas cheias de computadores competindo para proteger a rede.
+O vencedor recebe moedas novinhas.
+Moedas novas não têm histórico. Nem vítima.
+Nem rastro.
+Em 2020, um pool de mineração chamado LuBian controlava quase 6% de toda a mineração de bitcoin do mundo.
+Ele tinha máquinas na China e no Irã.
+O Departamento de Justiça diz que o LuBian fazia parte do império de Chen Zhi.
+E que o dinheiro dos golpes virava mineração, e a mineração virava bitcoin limpo.
+Os promotores o citam se gabando disso.
+O lucro, ele teria dito, é considerável, porque não há custo.
+No fim de 2020, o pool LuBian tinha bem mais de 100.000 bitcoins.
+E então, em 28 de dezembro, quase tudo desapareceu.
+127.000 bitcoins saíram das carteiras do LuBian.
+Na época, cerca de US$ 3,5 bilhões.
+Ninguém anunciou. Nenhum boletim de ocorrência.
+Nenhuma manchete.
+Anos depois, investigadores de blockchain encontraram um motivo provável.
+As chaves privadas do pool tinham sido criadas com um gerador fraco de números aleatórios.
+Fraco o bastante para que alguém com poder de computação suficiente as adivinhasse.
+O que o LuBian fez em seguida ainda está escrito na blockchain.
+Gastou dezenas de milhares de dólares em centenas de pequenas transações para os endereços do ladrão.
+Cada uma levava a mesma mensagem.
+Por favor, devolvam nossos fundos. Pagaremos uma recompensa.
+Ninguém respondeu.
+Dois meses depois, o LuBian sumiu da rede.
+E as moedas? Não se moveram.
+Por 3 anos e meio, ficaram nas mesmas carteiras.
+Intocadas.
+A maioria dos ladrões saca logo. Estes só esperaram.
+Quem tinha aquelas chaves não tinha pressa nenhuma.
+No meio de 2024, as moedas finalmente se moveram.
+Não para uma corretora. Só para carteiras novas.
+Em agosto de 2025, a empresa de rastreamento Arkham tornou o roubo público.
+O maior hack de bitcoin da história, disse ela.
+Escondido por quase 5 anos.
+Dois meses depois, em 14 de outubro,
+o Departamento de Justiça anunciou as acusações contra Chen Zhi.
+E disse que o governo já estava com as moedas.
+127.271 bitcoins. Sob custódia americana.
+A acusação listava 25 endereços de carteiras.
+Analistas de blockchain os associaram às moedas que tinham saído do LuBian.
+As mesmas moedas que tinham saído do pool LuBian em 2020.
+O Departamento de Justiça não explicou como as obteve.
+Nem quando. Recusou-se a dizer.
+Em novembro de 2025, o centro nacional chinês de resposta a vírus de computador publicou sua própria versão.
+Afirmou que o hack de 2020 parecia obra de um Estado.
+Possivelmente os Estados Unidos.
+Ladrões, disse, roubando de ladrões.
+O relatório não mencionava os complexos de golpes.
+O Departamento de Justiça sustenta que o confisco foi legal.
+E uma empresa de análise levantou uma terceira possibilidade.
+Que um hacker desconhecido pegou as moedas primeiro, e os investigadores as encontraram depois.
+Três versões.
+Nenhuma prova tornada pública para nenhuma delas.
+No mesmo dia das acusações, Washington e Londres sancionaram o Prince Group.
+Mais de 140 pessoas e empresas.
+Em Londres, 19 imóveis foram congelados.
+A torre de escritórios. A mansão. 17 apartamentos.
+Depois, até um helicóptero foi congelado.
+Chen Zhi foi acusado em Nova York.
+Mas ele não estava em Nova York.
+Em 6 de janeiro, o Camboja o prendeu.
+Retirou dele a cidadania cambojana.
+E no dia seguinte o mandou não para os Estados Unidos, mas para a China.
+A polícia chinesa diz que ele será processado segundo a lei chinesa.
+Até o fim de dezembro, nenhum veredicto público foi anunciado.
+E à distância, os advogados dele lutam pelos bitcoins em um tribunal americano.
+O argumento deles: o governo nunca explicou como pegou moedas paradas desde 2020,
+e usa fraudes de anos posteriores para justificar ficar com elas.
+O Prince Group chama o caso todo de fachada para uma gigantesca tomada de dinheiro.
+Então, quem fica com o dinheiro?
+As pessoas que o perderam pareceriam a resposta óbvia.
+Centenas de supostas vítimas contrataram advogados.
+Advogados de milhares de vítimas do terrorismo iraniano também apresentaram pedidos.
+Em setembro, uma juíza federal no Brooklyn rejeitou 9 vítimas que tentavam disputar as moedas.
+Elas tinham perdido dinheiro de verdade.
+Mas não conseguiram rastrear seu dinheiro até essas carteiras exatas.
+Então, aos olhos do tribunal, não tinham direito a elas.
+A juíza lhes indicou outra porta.
+Se o governo vencer, as vítimas podem pedir uma parte ao Departamento de Justiça.
+Chama-se remissão. E não é garantida.
+E mesmo assim, o que as vítimas recebem depende de quanto as moedas valerem quando forem finalmente vendidas.
+Outros temem que as moedas acabem na nova reserva estratégica de bitcoin dos Estados Unidos.
+A ordem que a criou abre uma exceção para o dinheiro devido a vítimas identificáveis.
+E enquanto todos discutem, a pilha não para de mudar de tamanho.
+Em outubro de 2025, valia US$ 15 bilhões.
+No fim de dezembro de 2026, com o bitcoin perto de US$ 50.000, cerca de US$ 6 bilhões.
+US$ 9 bilhões em valor, perdidos.
+Sem que uma única moeda fosse gasta.
+Então, no fim de dezembro.
+127.000 bitcoins estão com os Estados Unidos.
+O confisco não é definitivo.
+Chen Zhi está preso na China, onde também foi acusado.
+Nenhum veredicto foi tornado público.
+A empresa dele nega as acusações.
+A China diz que os Estados Unidos roubaram as moedas.
+Os Estados Unidos dizem que as apreenderam legalmente.
+Nenhum mostrou como as chaves mudaram de mãos.
+As vítimas ainda esperam por uma porta que pode ou não se abrir.
+Em algum lugar, alguém adivinhou uma chave fraca em 2020.
+Ainda não sabemos quem.
+E a mensagem ainda está lá, escrita na blockchain.
+Por favor, devolvam nossos fundos.
+Este é o Siphon Files.
+Cada afirmação deste vídeo tem a fonte na descrição.

@@ -1,0 +1,158 @@
+La începutul lui ianuarie, un bărbat a fost escortat din avion la Beijing.
+Televiziunea de stat chineză a filmat fiecare pas.
+Cu trei luni înainte,
+fusese unul dintre cei mai puternici oameni de afaceri din Cambodgia.
+Consilier al conducătorilor țării.
+Filantrop.
+Iar în octombrie, Statele Unite anunțaseră că îi dețin banii.
+127.000 de bitcoini.
+Aproximativ 15 miliarde de dolari.
+Cea mai mare confiscare din istoria Departamentului de Justiție.
+Dar iată partea pe care n-a explicat-o nimeni.
+Monedele acelea nu se mișcaseră de ani de zile.
+Nimeni nu spărsese o bancă.
+Nimeni nu confiscase un laptop.
+Deci cum a ajuns guvernul american să dețină cheile?
+China are un răspuns.
+Departamentul de Justiție are altul.
+Iar omul în cătușe îl are pe al treilea.
+Aceasta e povestea celei mai mari grămezi de bani confiscați din istorie.
+Și a tuturor celor care o vor.
+Numele lui e Chen Zhi.
+Născut în China, și-a făcut averea în Cambodgia,
+iar mai târziu a avut pașapoarte din alte câteva țări.
+În jurul lui 2015, a fondat Prince Group.
+Imobiliare. Bănci. Hoteluri. Chiar și aviație.
+Oficial, era una dintre cele mai mari companii din țară.
+Zeci de afaceri, în peste 30 de țări.
+Se mișca în cele mai înalte cercuri ale guvernului și ale afacerilor.
+Iar la Londra, companiile lui au cumpărat un turn de birouri de 100 de milioane de lire în City,
+și un conac de 12 milioane de lire.
+Procurorii spun că banii au cumpărat și iahturi, avioane private,
+ceasuri de lux și un Picasso, printr-o casă de licitații din New York.
+Dar procurorii americani spun că adevărata afacere era în altă parte.
+În spatele unor ziduri înalte și al sârmei ghimpate, în complexe din toată Cambodgia.
+Potrivit rechizitoriului,
+muncitori au fost traficați în aceste complexe și forțați să facă escrocherii.
+Escrocheriile se numesc „pig butchering”.
+Un străin îți scrie. Îți devine prieten.
+Apoi îți arată o investiție care doar urcă.
+Fiecare depunere e reală.
+Fiecare profit de pe ecran nu e.
+Procurorii spun că o singură rețea de bani din Brooklyn a gestionat fonduri de la peste 250 de victime.
+Procurorii susțin că complexele funcționau ca niște lagăre de muncă violente.
+Că oamenii care făceau probleme erau bătuți.
+Și că, la un moment dat,
+operațiunea aducea peste 30 de milioane de dolari pe zi.
+Chen Zhi a negat toate acestea.
+Prince Group spune că acuzațiile sunt false.
+Dar banii la scara asta au o problemă.
+Trebuie să pară curați.
+Iar potrivit procurorilor,
+una dintre metodele de a-i curăța era o mașină care face bani din electricitate.
+Mineritul de bitcoin.
+Săli pline de calculatoare care concurează ca să securizeze rețeaua.
+Câștigătorul primește monede noi-nouțe.
+Monedele noi n-au istoric. N-au victime.
+N-au urme.
+În 2020, un pool de minerit numit LuBian controla aproape 6% din tot mineritul de bitcoin din lume.
+Avea mașini în China și în Iran.
+Departamentul de Justiție spune că LuBian făcea parte din imperiul lui Chen Zhi.
+Și că banii din escrocherii erau transformați în minerit, iar mineritul în bitcoini curați.
+Procurorii îl citează lăudându-se cu asta.
+Profitul, ar fi spus el, e considerabil, pentru că nu există costuri.
+Până la sfârșitul lui 2020, pool-ul LuBian ajunsese să dețină mult peste 100.000 de bitcoini.
+Iar apoi, pe 28 decembrie, aproape toți au dispărut.
+127.000 de bitcoini au ieșit din portofelele LuBian.
+La vremea aceea, aproximativ 3,5 miliarde de dolari.
+Nimeni n-a anunțat. Nicio plângere la poliție.
+Niciun titlu în presă.
+Ani mai târziu, anchetatorii de blockchain au găsit un motiv probabil.
+Cheile private ale pool-ului fuseseră create cu un generator slab de numere aleatoare.
+Destul de slab încât cineva cu suficientă putere de calcul să le ghicească.
+Ce a făcut LuBian apoi e încă scris în blockchain.
+A cheltuit zeci de mii de dolari pe sute de tranzacții mici către adresele hoțului.
+Fiecare purta același mesaj.
+Vă rugăm să ne returnați fondurile. Vom plăti o recompensă.
+Nimeni n-a răspuns.
+Două luni mai târziu, LuBian a dispărut din rețea.
+Și monedele? Nu s-au mișcat.
+Timp de 3 ani și jumătate au stat în aceleași portofele.
+Neatinse.
+Majoritatea hoților încasează repede. Aceștia doar au așteptat.
+Cine ținea acele chei nu se grăbea deloc.
+În vara lui 2024, monedele s-au mișcat în sfârșit.
+Nu spre o bursă. Doar spre portofele noi.
+În august 2025, firma de monitorizare Arkham a făcut furtul public.
+Cel mai mare hack de bitcoin din istorie, a spus ea.
+Ascuns timp de aproape 5 ani.
+Două luni mai târziu, pe 14 octombrie,
+Departamentul de Justiție a anunțat acuzațiile împotriva lui Chen Zhi.
+Și a spus că guvernul are deja monedele.
+127.271 de bitcoini. În custodia americană.
+Rechizitoriul enumera 25 de adrese de portofele.
+Analiștii de blockchain le-au legat de monedele care ieșiseră din LuBian.
+Aceleași monede care ieșiseră din pool-ul LuBian în 2020.
+Departamentul de Justiție n-a explicat cum le-a obținut.
+Sau când. A refuzat să spună.
+În noiembrie 2025, centrul național chinez de răspuns la viruși informatici și-a publicat propria versiune.
+A susținut că hack-ul din 2020 părea opera unui stat.
+Posibil Statele Unite.
+Hoți, a spus, care fură de la hoți.
+Raportul nu pomenea complexele de escrocherii.
+Departamentul de Justiție susține că confiscarea a fost legală.
+Iar o firmă de analiză a ridicat o a treia posibilitate.
+Că un hacker necunoscut a luat monedele primul, iar anchetatorii le-au găsit mai târziu.
+Trei versiuni.
+Nicio dovadă făcută publică pentru niciuna.
+În aceeași zi cu acuzațiile, Washingtonul și Londra au sancționat Prince Group.
+Peste 140 de persoane și companii.
+La Londra, 19 proprietăți au fost înghețate.
+Turnul de birouri. Conacul. 17 apartamente.
+Mai târziu, a fost înghețat chiar și un elicopter.
+Chen Zhi a fost acuzat la New York.
+Dar nu era la New York.
+Pe 6 ianuarie, Cambodgia l-a arestat.
+I-a retras cetățenia cambodgiană.
+Iar a doua zi l-a trimis nu în America, ci în China.
+Poliția chineză spune că va fi judecat după legea chineză.
+Până la sfârșitul lui decembrie, nu a fost anunțat niciun verdict public.
+Iar de la distanță, avocații lui luptă pentru bitcoini într-un tribunal american.
+Argumentul lor: guvernul n-a explicat niciodată cum a luat monede nemișcate din 2020,
+și folosește fraude din anii următori ca să justifice păstrarea lor.
+Prince Group spune că întregul caz e o acoperire pentru o uriașă acaparare de bani.
+Deci cine primește banii?
+Oamenii care i-au pierdut ar părea răspunsul evident.
+Sute de presupuse victime și-au angajat avocați.
+Avocații a mii de victime ale terorismului iranian au depus și ei cereri.
+În septembrie, o judecătoare federală din Brooklyn a respins 9 victime care încercau să lupte pentru monede.
+Pierduseră bani reali.
+Dar nu și-au putut urmări banii până în aceste portofele exacte.
+Așa că, în ochii instanței, nu aveau niciun drept asupra lor.
+Judecătoarea le-a arătat o altă ușă.
+Dacă guvernul câștigă, victimele pot cere Departamentului de Justiție o parte.
+Se numește remitere. Și nu e garantată.
+Și chiar și atunci, ce primesc victimele depinde de cât valorează monedele când sunt în sfârșit vândute.
+Alții se tem că monedele ar putea ajunge în noua rezervă strategică de bitcoin a Americii.
+Ordinul care a creat-o face o excepție pentru banii datorați victimelor identificabile.
+Iar în timp ce toată lumea se ceartă, grămada își tot schimbă mărimea.
+În octombrie 2025, valora 15 miliarde de dolari.
+La sfârșitul lui decembrie 2026, cu bitcoinul aproape de 50.000 de dolari, aproximativ 6 miliarde.
+9 miliarde de dolari din valoare, dispăruți.
+Fără ca o singură monedă să fie cheltuită.
+Deci, la sfârșitul lui decembrie.
+127.000 de bitcoini sunt deținuți de Statele Unite.
+Confiscarea nu e definitivă.
+Chen Zhi e reținut în China, unde a fost și el pus sub acuzare.
+Niciun verdict nu a fost făcut public.
+Compania lui neagă acuzațiile.
+China spune că America a furat monedele.
+America spune că le-a confiscat legal.
+Niciuna nu a arătat cum au trecut cheile dintr-o mână în alta.
+Victimele încă așteaptă o ușă care s-ar putea deschide sau nu.
+Undeva, cineva a ghicit o cheie slabă în 2020.
+Încă nu știm cine.
+Iar mesajul e încă acolo, scris în blockchain.
+Vă rugăm să ne returnați fondurile.
+Acesta este Siphon Files.
+Fiecare afirmație din acest video are sursa în descriere.

@@ -1,0 +1,631 @@
+1
+00:00:00,600 --> 00:00:03,867
+No início de janeiro, um homem foi escoltado para fora de um avião em Pequim.
+
+2
+00:00:03,867 --> 00:00:06,209
+A televisão estatal chinesa filmou cada passo.
+
+3
+00:00:06,569 --> 00:00:07,689
+Três meses antes,
+
+4
+00:00:07,689 --> 00:00:10,944
+ele era um dos empresários mais poderosos do Camboja.
+
+5
+00:00:10,944 --> 00:00:12,864
+Conselheiro dos líderes do país.
+
+6
+00:00:12,864 --> 00:00:13,771
+Um filantropo.
+
+7
+00:00:14,131 --> 00:00:18,881
+E em outubro, os Estados Unidos tinham anunciado que estavam com o dinheiro dele.
+
+8
+00:00:18,881 --> 00:00:19,952
+127.000 bitcoins.
+
+9
+00:00:20,312 --> 00:00:21,370
+Cerca de US$ 15 bilhões.
+
+10
+00:00:21,370 --> 00:00:25,134
+O maior confisco da história do Departamento de Justiça.
+
+11
+00:00:25,494 --> 00:00:28,002
+Mas esta é a parte que ninguém explicou.
+
+12
+00:00:28,002 --> 00:00:30,092
+Aquelas moedas não se moviam havia anos.
+
+13
+00:00:30,092 --> 00:00:31,884
+Ninguém tinha invadido um banco.
+
+14
+00:00:31,884 --> 00:00:33,496
+Ninguém tinha apreendido um laptop.
+
+15
+00:00:33,856 --> 00:00:37,195
+Então, como o governo americano acabou com as chaves?
+
+16
+00:00:37,555 --> 00:00:38,658
+A China tem uma resposta.
+
+17
+00:00:38,658 --> 00:00:40,588
+O Departamento de Justiça tem outra.
+
+18
+00:00:40,588 --> 00:00:42,628
+E o homem algemado tem uma terceira.
+
+19
+00:00:42,988 --> 00:00:46,183
+Esta é a história da maior pilha de dinheiro apreendido da história.
+
+20
+00:00:46,183 --> 00:00:47,608
+E de todos que a querem.
+
+21
+00:00:52,858 --> 00:00:54,009
+O nome dele é Chen Zhi.
+
+22
+00:00:54,009 --> 00:00:56,638
+Nascido na China, ele fez fortuna no Camboja,
+
+23
+00:00:56,638 --> 00:00:59,597
+e mais tarde teve passaportes de vários outros países.
+
+24
+00:00:59,957 --> 00:01:03,055
+Por volta de 2015, ele fundou o Prince Group.
+
+25
+00:01:03,055 --> 00:01:06,153
+Imóveis. Bancos. Hotéis. Até aviação.
+
+26
+00:01:06,513 --> 00:01:09,863
+Oficialmente, era uma das maiores empresas do país.
+
+27
+00:01:09,863 --> 00:01:12,416
+Dezenas de negócios, em mais de 30 países.
+
+28
+00:01:12,776 --> 00:01:15,864
+Ele circulava nos mais altos círculos do governo e dos negócios.
+
+29
+00:01:16,224 --> 00:01:21,209
+E em Londres, as empresas dele compraram uma torre de escritórios de 100 milhões de libras na City,
+
+30
+00:01:21,209 --> 00:01:22,915
+e uma mansão de 12 milhões de libras.
+
+31
+00:01:23,275 --> 00:01:26,615
+Os promotores dizem que o dinheiro também comprou iates, jatos particulares,
+
+32
+00:01:26,615 --> 00:01:30,465
+relógios de luxo e um Picasso, por meio de uma casa de leilões em Nova York.
+
+33
+00:01:30,825 --> 00:01:34,209
+Mas os promotores americanos dizem que o verdadeiro negócio estava em outro lugar.
+
+34
+00:01:34,569 --> 00:01:38,726
+Atrás de muros altos e arame farpado, em complexos por todo o Camboja.
+
+35
+00:01:41,226 --> 00:01:42,621
+Segundo a acusação,
+
+36
+00:01:42,621 --> 00:01:46,057
+trabalhadores foram traficados para esses complexos e forçados a aplicar golpes.
+
+37
+00:01:46,417 --> 00:01:48,461
+Os golpes são conhecidos como "pig butchering".
+
+38
+00:01:48,461 --> 00:01:50,881
+Um estranho manda mensagem. Vira seu amigo.
+
+39
+00:01:50,881 --> 00:01:53,409
+Depois mostra um investimento que só sobe.
+
+40
+00:01:53,769 --> 00:01:55,165
+Cada depósito é real.
+
+41
+00:01:55,165 --> 00:01:57,322
+Cada lucro na tela não é.
+
+42
+00:01:57,682 --> 00:02:03,433
+Os promotores dizem que uma única rede de dinheiro no Brooklyn movimentou fundos de mais de 250 vítimas.
+
+43
+00:02:03,793 --> 00:02:07,167
+Os promotores alegam que os complexos funcionavam como campos de trabalho violentos.
+
+44
+00:02:07,167 --> 00:02:09,366
+Que quem causava problemas era espancado.
+
+45
+00:02:09,726 --> 00:02:11,133
+E que, em certo momento,
+
+46
+00:02:11,133 --> 00:02:14,682
+a operação faturava mais de US$ 30 milhões por dia.
+
+47
+00:02:15,042 --> 00:02:16,770
+Chen Zhi negou tudo isso.
+
+48
+00:02:16,770 --> 00:02:18,983
+O Prince Group diz que as acusações são falsas.
+
+49
+00:02:19,343 --> 00:02:21,548
+Mas dinheiro nessa escala tem um problema.
+
+50
+00:02:21,548 --> 00:02:22,767
+Precisa parecer limpo.
+
+51
+00:02:23,127 --> 00:02:24,527
+E segundo os promotores,
+
+52
+00:02:24,527 --> 00:02:28,291
+uma das formas de limpá-lo era uma máquina que transforma eletricidade em dinheiro.
+
+53
+00:02:30,791 --> 00:02:31,683
+A mineração de bitcoin.
+
+54
+00:02:31,683 --> 00:02:35,071
+Salas cheias de computadores competindo para proteger a rede.
+
+55
+00:02:35,071 --> 00:02:36,973
+O vencedor recebe moedas novinhas.
+
+56
+00:02:37,333 --> 00:02:40,226
+Moedas novas não têm histórico. Nem vítima.
+
+57
+00:02:40,226 --> 00:02:40,831
+Nem rastro.
+
+58
+00:02:41,191 --> 00:02:47,383
+Em 2020, um pool de mineração chamado LuBian controlava quase 6% de toda a mineração de bitcoin do mundo.
+
+59
+00:02:47,383 --> 00:02:49,697
+Ele tinha máquinas na China e no Irã.
+
+60
+00:02:50,057 --> 00:02:53,664
+O Departamento de Justiça diz que o LuBian fazia parte do império de Chen Zhi.
+
+61
+00:02:53,664 --> 00:02:57,770
+E que o dinheiro dos golpes virava mineração, e a mineração virava bitcoin limpo.
+
+62
+00:02:58,130 --> 00:03:00,369
+Os promotores o citam se gabando disso.
+
+63
+00:03:00,369 --> 00:03:04,454
+O lucro, ele teria dito, é considerável, porque não há custo.
+
+64
+00:03:04,814 --> 00:03:10,589
+No fim de 2020, o pool LuBian tinha bem mais de 100.000 bitcoins.
+
+65
+00:03:10,949 --> 00:03:14,845
+E então, em 28 de dezembro, quase tudo desapareceu.
+
+66
+00:03:17,345 --> 00:03:21,053
+127.000 bitcoins saíram das carteiras do LuBian.
+
+67
+00:03:21,053 --> 00:03:24,176
+Na época, cerca de US$ 3,5 bilhões.
+
+68
+00:03:24,536 --> 00:03:27,037
+Ninguém anunciou. Nenhum boletim de ocorrência.
+
+69
+00:03:27,037 --> 00:03:27,827
+Nenhuma manchete.
+
+70
+00:03:28,187 --> 00:03:31,340
+Anos depois, investigadores de blockchain encontraram um motivo provável.
+
+71
+00:03:31,340 --> 00:03:35,228
+As chaves privadas do pool tinham sido criadas com um gerador fraco de números aleatórios.
+
+72
+00:03:35,588 --> 00:03:38,865
+Fraco o bastante para que alguém com poder de computação suficiente as adivinhasse.
+
+73
+00:03:39,225 --> 00:03:42,384
+O que o LuBian fez em seguida ainda está escrito na blockchain.
+
+74
+00:03:42,744 --> 00:03:47,887
+Gastou dezenas de milhares de dólares em centenas de pequenas transações para os endereços do ladrão.
+
+75
+00:03:47,887 --> 00:03:49,709
+Cada uma levava a mesma mensagem.
+
+76
+00:03:50,069 --> 00:03:52,060
+Por favor, devolvam nossos fundos. Pagaremos uma recompensa.
+
+77
+00:03:52,420 --> 00:03:53,299
+Ninguém respondeu.
+
+78
+00:03:53,299 --> 00:03:56,287
+Dois meses depois, o LuBian sumiu da rede.
+
+79
+00:03:56,647 --> 00:03:58,732
+E as moedas? Não se moveram.
+
+80
+00:03:58,732 --> 00:04:01,533
+Por 3 anos e meio, ficaram nas mesmas carteiras.
+
+81
+00:04:01,533 --> 00:04:02,184
+Intocadas.
+
+82
+00:04:02,544 --> 00:04:05,353
+A maioria dos ladrões saca logo. Estes só esperaram.
+
+83
+00:04:05,713 --> 00:04:08,319
+Quem tinha aquelas chaves não tinha pressa nenhuma.
+
+84
+00:04:10,819 --> 00:04:14,099
+No meio de 2024, as moedas finalmente se moveram.
+
+85
+00:04:14,099 --> 00:04:16,890
+Não para uma corretora. Só para carteiras novas.
+
+86
+00:04:17,250 --> 00:04:21,156
+Em agosto de 2025, a empresa de rastreamento Arkham tornou o roubo público.
+
+87
+00:04:21,156 --> 00:04:23,947
+O maior hack de bitcoin da história, disse ela.
+
+88
+00:04:23,947 --> 00:04:25,559
+Escondido por quase 5 anos.
+
+89
+00:04:25,919 --> 00:04:27,712
+Dois meses depois, em 14 de outubro,
+
+90
+00:04:27,712 --> 00:04:31,186
+o Departamento de Justiça anunciou as acusações contra Chen Zhi.
+
+91
+00:04:31,546 --> 00:04:35,727
+E disse que o governo já estava com as moedas.
+
+92
+00:04:35,727 --> 00:04:38,884
+127.271 bitcoins. Sob custódia americana.
+
+93
+00:04:39,244 --> 00:04:41,695
+A acusação listava 25 endereços de carteiras.
+
+94
+00:04:41,695 --> 00:04:45,605
+Analistas de blockchain os associaram às moedas que tinham saído do LuBian.
+
+95
+00:04:45,965 --> 00:04:49,432
+As mesmas moedas que tinham saído do pool LuBian em 2020.
+
+96
+00:04:49,792 --> 00:04:52,899
+O Departamento de Justiça não explicou como as obteve.
+
+97
+00:04:52,899 --> 00:04:54,706
+Nem quando. Recusou-se a dizer.
+
+98
+00:04:55,066 --> 00:05:00,778
+Em novembro de 2025, o centro nacional chinês de resposta a vírus de computador publicou sua própria versão.
+
+99
+00:05:01,138 --> 00:05:04,621
+Afirmou que o hack de 2020 parecia obra de um Estado.
+
+100
+00:05:04,621 --> 00:05:06,271
+Possivelmente os Estados Unidos.
+
+101
+00:05:06,271 --> 00:05:08,715
+Ladrões, disse, roubando de ladrões.
+
+102
+00:05:09,075 --> 00:05:11,380
+O relatório não mencionava os complexos de golpes.
+
+103
+00:05:11,380 --> 00:05:14,187
+O Departamento de Justiça sustenta que o confisco foi legal.
+
+104
+00:05:14,547 --> 00:05:17,217
+E uma empresa de análise levantou uma terceira possibilidade.
+
+105
+00:05:17,217 --> 00:05:21,488
+Que um hacker desconhecido pegou as moedas primeiro, e os investigadores as encontraram depois.
+
+106
+00:05:21,848 --> 00:05:22,756
+Três versões.
+
+107
+00:05:22,756 --> 00:05:24,994
+Nenhuma prova tornada pública para nenhuma delas.
+
+108
+00:05:27,494 --> 00:05:32,127
+No mesmo dia das acusações, Washington e Londres sancionaram o Prince Group.
+
+109
+00:05:32,127 --> 00:05:34,179
+Mais de 140 pessoas e empresas.
+
+110
+00:05:34,539 --> 00:05:37,220
+Em Londres, 19 imóveis foram congelados.
+
+111
+00:05:37,220 --> 00:05:40,119
+A torre de escritórios. A mansão. 17 apartamentos.
+
+112
+00:05:40,479 --> 00:05:42,810
+Depois, até um helicóptero foi congelado.
+
+113
+00:05:43,170 --> 00:05:45,081
+Chen Zhi foi acusado em Nova York.
+
+114
+00:05:45,081 --> 00:05:46,644
+Mas ele não estava em Nova York.
+
+115
+00:05:47,004 --> 00:05:49,203
+Em 6 de janeiro, o Camboja o prendeu.
+
+116
+00:05:49,203 --> 00:05:51,952
+Retirou dele a cidadania cambojana.
+
+117
+00:05:51,952 --> 00:05:55,556
+E no dia seguinte o mandou não para os Estados Unidos, mas para a China.
+
+118
+00:05:55,916 --> 00:05:59,276
+A polícia chinesa diz que ele será processado segundo a lei chinesa.
+
+119
+00:05:59,276 --> 00:06:02,920
+Até o fim de dezembro, nenhum veredicto público foi anunciado.
+
+120
+00:06:03,280 --> 00:06:07,311
+E à distância, os advogados dele lutam pelos bitcoins em um tribunal americano.
+
+121
+00:06:07,671 --> 00:06:13,113
+O argumento deles: o governo nunca explicou como pegou moedas paradas desde 2020,
+
+122
+00:06:13,113 --> 00:06:16,607
+e usa fraudes de anos posteriores para justificar ficar com elas.
+
+123
+00:06:16,967 --> 00:06:20,022
+O Prince Group chama o caso todo de fachada para uma gigantesca tomada de dinheiro.
+
+124
+00:06:22,522 --> 00:06:23,605
+Então, quem fica com o dinheiro?
+
+125
+00:06:23,605 --> 00:06:26,459
+As pessoas que o perderam pareceriam a resposta óbvia.
+
+126
+00:06:26,819 --> 00:06:29,146
+Centenas de supostas vítimas contrataram advogados.
+
+127
+00:06:29,146 --> 00:06:33,300
+Advogados de milhares de vítimas do terrorismo iraniano também apresentaram pedidos.
+
+128
+00:06:33,660 --> 00:06:38,965
+Em setembro, uma juíza federal no Brooklyn rejeitou 9 vítimas que tentavam disputar as moedas.
+
+129
+00:06:39,325 --> 00:06:40,598
+Elas tinham perdido dinheiro de verdade.
+
+130
+00:06:40,598 --> 00:06:43,706
+Mas não conseguiram rastrear seu dinheiro até essas carteiras exatas.
+
+131
+00:06:43,706 --> 00:06:46,558
+Então, aos olhos do tribunal, não tinham direito a elas.
+
+132
+00:06:46,918 --> 00:06:49,013
+A juíza lhes indicou outra porta.
+
+133
+00:06:49,013 --> 00:06:53,042
+Se o governo vencer, as vítimas podem pedir uma parte ao Departamento de Justiça.
+
+134
+00:06:53,042 --> 00:06:55,567
+Chama-se remissão. E não é garantida.
+
+135
+00:06:55,927 --> 00:07:00,825
+E mesmo assim, o que as vítimas recebem depende de quanto as moedas valerem quando forem finalmente vendidas.
+
+136
+00:07:01,185 --> 00:07:05,512
+Outros temem que as moedas acabem na nova reserva estratégica de bitcoin dos Estados Unidos.
+
+137
+00:07:05,512 --> 00:07:10,112
+A ordem que a criou abre uma exceção para o dinheiro devido a vítimas identificáveis.
+
+138
+00:07:10,472 --> 00:07:13,556
+E enquanto todos discutem, a pilha não para de mudar de tamanho.
+
+139
+00:07:13,916 --> 00:07:17,376
+Em outubro de 2025, valia US$ 15 bilhões.
+
+140
+00:07:17,376 --> 00:07:22,895
+No fim de dezembro de 2026, com o bitcoin perto de US$ 50.000, cerca de US$ 6 bilhões.
+
+141
+00:07:23,255 --> 00:07:24,971
+US$ 9 bilhões em valor, perdidos.
+
+142
+00:07:24,971 --> 00:07:27,215
+Sem que uma única moeda fosse gasta.
+
+143
+00:07:30,315 --> 00:07:32,679
+Então, no fim de dezembro.
+
+144
+00:07:32,679 --> 00:07:36,303
+127.000 bitcoins estão com os Estados Unidos.
+
+145
+00:07:36,303 --> 00:07:38,509
+O confisco não é definitivo.
+
+146
+00:07:38,869 --> 00:07:42,398
+Chen Zhi está preso na China, onde também foi acusado.
+
+147
+00:07:42,398 --> 00:07:44,345
+Nenhum veredicto foi tornado público.
+
+148
+00:07:44,345 --> 00:07:46,231
+A empresa dele nega as acusações.
+
+149
+00:07:46,591 --> 00:07:48,596
+A China diz que os Estados Unidos roubaram as moedas.
+
+150
+00:07:48,596 --> 00:07:50,717
+Os Estados Unidos dizem que as apreenderam legalmente.
+
+151
+00:07:50,717 --> 00:07:53,295
+Nenhum mostrou como as chaves mudaram de mãos.
+
+152
+00:07:53,655 --> 00:07:56,891
+As vítimas ainda esperam por uma porta que pode ou não se abrir.
+
+153
+00:07:57,251 --> 00:07:59,861
+Em algum lugar, alguém adivinhou uma chave fraca em 2020.
+
+154
+00:07:59,861 --> 00:08:01,223
+Ainda não sabemos quem.
+
+155
+00:08:01,583 --> 00:08:04,642
+E a mensagem ainda está lá, escrita na blockchain.
+
+156
+00:08:04,642 --> 00:08:05,866
+Por favor, devolvam nossos fundos.
+
+157
+00:08:06,226 --> 00:08:07,358
+Este é o Siphon Files.
+
+158
+00:08:07,358 --> 00:08:10,378
+Cada afirmação deste vídeo tem a fonte na descrição.

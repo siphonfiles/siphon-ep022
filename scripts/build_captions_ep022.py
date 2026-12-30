@@ -1,6 +1,6 @@
-"""Build translated SRTs for ep. 021 from one-line-per-cue text files and check them.
+"""Build translated SRTs for ep. 022 from one-line-per-cue text files and check them.
 
-Input:  episodes/publish/captions022/<lang>.txt  (156 lines, same order as the English SRT)
+Input:  episodes/publish/captions022/<lang>.txt  (158 lines, same order as the English SRT)
 Output: episodes/publish/captions022/022-captions-<lang>.srt (same timings as 022-captions-en.srt)
 
 Checks (printed, non-zero exit on hard errors):
@@ -36,7 +36,7 @@ for i, line in enumerate(en):
 if cur:
     groups.append(cur)
 
-NAMES = ["Satoshi", "Bitcoin", "Sergio Demian Lerner", "Patoshi", "Hal Finney", "Mike Hearn", "Gavin", "Newsweek", "Dorian Nakamoto", "Len Sassaman", "New York Times", "Adam Back", "David Schwartz", "Craig Wright", "Noah Doe", "Wyoming", "Galaxy Research", "Ian Cohen", "Binance", "Changpeng Zhao", "BIP-361", "Siphon Files"]
+NAMES = ["Chen Zhi", "Prince Group", "LuBian", "Arkham", "Picasso", "Siphon Files"]
 TIME_MAP = {}
 NON_LATIN = {"ru", "ja", "ko", "hi"}
 
