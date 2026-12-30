@@ -63,7 +63,7 @@ vo("d2", "Brand new coins have no history. No victim. No trail.", "S1, S8")
 vo("d3", "In twenty twenty, one mining pool called LuBian controlled almost six percent of all the bitcoin mining in the world. It ran machines in China and in Iran.", "S2")
 vo("d4", "The Justice Department says LuBian was part of Chen Zhi's empire. And that scam money was turned into mining, and mining into clean bitcoin.", "S1, S8")
 vo("d5", "Prosecutors quote him bragging about it. The profit, he allegedly said, is considerable, because there is no cost.", "S1")
-vo("d6", "By the end of twenty twenty, LuBian was sitting on well over a hundred thousand bitcoin.", "S2")
+vo("d6", "By the end of twenty twenty, the pool called LuBian was sitting on well over a hundred thousand bitcoin.", "S2")
 vo("d7", "And then, on the twenty-eighth of December, almost all of it disappeared.", "S2")
 
 # ------------------------------------------------------------------ act 4: the vanishing
@@ -87,7 +87,7 @@ vo("g2", "In August twenty twenty-five, the tracking firm Arkham made the theft 
 vo("g3", "Two months later, on the fourteenth of October, the Justice Department announced the charges against Chen Zhi.", "S1")
 vo("g4", "And it said the government already had the coins. One hundred and twenty-seven thousand, two hundred and seventy-one bitcoin. In American custody.", "S1")
 vo("g4b", "The indictment listed twenty-five wallet addresses. Blockchain analysts matched them to the coins that had left LuBian.", "S3, S4")
-vo("g5", "The same coins that had left LuBian in twenty twenty.", "S3, S4")
+vo("g5", "The same coins that had left the LuBian pool in twenty twenty.", "S3, S4")
 vo("g6", "The Justice Department did not explain how it got them. Or when. It has declined to say.", "S8")
 vo("g7", "In November twenty twenty-five, China's national computer virus response centre published its own version.", "S5")
 vo("g8", "It claimed the twenty twenty hack looked like the work of a state. Possibly the United States. Thieves, it said, stealing from thieves.", "S5")

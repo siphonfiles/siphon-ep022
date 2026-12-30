@@ -1,6 +1,6 @@
 # Ep. 022 — The $15 Billion Bitcoin Seizure (working title)
 
-Script v1, 81 lines, 1380 words. Facts: research/ep022-facts.md.
+Script v1, 81 lines, 1385 words. Facts: research/ep022-facts.md.
 
 - `t1` In early January, a man was escorted off a plane in Beijing. Chinese state television filmed every step.  _[S7]_
 - `t2` Three months earlier, he had been one of the most powerful businessmen in Cambodia. An adviser to the country's leaders. A philanthropist.  _[S1, S7]_
@@ -44,7 +44,7 @@ Script v1, 81 lines, 1380 words. Facts: research/ep022-facts.md.
 - `d3` In twenty twenty, one mining pool called LuBian controlled almost six percent of all the bitcoin mining in the world. It ran machines in China and in Iran.  _[S2]_
 - `d4` The Justice Department says LuBian was part of Chen Zhi's empire. And that scam money was turned into mining, and mining into clean bitcoin.  _[S1, S8]_
 - `d5` Prosecutors quote him bragging about it. The profit, he allegedly said, is considerable, because there is no cost.  _[S1]_
-- `d6` By the end of twenty twenty, LuBian was sitting on well over a hundred thousand bitcoin.  _[S2]_
+- `d6` By the end of twenty twenty, the pool called LuBian was sitting on well over a hundred thousand bitcoin.  _[S2]_
 - `d7` And then, on the twenty-eighth of December, almost all of it disappeared.  _[S2]_
 
 **[CARD 1.8s] 4 · THE VANISHING**
@@ -68,7 +68,7 @@ Script v1, 81 lines, 1380 words. Facts: research/ep022-facts.md.
 - `g3` Two months later, on the fourteenth of October, the Justice Department announced the charges against Chen Zhi.  _[S1]_
 - `g4` And it said the government already had the coins. One hundred and twenty-seven thousand, two hundred and seventy-one bitcoin. In American custody.  _[S1]_
 - `g4b` The indictment listed twenty-five wallet addresses. Blockchain analysts matched them to the coins that had left LuBian.  _[S3, S4]_
-- `g5` The same coins that had left LuBian in twenty twenty.  _[S3, S4]_
+- `g5` The same coins that had left the LuBian pool in twenty twenty.  _[S3, S4]_
 - `g6` The Justice Department did not explain how it got them. Or when. It has declined to say.  _[S8]_
 - `g7` In November twenty twenty-five, China's national computer virus response centre published its own version.  _[S5]_
 - `g8` It claimed the twenty twenty hack looked like the work of a state. Possibly the United States. Thieves, it said, stealing from thieves.  _[S5]_
