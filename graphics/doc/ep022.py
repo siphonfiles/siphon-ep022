@@ -27,7 +27,7 @@ S.ILL_DIR = _IMG
 S.END_NOTE = "Sources in the description"
 MAX_SHOT = 5.0
 
-OUTSIDE = {"t1_plane_stairs_night", "t2_phnom_penh_tower", "a3_office_tower_city", "a5_london_office_tower", "a5b_mansion_gate", "a6_yacht_night", "a7_barbed_wall", "b3b_brooklyn_street", "b4_compound_gate", "b8_power_lines", "d3_mining_farm_desert", "d3b_mining_farm_mountains", "e7_note_bottle", "g3_courthouse_brooklyn", "g7_beijing_skyline", "k4_broken_trail"}
+OUTSIDE = {"t1_plane_stairs_night", "t2_phnom_penh_tower", "a3_office_tower_city", "a5_london_office_tower", "a5b_mansion_gate", "a6_yacht_night", "a7_barbed_wall", "b3b_brooklyn_street", "b4_compound_gate", "b8_power_lines", "d3_mining_farm_desert", "d3b_mining_farm_mountains", "g3_courthouse_brooklyn", "g7_beijing_skyline", "k4_broken_trail"}
 FOG = {}
 _D = os.path.join(ROOT, "illustrations", "ep022")
 LIGHTS = {}
@@ -153,7 +153,7 @@ def build(tl):
     L("b2", P(G.pig_steps, source="[S1]"), IL("b2_phone_farm_desks", "in", statement="A stranger messages you."))
     L("b3", IL("b3_fake_chart_screen", "in", statement="An investment that only goes up."), ST("Every profit on the screen is fake.", R_, v=3))
     L("b3b", IL("b3b_brooklyn_street", "in", kicker="BROOKLYN \u00b7 250+ VICTIMS", source="[S1]"), ST("One money network in New York alone.", G_, v=1))
-    L("b4", IL("b5_cash_counting", "in", statement="Violent labour camps, prosecutors allege."), ST("People who caused trouble were beaten.", R_, v=0))
+    L("b4", IL("b5b_cash_bundles", "in", statement="Violent labour camps, prosecutors allege."), ST("People who caused trouble were beaten.", R_, v=0))
     L("b5", P(E.big_number_v, v=2, value=30, prefix="> $", suffix=" MILLION / DAY", decimals=0, caption="PROSECUTORS ALLEGE \u00b7 AT ONE POINT", source="[S1]"),
         IL("b8_power_lines", "in", statement="Every single day."))
     L("b6", IL("b6_lawyer_letter", "in", kicker="THE PRINCE GROUP DENIES THE CHARGES", source="[S8]"), ST("Chen Zhi has denied all of this.", A, v=2))
@@ -199,7 +199,7 @@ def build(tl):
     L("g7", IL("g7_beijing_skyline", "in", kicker="NOVEMBER 2025 \u00b7 CHINA'S CVERC", source="[S5]"), ST("Then Beijing told its own version.", R_, v=3))
     L("g8", IL("g8_spy_terminal", "in", statement="\u201cA state-level hacker operation.\u201d"), ST("Thieves stealing from thieves, it claimed.", R_, v=2))
     L("g9", IL("g9_two_flags_table", "in", statement="No mention of the scam compounds."), ST("The U.S. says the seizure was lawful.", G_, v=3))
-    L("g10", IL("g10_shadow_hacker_room", "in", kicker="A THIRD POSSIBILITY \u00b7 ELLIPTIC", source="[S3]"), ST("An unknown hacker, first.", G_, v=0))
+    L("g10", IL("g10b_hacker_hood_back", "in", kicker="A THIRD POSSIBILITY \u00b7 ELLIPTIC", source="[S3]"), ST("An unknown hacker, first.", G_, v=0))
     L("g11", P(G.three_versions, source="[S1] [S3] [S5]"), IL("f5_keyhole_light", "in", statement="No proof made public."))
 
     # ---------------- 6 · THE HANDCUFFS ----------------
@@ -219,7 +219,7 @@ def build(tl):
     C("c7", 7, "WHO GETS PAID")
     L("k1", IL("k1_crowd_of_chairs", "in", statement="So who gets the money?"))
     L("k2", IL("k2_claim_forms", "in", kicker="HUNDREDS OF ALLEGED VICTIMS \u00b7 THOUSANDS MORE CLAIMS", source="[S8]"), ST("Victims of Iranian terrorism filed claims too.", G_, v=0))
-    L("k3", P(G.court_steps, upto=5, source="[S9] [S10] [S11]"), IL("k3_gavel_bench", "in", kicker="25 SEPTEMBER 2026 \u00b7 BROOKLYN", source="[S9]"))
+    L("k3", P(G.court_steps, upto=5, source="[S9] [S10] [S11]"), IL("k3b_gavel_empty", "in", kicker="25 SEPTEMBER 2026 \u00b7 BROOKLYN", source="[S9]"))
     L("k4", IL("k4_broken_trail", "in", statement="Real losses. No trail into these wallets."), ST("No claim, in the eyes of the court.", R_, v=1))
     L("k5", IL("k5_side_door", "in", kicker="REMISSION \u00b7 IF THE GOVERNMENT WINS", source="[S9] [S10]"), ST("Not guaranteed.", G_, v=2))
     L("k5b", IL("k5b_scales_coins", "in", statement="It depends on the price when they're sold."), ST("And who is first in line.", A, v=1))
