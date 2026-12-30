@@ -1,10 +1,10 @@
 # Ep. 022 — The $15 Billion Bitcoin Seizure (working title)
 
-Script v1, 81 lines, 1387 words. Facts: research/ep022-facts.md.
+Script v1, 81 lines, 1380 words. Facts: research/ep022-facts.md.
 
-- `t1` On the seventh of January, a man was escorted off a plane in Beijing. Chinese state television filmed every step.  _[S7]_
+- `t1` In early January, a man was escorted off a plane in Beijing. Chinese state television filmed every step.  _[S7]_
 - `t2` Three months earlier, he had been one of the most powerful businessmen in Cambodia. An adviser to the country's leaders. A philanthropist.  _[S1, S7]_
-- `t3` And three months before that, the United States had announced that it held his money. One hundred and twenty-seven thousand bitcoin.  _[S1]_
+- `t3` And in October, the United States had announced that it held his money. One hundred and twenty-seven thousand bitcoin.  _[S1]_
 - `t4` About fifteen billion dollars. The largest forfeiture in the history of the Justice Department.  _[S1]_
 - `t5` But here is the part nobody has explained. Those coins had not moved in years. Nobody had broken into a bank. Nobody had seized a laptop.  _[S3, S8]_
 - `t6` So how did the American government end up holding the keys?  _[S8]_
@@ -19,7 +19,7 @@ Script v1, 81 lines, 1387 words. Facts: research/ep022-facts.md.
 - `a1` His name is Chen Zhi. Born in China, he built his fortune in Cambodia, and later held passports from several other countries.  _[S1, S7]_
 - `a2` Around twenty fifteen, he founded the Prince Group. Property. Banking. Hotels. Even aviation.  _[S1]_
 - `a3` Officially, it was one of the biggest companies in the country. Dozens of businesses, in more than thirty countries.  _[S1]_
-- `a4` He gave millions to charity. He collected business awards. He moved in the highest circles of government.  _[S7]_
+- `a4` He moved in the highest circles of government, and of business.  _[S7]_
 - `a5` And in London, his companies bought a one hundred million pound office tower in the City, and a twelve million pound mansion.  _[S6]_
 - `a5b` Prosecutors say the money also bought yachts, private jets, luxury watches, and a Picasso, through an auction house in New York.  _[S1]_
 - `a6` But American prosecutors say the real business was somewhere else.  _[S1]_
@@ -27,7 +27,7 @@ Script v1, 81 lines, 1387 words. Facts: research/ep022-facts.md.
 
 **[CARD 1.8s] 2 · THE COMPOUNDS**
 
-- `b1` According to the indictment, hundreds of workers were trafficked into these compounds and forced to run scams.  _[S1]_
+- `b1` According to the indictment, workers were trafficked into these compounds and forced to run scams.  _[S1]_
 - `b2` The scams are known as pig butchering. A stranger messages you. Becomes your friend. Then shows you an investment that only goes up.  _[S1]_
 - `b3` Every deposit is real. Every profit on the screen is not.  _[S1]_
 - `b3b` Prosecutors say one money network in Brooklyn alone handled funds from more than two hundred and fifty victims.  _[S1]_
@@ -104,7 +104,7 @@ Script v1, 81 lines, 1387 words. Facts: research/ep022-facts.md.
 **[CARD 2.4s] STATUS · 30 DECEMBER 2026**
 
 - `f1` So, as of the end of December. One hundred and twenty-seven thousand bitcoin are held by the United States. The forfeiture is not final.  _[S10, S11]_
-- `f2` Chen Zhi is held in China. He has never been tried in public. His company denies the charges.  _[S7, S8]_
+- `f2` Chen Zhi is held in China, where he has also been charged. No verdict has been made public. His company denies the charges.  _[S7, S8]_
 - `f3` China says America stole the coins. America says it seized them lawfully. Neither has shown how the keys changed hands.  _[S5, S8]_
 - `f4` The victims are still waiting for a door that may or may not open.  _[S9, S10]_
 - `f5` Somewhere, someone guessed a weak key in twenty twenty. We still don't know who.  _[S2, S3]_
