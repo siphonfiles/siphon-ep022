@@ -123,10 +123,10 @@ def pig_steps(ctx, t, d, source=None):
     for i, (n, s, col) in enumerate(steps):
         q = ease_out(prog(t, 0.2 + 0.7 * i, 0.45))
         x = 240 + i * 370
-        _box(ctx, x, 330, 330, 330, col, a * q, fill=0.07, lw=2.5, r=14)
+        _box(ctx, x, 330, 340, 330, col, a * q, fill=0.07, lw=2.5, r=14)
         text(ctx, n, x + 30, 410, col, a * q, face=MONO, size=48)
         for j, ln in enumerate(s.split("\n")):
-            text(ctx, ln, x + 30, 520 + j * 58, INK, a * q, face=HEAD, size=42, bold=True)
+            text(ctx, ln, x + 26, 520 + j * 52, INK, a * q, face=HEAD, size=32, bold=True)
         if i:
             _arrow(ctx, x - 34, 495, x - 6, 495, GREY, a * q * 0.7, 2.5)
     q = ease_out(prog(t, 3.0, 0.5))
@@ -254,7 +254,7 @@ def custody_card(ctx, t, d, source=None):
     q = ease_out(prog(t, 0.2, 0.9))
     text(ctx, f"{int(127271 * q):,} BTC", 240, 420, INK, a, face=MONO, size=140)
     q1 = ease_out(prog(t, 0.9, 0.4))
-    _stamp(ctx, "IN U.S. CUSTODY", 1360, 600, AMBER, a, q1, size=54, rot=-0.06)
+    _stamp(ctx, "IN U.S. CUSTODY", 1480, 380, AMBER, a, q1, size=54, rot=-0.06)
     q2 = ease_out(prog(t, 1.6, 0.4))
     _label(ctx, "25 WALLET ADDRESSES LISTED IN THE INDICTMENT", 245, 600, a * q2, GREY, 24)
     q3 = ease_out(prog(t, 2.2, 0.4))
@@ -276,7 +276,7 @@ def three_versions(ctx, t, d, source=None):
         _key(ctx, x + 70, 370, 26, col, a * q)
         _label(ctx, h, x + 30, 470, a * q, col, 22, maxw=400)
         for j, ln in enumerate(body.split("\n")):
-            text(ctx, ln, x + 30, 560 + j * 62, INK, a * q, face=HEAD, size=36, bold=False)
+            text(ctx, ln, x + 30, 560 + j * 58, INK, a * q, face=HEAD, size=31, bold=False)
     _src_at(ctx, source, a)
 
 
@@ -301,7 +301,8 @@ def route_map(ctx, t, d, source=None):
     for name, (x, y) in pts.items():
         col = AMBER if name == "BEIJING" else (GREY if name == "NEW YORK" else INK)
         _dot(ctx, x, y, 14, col, a)
-        text(ctx, name, x, y + 60, col, a, align="center", face=MONO, size=30)
+        ly = y - 40 if name == "BEIJING" else y + 60
+        text(ctx, name, x, ly, col, a, align="center", face=MONO, size=30)
     q1 = ease_out(prog(t, 0.3, 0.5))
     text(ctx, "CHARGED HERE", 360, 400, GREY, a * q1, align="center", face=HEAD, size=30)
     q2 = ease_in_out(prog(t, 1.0, 1.0))
