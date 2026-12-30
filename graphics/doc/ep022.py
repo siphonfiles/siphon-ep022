@@ -118,7 +118,7 @@ def build(tl):
 
     # ---------------- COLD OPEN ----------------
     T.append((0.0, st["t1"], blank, {}))
-    L("t1", IL("t1_plane_stairs_night", "in", kicker="7 JANUARY 2026 \u00b7 BEIJING", source="[S7]"),
+    L("t1", IL("t1_plane_stairs_night", "in", kicker="JANUARY 2026 \u00b7 BEIJING", source="[S7]"),
         ST("Chinese state television filmed every step.", G_, v=0))
     L("t2", IL("t2_phnom_penh_tower", "in", statement="One of the most powerful businessmen in Cambodia."),
         ST("An adviser. A philanthropist.", G_, v=1))
@@ -135,11 +135,11 @@ def build(tl):
 
     # ---------------- 1 · THE PRINCE ----------------
     C("c1", 1, "THE PRINCE")
-    L("a1", IL("a1_passports_table", "in", kicker="CHEN ZHI \u00b7 CHARGED, NEVER TRIED", source="[S1] [S7]"),
+    L("a1", IL("a1_passports_table", "in", kicker="CHEN ZHI \u00b7 CHARGED \u00b7 NOT CONVICTED", source="[S1] [S7]"),
         ST("Born in China. Rich in Cambodia. Many passports.", G_, v=2))
     L("a2", IL("a2_luxury_lobby", "in", statement="The Prince Group."), P(G.prince_card, source="[S1]"))
     L("a3", IL("a3_office_tower_city", "in", statement="One of the biggest companies in the country."), ST("Dozens of businesses. 30+ countries.", A, v=3))
-    L("a4", IL("a4_charity_gala_hall", "in", statement="Charity. Awards. Ministers."), ST("The highest circles of government.", G_, v=0))
+    L("a4", IL("a4_charity_gala_hall", "in", statement="Government. Business."), ST("The highest circles.", G_, v=0))
     L("a5", P(G.london_assets, source="[S6]"), IL("a5_london_office_tower", "in", kicker="THE CITY OF LONDON", source="[S6]"),
         IL("a5b_mansion_gate", "in", kicker="AVENUE ROAD \u00b7 \u00a312M", source="[S6]"))
     L("a5b", P(G.spending_list, source="[S1]"), IL("a5c_picasso_auction", "in", statement="A Picasso, through New York."),
@@ -156,7 +156,7 @@ def build(tl):
     L("b4", IL("b5_cash_counting", "in", statement="Violent labour camps, prosecutors allege."), ST("People who caused trouble were beaten.", R_, v=0))
     L("b5", P(E.big_number_v, v=2, value=30, prefix="> $", suffix=" MILLION / DAY", decimals=0, caption="PROSECUTORS ALLEGE \u00b7 AT ONE POINT", source="[S1]"),
         IL("b8_power_lines", "in", statement="Every single day."))
-    L("b6", IL("b6_lawyer_letter", "in", kicker="THE PRINCE GROUP \u00b7 \u201cTHE CHARGES ARE FALSE\u201d", source="[S8]"), ST("Chen Zhi denies all of it.", A, v=2))
+    L("b6", IL("b6_lawyer_letter", "in", kicker="THE PRINCE GROUP DENIES THE CHARGES", source="[S8]"), ST("Chen Zhi has denied all of this.", A, v=2))
     L("b7", IL("b7_washing_machine", "in", statement="Money on that scale has to look clean."))
     L("b8", IL("d1_mining_racks", "in", statement="A machine that makes money out of electricity."), ST("Bitcoin mining.", A, v=3))
 
@@ -190,7 +190,7 @@ def build(tl):
     C("c5", 5, "WHO HAS THE KEYS")
     L("g1", P(G.dormant_line, source="[S2] [S3] [S1]"), IL("g2_analytics_screens", "in", kicker="MID-2024 \u00b7 FIRST MOVE", source="[S3]"))
     L("g2", IL("g11_three_folders", "in", kicker="AUGUST 2025 \u00b7 ARKHAM", source="[S2]"),
-        ST("\u201cThe biggest bitcoin hack in history.\u201d", I_, v=0))
+        ST("The biggest bitcoin hack in history, it said.", I_, v=0))
     L("g3", IL("g3_courthouse_brooklyn", "in", kicker="14 OCTOBER 2025 \u00b7 CHARGES UNSEALED", source="[S1]"), ST("Wire fraud. Money laundering.", G_, v=1))
     L("g4", P(G.custody_card, source="[S1] [S4] [S8]"), IL("g4_evidence_safe", "in", statement="Already in American custody."))
     L("g4b", IL("g5_two_wallets_match", "in", kicker="25 ADDRESSES \u00b7 MATCHED TO LUBIAN", source="[S3] [S4]"), ST("The same wallets the analysts had been watching.", A, v=2))
@@ -209,7 +209,7 @@ def build(tl):
     L("h2b", IL("h2b_helicopter_hangar", "in", statement="Even a helicopter."))
     L("h3", IL("h3_empty_courtroom_ny", "in", statement="Charged in New York."), ST("But not in New York.", R_, v=2))
     L("h4", P(G.route_map, source="[S7]"), IL("h4_handcuffs_table", "in", kicker="6 JANUARY 2026 \u00b7 ARRESTED IN CAMBODIA", source="[S7]"))
-    L("h5", IL("h5_corridor_prison", "in", kicker="CHINA \u00b7 \u201cPROSECUTED UNDER CHINESE LAW\u201d", source="[S7]"), ST("No public verdict.", G_, v=3))
+    L("h5", IL("h5_corridor_prison", "in", kicker="CHINA SAYS HE WILL BE PROSECUTED THERE", source="[S7]"), ST("No public verdict.", G_, v=3))
     L("h6", IL("h6_lawyer_desk_night", "in", statement="His lawyers fight for the bitcoin in America."))
     L("h7", ST("\u201cCoins that sat still since 2020.\u201d", I_, v=3), IL("h8_cash_grab_safe", "in", statement="How did the government take them?"))
     L("h8", IL("k6_reserve_vault", "in", kicker="THE PRINCE GROUP", source="[S8]"),
@@ -232,7 +232,7 @@ def build(tl):
     # ---------------- ENDING ----------------
     L("c8a", P(G.status_board, source="[S7] [S9] [S10] [S11]"))
     L("f1", IL("f1_sealed_vault", "in", kicker="127,271 BTC \u00b7 AS OF 30 DECEMBER 2026", source="[S10] [S11]"), ST("The forfeiture is not final.", G_, v=1))
-    L("f2", IL("f2_empty_cell", "in", statement="Held in China. Never tried in public."), ST("His company calls the charges false.", G_, v=2))
+    L("f2", IL("f2_empty_cell", "in", statement="Held in China. Charged there too."), ST("No verdict made public.", G_, v=2))
     L("f3", ST("16 December: the court fight goes on.", A, v=3), IL("f6_blockchain_chain", "in", statement="Neither side has shown how the keys moved."))
     L("f4", IL("f4_waiting_room", "in", statement="The victims are still waiting."))
     L("f5", IL("t5_untouched_wallet_dust", "in", statement="Someone guessed a weak key in 2020."))

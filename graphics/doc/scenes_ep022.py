@@ -362,7 +362,7 @@ def status_board(ctx, t, d, source=None):
     a = fade_io(t, d)
     _label(ctx, "STATUS \u00b7 AS OF 30 DECEMBER 2026", 240, 180, a, AMBER, 22)
     rows = [("127,271", "bitcoin held by the United States", AMBER), ("NOT FINAL", "the forfeiture case", INK),
-            ("CHINA", "where Chen Zhi is held \u00b7 no public verdict", RED), ("0", "victims paid so far", INK),
+            ("CHINA", "where Chen Zhi is held and charged \u00b7 no verdict public", RED), ("0", "victims paid so far", INK),
             ("?", "how the keys changed hands", GREY)]
     for i, (n, s, col) in enumerate(rows):
         q = ease_out(prog(t, 0.15 + 0.22 * i, 0.4))
