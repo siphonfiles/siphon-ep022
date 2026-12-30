@@ -1,4 +1,4 @@
-"""English captions (SRT) for ep. 021 (Satoshi): one cue per sentence (long sentences split
+"""English captions (SRT) for ep. 022 (Chen Zhi): one cue per sentence (long sentences split
 at a comma), timed by character share inside each spoken line.
 Usage: python3 scripts/make_captions_ep022.py -> episodes/publish/022-captions-en.srt"""
 import json, os, re
@@ -6,25 +6,20 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 tl = json.load(open(os.path.join(ROOT, "graphics/doc/ep022_full.timeline.json")))
 MAXC = 80
 
-SHOW = [("On the fifth of December", "On 5 December"), ("to the fifth of December", "to 5 December"),
-        ("Fifty bitcoin, mined in December two thousand and nine", "50 bitcoin, mined in December 2009"),
-        ("almost seventeen years", "almost 17 years"), ("Seventeen years later", "17 years later"),
-        ("about one point one million bitcoin", "about 1.1 million bitcoin"), ("About one point one million bitcoin", "About 1.1 million bitcoin"),
-        ("around one point one million coins", "around 1.1 million coins"),
-        ("Around fifty billion dollars", "Around $50 billion"), ("around fifty billion dollars", "around $50 billion"),
-        ("leaving fifty billion dollars", "leaving $50 billion"), ("Fifty billion dollars", "$50 billion"),
-        ("Untouched since twenty ten", "Untouched since 2010"), ("untouched since twenty ten", "untouched since 2010"),
-        ("In January two thousand and nine", "In January 2009"), ("Every ten minutes", "Every 10 minutes"),
-        ("Fifty at a time", "50 at a time"), ("In twenty thirteen", "In 2013"), ("ten coins", "10 coins"),
-        ("the twelfth of December, twenty ten", "12 December 2010"), ("April twenty eleven", "April 2011"),
-        ("since twenty eleven", "since 2011"), ("more than fifteen years", "more than 15 years"),
-        ("In twenty fourteen", "In 2014"), ("In twenty twenty-four", "In 2024"), ("twelve-month", "12-month"),
-        ("for two years", "for 2 years"), ("In twenty twenty-six", "In 2026"),
-        ("more than thirty-nine thousand", "more than 39,000"), ("about three point seven million coins", "about 3.7 million coins"),
-        ("under ten dollars", "under $10"), ("forty-four of them", "44 of them"),
-        ("six to twelve months", "6 to 12 months"), ("BIP three six one", "BIP-361"),
-        ("the third of December", "3 December"), ("a hundred and thirty early fifty-coin rewards", "130 early 50-coin rewards"),
-        ("the twentieth of December", "20 December"), ("twenty twenty-seven", "2027")]
+SHOW = [("One hundred and twenty-seven thousand, two hundred and seventy-one bitcoin", "127,271 bitcoin"),
+        ("One hundred and twenty-seven thousand bitcoin", "127,000 bitcoin"),
+        ("About fifteen billion dollars", "About $15 billion"), ("fifteen billion dollars", "$15 billion"),
+        ("Around twenty fifteen", "Around 2015"), ("more than thirty countries", "more than 30 countries"),
+        ("a one hundred million pound office tower", "a £100 million office tower"), ("a twelve million pound mansion", "a £12 million mansion"),
+        ("more than two hundred and fifty victims", "more than 250 victims"), ("more than thirty million dollars a day", "more than $30 million a day"),
+        ("almost six percent", "almost 6%"), ("a hundred thousand bitcoin", "100,000 bitcoin"),
+        ("the twenty-eighth of December", "28 December"), ("about three and a half billion dollars", "about $3.5 billion"),
+        ("three and a half years", "3\u00bd years"), ("twenty twenty-four", "2024"), ("twenty twenty-five", "2025"),
+        ("twenty twenty-six", "2026"), ("twenty twenty", "2020"), ("the fourteenth of October", "14 October"),
+        ("twenty-five wallet addresses", "25 wallet addresses"), ("more than one hundred and forty", "more than 140"), ("More than one hundred and forty", "More than 140"),
+        ("nineteen properties", "19 properties"), ("Seventeen flats", "17 flats"), ("the sixth of January", "6 January"),
+        ("nine victims", "9 victims"), ("near fifty thousand", "near $50,000"), ("about six billion", "about $6 billion"),
+        ("Nine billion dollars", "$9 billion"), ("almost five years", "almost 5 years")]
 
 def chunks(text):
     for a, b in SHOW:

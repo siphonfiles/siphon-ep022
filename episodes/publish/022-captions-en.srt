@@ -1,0 +1,632 @@
+1
+00:00:00,600 --> 00:00:03,867
+In early January, a man was escorted off a plane in Beijing.
+
+2
+00:00:03,867 --> 00:00:06,209
+Chinese state television filmed every step.
+
+3
+00:00:06,569 --> 00:00:07,689
+Three months earlier,
+
+4
+00:00:07,689 --> 00:00:10,944
+he had been one of the most powerful businessmen in Cambodia.
+
+5
+00:00:10,944 --> 00:00:12,864
+An adviser to the country's leaders.
+
+6
+00:00:12,864 --> 00:00:13,771
+A philanthropist.
+
+7
+00:00:14,131 --> 00:00:18,881
+And in October, the United States had announced that it held his money.
+
+8
+00:00:18,881 --> 00:00:19,952
+127,000 bitcoin.
+
+9
+00:00:20,312 --> 00:00:21,370
+About $15 billion.
+
+10
+00:00:21,370 --> 00:00:25,134
+The largest forfeiture in the history of the Justice Department.
+
+11
+00:00:25,494 --> 00:00:28,002
+But here is the part nobody has explained.
+
+12
+00:00:28,002 --> 00:00:30,092
+Those coins had not moved in years.
+
+13
+00:00:30,092 --> 00:00:31,884
+Nobody had broken into a bank.
+
+14
+00:00:31,884 --> 00:00:33,496
+Nobody had seized a laptop.
+
+15
+00:00:33,856 --> 00:00:37,195
+So how did the American government end up holding the keys?
+
+16
+00:00:37,555 --> 00:00:38,658
+China has an answer.
+
+17
+00:00:38,658 --> 00:00:40,588
+The Justice Department has another.
+
+18
+00:00:40,588 --> 00:00:42,628
+And the man in handcuffs has a third.
+
+19
+00:00:42,988 --> 00:00:46,183
+This is the story of the biggest pile of seized money in history.
+
+20
+00:00:46,183 --> 00:00:47,608
+And of everyone who wants it.
+
+21
+00:00:52,858 --> 00:00:54,009
+His name is Chen Zhi.
+
+22
+00:00:54,009 --> 00:00:56,638
+Born in China, he built his fortune in Cambodia,
+
+23
+00:00:56,638 --> 00:00:59,597
+and later held passports from several other countries.
+
+24
+00:00:59,957 --> 00:01:03,055
+Around 2015, he founded the Prince Group.
+
+25
+00:01:03,055 --> 00:01:06,153
+Property. Banking. Hotels. Even aviation.
+
+26
+00:01:06,513 --> 00:01:09,863
+Officially, it was one of the biggest companies in the country.
+
+27
+00:01:09,863 --> 00:01:12,416
+Dozens of businesses, in more than 30 countries.
+
+28
+00:01:12,776 --> 00:01:15,864
+He moved in the highest circles of government, and of business.
+
+29
+00:01:16,224 --> 00:01:21,209
+And in London, his companies bought a £100 million office tower in the City,
+
+30
+00:01:21,209 --> 00:01:22,915
+and a £12 million mansion.
+
+31
+00:01:23,275 --> 00:01:26,615
+Prosecutors say the money also bought yachts, private jets,
+
+32
+00:01:26,615 --> 00:01:30,465
+luxury watches, and a Picasso, through an auction house in New York.
+
+33
+00:01:30,825 --> 00:01:34,209
+But American prosecutors say the real business was somewhere else.
+
+34
+00:01:34,569 --> 00:01:38,726
+Behind high walls and barbed wire, in compounds across Cambodia.
+
+35
+00:01:41,226 --> 00:01:42,621
+According to the indictment,
+
+36
+00:01:42,621 --> 00:01:46,057
+workers were trafficked into these compounds and forced to run scams.
+
+37
+00:01:46,417 --> 00:01:48,461
+The scams are known as pig butchering.
+
+38
+00:01:48,461 --> 00:01:50,881
+A stranger messages you. Becomes your friend.
+
+39
+00:01:50,881 --> 00:01:53,409
+Then shows you an investment that only goes up.
+
+40
+00:01:53,769 --> 00:01:55,165
+Every deposit is real.
+
+41
+00:01:55,165 --> 00:01:57,322
+Every profit on the screen is not.
+
+42
+00:01:57,682 --> 00:02:03,433
+Prosecutors say one money network in Brooklyn alone handled funds from more than 250 victims.
+
+43
+00:02:03,793 --> 00:02:07,167
+Prosecutors allege the compounds worked like violent labour camps.
+
+44
+00:02:07,167 --> 00:02:09,366
+That people who caused trouble were beaten.
+
+45
+00:02:09,726 --> 00:02:11,133
+And that, at one point,
+
+46
+00:02:11,133 --> 00:02:14,682
+the operation was bringing in more than $30 million a day.
+
+47
+00:02:15,042 --> 00:02:16,770
+Chen Zhi has denied all of this.
+
+48
+00:02:16,770 --> 00:02:18,983
+The Prince Group calls the charges false.
+
+49
+00:02:19,343 --> 00:02:21,548
+But money on that scale has a problem.
+
+50
+00:02:21,548 --> 00:02:22,767
+It has to look clean.
+
+51
+00:02:23,127 --> 00:02:24,527
+And according to prosecutors,
+
+52
+00:02:24,527 --> 00:02:28,291
+one of the ways to clean it was a machine that makes money out of electricity.
+
+53
+00:02:30,791 --> 00:02:31,683
+Bitcoin mining.
+
+54
+00:02:31,683 --> 00:02:35,071
+Rooms full of computers, competing to secure the network.
+
+55
+00:02:35,071 --> 00:02:36,973
+The winner gets brand new coins.
+
+56
+00:02:37,333 --> 00:02:40,226
+Brand new coins have no history. No victim.
+
+57
+00:02:40,226 --> 00:02:40,831
+No trail.
+
+58
+00:02:41,191 --> 00:02:47,383
+In 2020, one mining pool called LuBian controlled almost 6% of all the bitcoin mining in the world.
+
+59
+00:02:47,383 --> 00:02:49,697
+It ran machines in China and in Iran.
+
+60
+00:02:50,057 --> 00:02:53,664
+The Justice Department says LuBian was part of Chen Zhi's empire.
+
+61
+00:02:53,664 --> 00:02:57,770
+And that scam money was turned into mining, and mining into clean bitcoin.
+
+62
+00:02:58,130 --> 00:03:00,369
+Prosecutors quote him bragging about it.
+
+63
+00:03:00,369 --> 00:03:04,454
+The profit, he allegedly said, is considerable, because there is no cost.
+
+64
+00:03:04,814 --> 00:03:10,589
+By the end of 2020, the pool called LuBian was sitting on well over 100,000 bitcoin.
+
+65
+00:03:10,949 --> 00:03:14,845
+And then, on 28 December, almost all of it disappeared.
+
+66
+00:03:17,345 --> 00:03:21,053
+127,000 bitcoin left LuBian's wallets.
+
+67
+00:03:21,053 --> 00:03:24,176
+At the time, about $3.5 billion.
+
+68
+00:03:24,536 --> 00:03:27,037
+Nobody announced it. No police report.
+
+69
+00:03:27,037 --> 00:03:27,827
+No headline.
+
+70
+00:03:28,187 --> 00:03:31,340
+Years later, blockchain investigators found a likely reason.
+
+71
+00:03:31,340 --> 00:03:35,228
+The pool's private keys had been made with a weak random number generator.
+
+72
+00:03:35,588 --> 00:03:38,865
+Weak enough that someone with enough computing power could guess them.
+
+73
+00:03:39,225 --> 00:03:42,384
+What LuBian did next is still written on the blockchain.
+
+74
+00:03:42,744 --> 00:03:47,887
+It spent tens of thousands of dollars on hundreds of tiny transactions to the thief's addresses.
+
+75
+00:03:47,887 --> 00:03:49,709
+Each one carried the same message.
+
+76
+00:03:50,069 --> 00:03:52,060
+Please return our funds. We'll pay a reward.
+
+77
+00:03:52,420 --> 00:03:53,299
+Nobody replied.
+
+78
+00:03:53,299 --> 00:03:56,287
+Two months later, LuBian vanished from the network.
+
+79
+00:03:56,647 --> 00:03:58,732
+And the coins? They didn't move.
+
+80
+00:03:58,732 --> 00:04:01,533
+For 3½ years, they sat in the same wallets.
+
+81
+00:04:01,533 --> 00:04:02,184
+Untouched.
+
+82
+00:04:02,544 --> 00:04:05,353
+Most thieves cash out. These ones just waited.
+
+83
+00:04:05,713 --> 00:04:08,319
+Whoever held those keys was in no hurry at all.
+
+84
+00:04:10,819 --> 00:04:14,099
+In the summer of 2024, the coins finally moved.
+
+85
+00:04:14,099 --> 00:04:16,890
+Not to an exchange. Just to new wallets.
+
+86
+00:04:17,250 --> 00:04:21,156
+In August 2025, the tracking firm Arkham made the theft public.
+
+87
+00:04:21,156 --> 00:04:23,947
+The biggest bitcoin hack in history, it said.
+
+88
+00:04:23,947 --> 00:04:25,559
+Hidden for almost 5 years.
+
+89
+00:04:25,919 --> 00:04:27,712
+Two months later, on 14 October,
+
+90
+00:04:27,712 --> 00:04:31,186
+the Justice Department announced the charges against Chen Zhi.
+
+91
+00:04:31,546 --> 00:04:35,727
+And it said the government already had the coins.
+
+92
+00:04:35,727 --> 00:04:38,884
+127,271 bitcoin. In American custody.
+
+93
+00:04:39,244 --> 00:04:41,695
+The indictment listed 25 wallet addresses.
+
+94
+00:04:41,695 --> 00:04:45,605
+Blockchain analysts matched them to the coins that had left LuBian.
+
+95
+00:04:45,965 --> 00:04:49,432
+The same coins that had left the LuBian pool in 2020.
+
+96
+00:04:49,792 --> 00:04:52,899
+The Justice Department did not explain how it got them.
+
+97
+00:04:52,899 --> 00:04:54,706
+Or when. It has declined to say.
+
+98
+00:04:55,066 --> 00:05:00,778
+In November 2025, China's national computer virus response centre published its own version.
+
+99
+00:05:01,138 --> 00:05:04,621
+It claimed the 2020 hack looked like the work of a state.
+
+100
+00:05:04,621 --> 00:05:06,271
+Possibly the United States.
+
+101
+00:05:06,271 --> 00:05:08,715
+Thieves, it said, stealing from thieves.
+
+102
+00:05:09,075 --> 00:05:11,380
+The report did not mention the scam compounds.
+
+103
+00:05:11,380 --> 00:05:14,187
+The Justice Department maintains the seizure was lawful.
+
+104
+00:05:14,547 --> 00:05:17,217
+And one analytics firm raised a third possibility.
+
+105
+00:05:17,217 --> 00:05:21,488
+That an unknown hacker took the coins first, and investigators found them later.
+
+106
+00:05:21,848 --> 00:05:22,756
+Three versions.
+
+107
+00:05:22,756 --> 00:05:24,994
+No proof made public for any of them.
+
+108
+00:05:27,494 --> 00:05:32,127
+The same day as the charges, Washington and London sanctioned the Prince Group.
+
+109
+00:05:32,127 --> 00:05:34,179
+More than 140 people and companies.
+
+110
+00:05:34,539 --> 00:05:37,220
+In London, 19 properties were frozen.
+
+111
+00:05:37,220 --> 00:05:40,119
+The office tower. The mansion. 17 flats.
+
+112
+00:05:40,479 --> 00:05:42,810
+Later, even a helicopter was frozen.
+
+113
+00:05:43,170 --> 00:05:45,081
+Chen Zhi was charged in New York.
+
+114
+00:05:45,081 --> 00:05:46,644
+But he was not in New York.
+
+115
+00:05:47,004 --> 00:05:49,203
+On 6 January, Cambodia arrested him.
+
+116
+00:05:49,203 --> 00:05:51,952
+It stripped him of his Cambodian citizenship.
+
+117
+00:05:51,952 --> 00:05:55,556
+And the next day, it sent him not to America, but to China.
+
+118
+00:05:55,916 --> 00:05:59,276
+China's police say he will be prosecuted under Chinese law.
+
+119
+00:05:59,276 --> 00:06:02,920
+As of the end of December, no public verdict has been announced.
+
+120
+00:06:03,280 --> 00:06:07,311
+And from a distance, his lawyers fight for the bitcoin in an American court.
+
+121
+00:06:07,671 --> 00:06:13,113
+Their argument: the government has never explained how it took coins that sat still since 2020,
+
+122
+00:06:13,113 --> 00:06:16,607
+and is using frauds from later years to justify keeping them.
+
+123
+00:06:16,967 --> 00:06:20,022
+The Prince Group calls the whole case cover for a giant cash grab.
+
+124
+00:06:22,522 --> 00:06:23,605
+So who gets the money?
+
+125
+00:06:23,605 --> 00:06:26,459
+The people who lost it would seem like the obvious answer.
+
+126
+00:06:26,819 --> 00:06:29,146
+Hundreds of alleged victims hired lawyers.
+
+127
+00:06:29,146 --> 00:06:33,300
+Lawyers for thousands of victims of Iranian terrorism filed claims as well.
+
+128
+00:06:33,660 --> 00:06:38,965
+In September, a federal judge in Brooklyn rejected 9 victims who tried to fight for the coins.
+
+129
+00:06:39,325 --> 00:06:40,598
+They had lost real money.
+
+130
+00:06:40,598 --> 00:06:43,706
+But they couldn't trace their money into these exact wallets.
+
+131
+00:06:43,706 --> 00:06:46,558
+So, in the eyes of the court, they had no claim to them.
+
+132
+00:06:46,918 --> 00:06:49,013
+The judge pointed them to another door.
+
+133
+00:06:49,013 --> 00:06:53,042
+If the government wins, victims can ask the Justice Department for a share.
+
+134
+00:06:53,042 --> 00:06:55,567
+It's called remission. And it isn't guaranteed.
+
+135
+00:06:55,927 --> 00:07:00,825
+And even then, what victims receive depends on what the coins are worth when they are finally sold.
+
+136
+00:07:01,185 --> 00:07:05,512
+Others worry the coins could end up in America's new strategic bitcoin reserve.
+
+137
+00:07:05,512 --> 00:07:10,112
+The order that created it makes an exception for money owed to identifiable victims.
+
+138
+00:07:10,472 --> 00:07:13,556
+And while everyone argues, the pile keeps changing size.
+
+139
+00:07:13,916 --> 00:07:17,376
+In October 2025, it was worth $15 billion.
+
+140
+00:07:17,376 --> 00:07:22,895
+By late December 2026, with bitcoin near $50,000, about $6 billion.
+
+141
+00:07:23,255 --> 00:07:24,971
+$9 billion of value, gone.
+
+142
+00:07:24,971 --> 00:07:27,215
+Without a single coin being spent.
+
+143
+00:07:30,315 --> 00:07:32,679
+So, as of the end of December.
+
+144
+00:07:32,679 --> 00:07:36,303
+127,000 bitcoin are held by the United States.
+
+145
+00:07:36,303 --> 00:07:38,509
+The forfeiture is not final.
+
+146
+00:07:38,869 --> 00:07:42,398
+Chen Zhi is held in China, where he has also been charged.
+
+147
+00:07:42,398 --> 00:07:44,345
+No verdict has been made public.
+
+148
+00:07:44,345 --> 00:07:46,231
+His company denies the charges.
+
+149
+00:07:46,591 --> 00:07:48,596
+China says America stole the coins.
+
+150
+00:07:48,596 --> 00:07:50,717
+America says it seized them lawfully.
+
+151
+00:07:50,717 --> 00:07:53,295
+Neither has shown how the keys changed hands.
+
+152
+00:07:53,655 --> 00:07:56,891
+The victims are still waiting for a door that may or may not open.
+
+153
+00:07:57,251 --> 00:07:59,861
+Somewhere, someone guessed a weak key in 2020.
+
+154
+00:07:59,861 --> 00:08:01,223
+We still don't know who.
+
+155
+00:08:01,583 --> 00:08:04,642
+And the message is still there, written into the blockchain.
+
+156
+00:08:04,642 --> 00:08:05,866
+Please return our funds.
+
+157
+00:08:06,226 --> 00:08:07,358
+This is Siphon Files.
+
+158
+00:08:07,358 --> 00:08:10,378
+Every claim in this video is sourced in the description.
+
