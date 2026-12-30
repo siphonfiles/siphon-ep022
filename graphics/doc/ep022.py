@@ -169,7 +169,7 @@ def build(tl):
     L("d4", P(G.wash_flow, source="[S1] [S8]"), IL("d4_pipe_money", "in", statement="Scam money in. Clean bitcoin out."))
     L("d5", IL("d5_counting_room", "in", kicker="QUOTED BY PROSECUTORS", source="[S1]"),
         ST("\u201cThe profit is considerable, because there is no cost.\u201d", I_, v=2))
-    L("d6", IL("d6_coins_vault_shelves", "in", kicker="END OF 2020 \u00b7 WELL OVER 100,000 BTC", source="[S2]"))
+    L("d6", IL("d6_coins_vault_shelves", "in", kicker="END OF 2020 \u00b7 WELL OVER 100,000 BTC", source="[S2]"), ST("Sitting in its own wallets.", A, v=3))
     L("d7", IL("d7_empty_vault_shelves", "in", kicker="28 DECEMBER 2020", source="[S2]"), ST("Almost all of it disappeared.", R_, v=3))
 
     # ---------------- 4 · THE VANISHING ----------------
@@ -235,7 +235,7 @@ def build(tl):
     L("f2", IL("f2_empty_cell", "in", statement="Held in China. Charged there too."), ST("No verdict made public.", G_, v=2))
     L("f3", ST("16 December: the court fight goes on.", A, v=3), IL("f6_blockchain_chain", "in", statement="Neither side has shown how the keys moved."))
     L("f4", IL("f4_waiting_room", "in", statement="The victims are still waiting."))
-    L("f5", IL("t5_untouched_wallet_dust", "in", statement="Someone guessed a weak key in 2020."))
+    L("f5", ST("Someone guessed a weak key in 2020.", I_, v=1), ST("We still don't know who.", A, v=2))
     L("f6", P(G.finale_msg, source="[S3]"))
     end_at = st["f7"]
     T.append((end_at, total, S.end_card, {}))
