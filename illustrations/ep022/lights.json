@@ -1,0 +1,188 @@
+{
+ "a1_passports_table": [
+  1462,
+  529,
+  70,
+  "slow"
+ ],
+ "a2_luxury_lobby": [
+  830,
+  89,
+  70,
+  "slow"
+ ],
+ "a4_charity_gala_hall": [
+  997,
+  364,
+  70,
+  "slow"
+ ],
+ "a5c_picasso_auction": [
+  937,
+  223,
+  70,
+  "slow"
+ ],
+ "b1_dormitory_bunks": [
+  1072,
+  120,
+  94,
+  "flicker"
+ ],
+ "b3_fake_chart_screen": [
+  642,
+  157,
+  138,
+  "flicker"
+ ],
+ "b5b_cash_bundles": [
+  1076,
+  107,
+  205,
+  "flicker"
+ ],
+ "d2_fresh_coin_mint": [
+  1024,
+  772,
+  70,
+  "slow"
+ ],
+ "e10_waiting_chair": [
+  704,
+  358,
+  70,
+  "slow"
+ ],
+ "e4_padlock_cracked": [
+  871,
+  302,
+  70,
+  "slow"
+ ],
+ "e6_glowing_messages": [
+  1078,
+  616,
+  70,
+  "slow"
+ ],
+ "e7_note_bottle": [
+  774,
+  380,
+  98,
+  "flicker"
+ ],
+ "e8_abandoned_mine": [
+  1831,
+  242,
+  139,
+  "flicker"
+ ],
+ "f1_sealed_vault": [
+  969,
+  413,
+  70,
+  "slow"
+ ],
+ "f2_empty_cell": [
+  795,
+  288,
+  70,
+  "slow"
+ ],
+ "f4_waiting_room": [
+  859,
+  72,
+  197,
+  "flicker"
+ ],
+ "g11_three_folders": [
+  833,
+  139,
+  179,
+  "flicker"
+ ],
+ "g4_evidence_safe": [
+  958,
+  182,
+  220,
+  "flicker"
+ ],
+ "g9_two_flags_table": [
+  923,
+  357,
+  112,
+  "flicker"
+ ],
+ "h2_frozen_window": [
+  1656,
+  365,
+  70,
+  "slow"
+ ],
+ "h2b_helicopter_hangar": [
+  894,
+  108,
+  100,
+  "flicker"
+ ],
+ "h4_handcuffs_table": [
+  837,
+  118,
+  220,
+  "flicker"
+ ],
+ "h5_corridor_prison": [
+  576,
+  204,
+  75,
+  "slow"
+ ],
+ "h6_lawyer_desk_night": [
+  1617,
+  323,
+  192,
+  "flicker"
+ ],
+ "k3b_gavel_empty": [
+  1336,
+  212,
+  97,
+  "flicker"
+ ],
+ "k5_side_door": [
+  1287,
+  494,
+  123,
+  "flicker"
+ ],
+ "k9_ash_coins": [
+  1375,
+  459,
+  97,
+  "flicker"
+ ],
+ "t3_bitcoin_vault_door": [
+  1018,
+  911,
+  96,
+  "flicker"
+ ],
+ "t5_untouched_wallet_dust": [
+  691,
+  394,
+  70,
+  "slow"
+ ],
+ "t6_key_in_dark": [
+  711,
+  539,
+  70,
+  "slow"
+ ],
+ "t8_mountain_of_coins": [
+  975,
+  169,
+  205,
+  "flicker"
+ ]
+}

@@ -9,8 +9,8 @@ OUT = "illustrations/ep022/img"; os.makedirs(OUT, exist_ok=True)
 RUNS = ["run-24", "run-25"]           # later runs replace earlier ones (fixes)
 REJECT = set(json.load(open("illustrations/ep022/rejected.json")))
 BLUR = {"a5c_picasso_auction": [(880, 360, 1080, 540)],     # the small figure at the podium
-        "e7_note_bottle": [(360, 600, 800, 920)],           # invented label lettering
-        "e1_calendar_dec28": [(400, 60, 840, 900)],         # invented calendar dates
+        "e7_note_bottle": [(480, 640, 960, 900)],           # invented label lettering
+        "e1_calendar_dec28": [(420, 230, 1220, 900)],         # invented calendar dates
         "k6_reserve_vault": [(200, 0, 400, 100)]}           # invented red digits
 OUTSIDE = {"t1_plane_stairs_night", "t2_phnom_penh_tower", "a3_office_tower_city", "a5_london_office_tower", "a5b_mansion_gate",
            "a6_yacht_night", "a7_barbed_wall", "b3b_brooklyn_street", "b4_compound_gate", "b8_power_lines",
