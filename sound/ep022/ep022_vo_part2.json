@@ -1,0 +1,137 @@
+[
+ {
+  "id": "d3",
+  "text": "In twenty twenty, one mining pool called LuBian controlled almost six percent of all the bitcoin mining in the world. It ran machines in China and in Iran.",
+  "seed": 1
+ },
+ {
+  "id": "d4",
+  "text": "The Justice Department says LuBian was part of Chen Zhi's empire. And that scam money was turned into mining, and mining into clean bitcoin.",
+  "seed": 1
+ },
+ {
+  "id": "d5",
+  "text": "Prosecutors quote him bragging about it. The profit, he allegedly said, is considerable, because there is no cost.",
+  "seed": 1
+ },
+ {
+  "id": "d6",
+  "text": "By the end of twenty twenty, LuBian was sitting on well over a hundred thousand bitcoin.",
+  "seed": 1
+ },
+ {
+  "id": "d7",
+  "text": "And then, on the twenty-eighth of December, almost all of it disappeared.",
+  "seed": 1
+ },
+ {
+  "id": "e1",
+  "text": "One hundred and twenty-seven thousand bitcoin left LuBian's wallets. At the time, about three and a half billion dollars.",
+  "seed": 1
+ },
+ {
+  "id": "e2",
+  "text": "Nobody announced it. No police report. No headline.",
+  "seed": 1
+ },
+ {
+  "id": "e3",
+  "text": "Years later, blockchain investigators found a likely reason. The pool's private keys had been made with a weak random number generator.",
+  "seed": 1
+ },
+ {
+  "id": "e4",
+  "text": "Weak enough that someone with enough computing power could guess them.",
+  "seed": 1
+ },
+ {
+  "id": "e5",
+  "text": "What LuBian did next is still written on the blockchain.",
+  "seed": 1
+ },
+ {
+  "id": "e6",
+  "text": "It spent tens of thousands of dollars on hundreds of tiny transactions to the thief's addresses. Each one carried the same message.",
+  "seed": 1
+ },
+ {
+  "id": "e7",
+  "text": "Please return our funds. We'll pay a reward.",
+  "seed": 1
+ },
+ {
+  "id": "e8",
+  "text": "Nobody replied. Two months later, LuBian vanished from the network.",
+  "seed": 1
+ },
+ {
+  "id": "e9",
+  "text": "And the coins? They didn't move. For three and a half years, they sat in the same wallets. Untouched.",
+  "seed": 1
+ },
+ {
+  "id": "e10",
+  "text": "Most thieves cash out. These ones just waited.",
+  "seed": 1
+ },
+ {
+  "id": "e10b",
+  "text": "Whoever held those keys was in no hurry at all.",
+  "seed": 1
+ },
+ {
+  "id": "g1",
+  "text": "In the summer of twenty twenty-four, the coins finally moved. Not to an exchange. Just to new wallets.",
+  "seed": 1
+ },
+ {
+  "id": "g2",
+  "text": "In August twenty twenty-five, the tracking firm Arkham made the theft public. The biggest bitcoin hack in history, it said. Hidden for almost five years.",
+  "seed": 1
+ },
+ {
+  "id": "g3",
+  "text": "Two months later, on the fourteenth of October, the Justice Department announced the charges against Chen Zhi.",
+  "seed": 1
+ },
+ {
+  "id": "g4",
+  "text": "And it said the government already had the coins. One hundred and twenty-seven thousand, two hundred and seventy-one bitcoin. In American custody.",
+  "seed": 1
+ },
+ {
+  "id": "g4b",
+  "text": "The indictment listed twenty-five wallet addresses. Blockchain analysts matched them to the coins that had left LuBian.",
+  "seed": 1
+ },
+ {
+  "id": "g5",
+  "text": "The same coins that had left LuBian in twenty twenty.",
+  "seed": 1
+ },
+ {
+  "id": "g6",
+  "text": "The Justice Department did not explain how it got them. Or when. It has declined to say.",
+  "seed": 1
+ },
+ {
+  "id": "g7",
+  "text": "In November twenty twenty-five, China's national computer virus response centre published its own version.",
+  "seed": 1
+ },
+ {
+  "id": "g8",
+  "text": "It claimed the twenty twenty hack looked like the work of a state. Possibly the United States. Thieves, it said, stealing from thieves.",
+  "seed": 1
+ },
+ {
+  "id": "g9",
+  "text": "The report did not mention the scam compounds. The Justice Department maintains the seizure was lawful.",
+  "seed": 1
+ },
+ {
+  "id": "g10",
+  "text": "And one analytics firm raised a third possibility. That an unknown hacker took the coins first, and investigators found them later.",
+  "seed": 1
+ }
+]

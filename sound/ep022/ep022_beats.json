@@ -1,0 +1,548 @@
+[
+ {
+  "id": "t1",
+  "kind": "vo",
+  "text": "On the seventh of January, a man was escorted off a plane in Beijing. Chinese state television filmed every step.",
+  "src": "S7"
+ },
+ {
+  "id": "t2",
+  "kind": "vo",
+  "text": "Three months earlier, he had been one of the most powerful businessmen in Cambodia. An adviser to the country's leaders. A philanthropist.",
+  "src": "S1, S7"
+ },
+ {
+  "id": "t3",
+  "kind": "vo",
+  "text": "And three months before that, the United States had announced that it held his money. One hundred and twenty-seven thousand bitcoin.",
+  "src": "S1"
+ },
+ {
+  "id": "t4",
+  "kind": "vo",
+  "text": "About fifteen billion dollars. The largest forfeiture in the history of the Justice Department.",
+  "src": "S1"
+ },
+ {
+  "id": "t5",
+  "kind": "vo",
+  "text": "But here is the part nobody has explained. Those coins had not moved in years. Nobody had broken into a bank. Nobody had seized a laptop.",
+  "src": "S3, S8"
+ },
+ {
+  "id": "t6",
+  "kind": "vo",
+  "text": "So how did the American government end up holding the keys?",
+  "src": "S8"
+ },
+ {
+  "id": "t7",
+  "kind": "vo",
+  "text": "China has an answer. The Justice Department has another. And the man in handcuffs has a third.",
+  "src": "S5, S8"
+ },
+ {
+  "id": "t8",
+  "kind": "vo",
+  "text": "This is the story of the biggest pile of seized money in history. And of everyone who wants it.",
+  "src": null
+ },
+ {
+  "id": "c0",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "THE $15 BILLION BITCOIN SEIZURE"
+ },
+ {
+  "id": "c1",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "1 \u00b7 THE PRINCE"
+ },
+ {
+  "id": "a1",
+  "kind": "vo",
+  "text": "His name is Chen Zhi. Born in China, he built his fortune in Cambodia, and later held passports from several other countries.",
+  "src": "S1, S7"
+ },
+ {
+  "id": "a2",
+  "kind": "vo",
+  "text": "Around twenty fifteen, he founded the Prince Group. Property. Banking. Hotels. Even aviation.",
+  "src": "S1"
+ },
+ {
+  "id": "a3",
+  "kind": "vo",
+  "text": "Officially, it was one of the biggest companies in the country. Dozens of businesses, in more than thirty countries.",
+  "src": "S1"
+ },
+ {
+  "id": "a4",
+  "kind": "vo",
+  "text": "He gave millions to charity. He collected business awards. He moved in the highest circles of government.",
+  "src": "S7"
+ },
+ {
+  "id": "a5",
+  "kind": "vo",
+  "text": "And in London, his companies bought a one hundred million pound office tower in the City, and a twelve million pound mansion.",
+  "src": "S6"
+ },
+ {
+  "id": "a5b",
+  "kind": "vo",
+  "text": "Prosecutors say the money also bought yachts, private jets, luxury watches, and a Picasso, through an auction house in New York.",
+  "src": "S1"
+ },
+ {
+  "id": "a6",
+  "kind": "vo",
+  "text": "But American prosecutors say the real business was somewhere else.",
+  "src": "S1"
+ },
+ {
+  "id": "a7",
+  "kind": "vo",
+  "text": "Behind high walls and barbed wire, in compounds across Cambodia.",
+  "src": "S1"
+ },
+ {
+  "id": "c2",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "2 \u00b7 THE COMPOUNDS"
+ },
+ {
+  "id": "b1",
+  "kind": "vo",
+  "text": "According to the indictment, hundreds of workers were trafficked into these compounds and forced to run scams.",
+  "src": "S1"
+ },
+ {
+  "id": "b2",
+  "kind": "vo",
+  "text": "The scams are known as pig butchering. A stranger messages you. Becomes your friend. Then shows you an investment that only goes up.",
+  "src": "S1"
+ },
+ {
+  "id": "b3",
+  "kind": "vo",
+  "text": "Every deposit is real. Every profit on the screen is not.",
+  "src": "S1"
+ },
+ {
+  "id": "b3b",
+  "kind": "vo",
+  "text": "Prosecutors say one money network in Brooklyn alone handled funds from more than two hundred and fifty victims.",
+  "src": "S1"
+ },
+ {
+  "id": "b4",
+  "kind": "vo",
+  "text": "Prosecutors allege the compounds worked like violent labour camps. That people who caused trouble were beaten.",
+  "src": "S1"
+ },
+ {
+  "id": "b5",
+  "kind": "vo",
+  "text": "And that, at one point, the operation was bringing in more than thirty million dollars a day.",
+  "src": "S1"
+ },
+ {
+  "id": "b6",
+  "kind": "vo",
+  "text": "Chen Zhi has denied all of this. The Prince Group calls the charges false.",
+  "src": "S8"
+ },
+ {
+  "id": "b7",
+  "kind": "vo",
+  "text": "But money on that scale has a problem. It has to look clean.",
+  "src": "S1"
+ },
+ {
+  "id": "b8",
+  "kind": "vo",
+  "text": "And according to prosecutors, one of the ways to clean it was a machine that makes money out of electricity.",
+  "src": "S1"
+ },
+ {
+  "id": "c3",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "3 \u00b7 THE MINE"
+ },
+ {
+  "id": "d1",
+  "kind": "vo",
+  "text": "Bitcoin mining. Rooms full of computers, competing to secure the network. The winner gets brand new coins.",
+  "src": "S2"
+ },
+ {
+  "id": "d2",
+  "kind": "vo",
+  "text": "Brand new coins have no history. No victim. No trail.",
+  "src": "S1, S8"
+ },
+ {
+  "id": "d3",
+  "kind": "vo",
+  "text": "In twenty twenty, one mining pool called LuBian controlled almost six percent of all the bitcoin mining in the world. It ran machines in China and in Iran.",
+  "src": "S2"
+ },
+ {
+  "id": "d4",
+  "kind": "vo",
+  "text": "The Justice Department says LuBian was part of Chen Zhi's empire. And that scam money was turned into mining, and mining into clean bitcoin.",
+  "src": "S1, S8"
+ },
+ {
+  "id": "d5",
+  "kind": "vo",
+  "text": "Prosecutors quote him bragging about it. The profit, he allegedly said, is considerable, because there is no cost.",
+  "src": "S1"
+ },
+ {
+  "id": "d6",
+  "kind": "vo",
+  "text": "By the end of twenty twenty, LuBian was sitting on well over a hundred thousand bitcoin.",
+  "src": "S2"
+ },
+ {
+  "id": "d7",
+  "kind": "vo",
+  "text": "And then, on the twenty-eighth of December, almost all of it disappeared.",
+  "src": "S2"
+ },
+ {
+  "id": "c4",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "4 \u00b7 THE VANISHING"
+ },
+ {
+  "id": "e1",
+  "kind": "vo",
+  "text": "One hundred and twenty-seven thousand bitcoin left LuBian's wallets. At the time, about three and a half billion dollars.",
+  "src": "S2"
+ },
+ {
+  "id": "e2",
+  "kind": "vo",
+  "text": "Nobody announced it. No police report. No headline.",
+  "src": "S2"
+ },
+ {
+  "id": "e3",
+  "kind": "vo",
+  "text": "Years later, blockchain investigators found a likely reason. The pool's private keys had been made with a weak random number generator.",
+  "src": "S2, S3"
+ },
+ {
+  "id": "e4",
+  "kind": "vo",
+  "text": "Weak enough that someone with enough computing power could guess them.",
+  "src": "S2, S3"
+ },
+ {
+  "id": "e5",
+  "kind": "vo",
+  "text": "What LuBian did next is still written on the blockchain.",
+  "src": "S3"
+ },
+ {
+  "id": "e6",
+  "kind": "vo",
+  "text": "It spent tens of thousands of dollars on hundreds of tiny transactions to the thief's addresses. Each one carried the same message.",
+  "src": "S3"
+ },
+ {
+  "id": "e7",
+  "kind": "vo",
+  "text": "Please return our funds. We'll pay a reward.",
+  "src": "S3"
+ },
+ {
+  "id": "e8",
+  "kind": "vo",
+  "text": "Nobody replied. Two months later, LuBian vanished from the network.",
+  "src": "S3"
+ },
+ {
+  "id": "e9",
+  "kind": "vo",
+  "text": "And the coins? They didn't move. For three and a half years, they sat in the same wallets. Untouched.",
+  "src": "S3"
+ },
+ {
+  "id": "e10",
+  "kind": "vo",
+  "text": "Most thieves cash out. These ones just waited.",
+  "src": "S3, S5"
+ },
+ {
+  "id": "e10b",
+  "kind": "vo",
+  "text": "Whoever held those keys was in no hurry at all.",
+  "src": "S3"
+ },
+ {
+  "id": "c5",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "5 \u00b7 WHO HAS THE KEYS"
+ },
+ {
+  "id": "g1",
+  "kind": "vo",
+  "text": "In the summer of twenty twenty-four, the coins finally moved. Not to an exchange. Just to new wallets.",
+  "src": "S3"
+ },
+ {
+  "id": "g2",
+  "kind": "vo",
+  "text": "In August twenty twenty-five, the tracking firm Arkham made the theft public. The biggest bitcoin hack in history, it said. Hidden for almost five years.",
+  "src": "S2"
+ },
+ {
+  "id": "g3",
+  "kind": "vo",
+  "text": "Two months later, on the fourteenth of October, the Justice Department announced the charges against Chen Zhi.",
+  "src": "S1"
+ },
+ {
+  "id": "g4",
+  "kind": "vo",
+  "text": "And it said the government already had the coins. One hundred and twenty-seven thousand, two hundred and seventy-one bitcoin. In American custody.",
+  "src": "S1"
+ },
+ {
+  "id": "g4b",
+  "kind": "vo",
+  "text": "The indictment listed twenty-five wallet addresses. Blockchain analysts matched them to the coins that had left LuBian.",
+  "src": "S3, S4"
+ },
+ {
+  "id": "g5",
+  "kind": "vo",
+  "text": "The same coins that had left LuBian in twenty twenty.",
+  "src": "S3, S4"
+ },
+ {
+  "id": "g6",
+  "kind": "vo",
+  "text": "The Justice Department did not explain how it got them. Or when. It has declined to say.",
+  "src": "S8"
+ },
+ {
+  "id": "g7",
+  "kind": "vo",
+  "text": "In November twenty twenty-five, China's national computer virus response centre published its own version.",
+  "src": "S5"
+ },
+ {
+  "id": "g8",
+  "kind": "vo",
+  "text": "It claimed the twenty twenty hack looked like the work of a state. Possibly the United States. Thieves, it said, stealing from thieves.",
+  "src": "S5"
+ },
+ {
+  "id": "g9",
+  "kind": "vo",
+  "text": "The report did not mention the scam compounds. The Justice Department maintains the seizure was lawful.",
+  "src": "S5, S8"
+ },
+ {
+  "id": "g10",
+  "kind": "vo",
+  "text": "And one analytics firm raised a third possibility. That an unknown hacker took the coins first, and investigators found them later.",
+  "src": "S3"
+ },
+ {
+  "id": "g11",
+  "kind": "vo",
+  "text": "Three versions. No proof made public for any of them.",
+  "src": "S3, S5, S8"
+ },
+ {
+  "id": "c6",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "6 \u00b7 THE HANDCUFFS"
+ },
+ {
+  "id": "h1",
+  "kind": "vo",
+  "text": "The same day as the charges, Washington and London sanctioned the Prince Group. More than one hundred and forty people and companies.",
+  "src": "S4, S6"
+ },
+ {
+  "id": "h2",
+  "kind": "vo",
+  "text": "In London, nineteen properties were frozen. The office tower. The mansion. Seventeen flats.",
+  "src": "S6"
+ },
+ {
+  "id": "h2b",
+  "kind": "vo",
+  "text": "Later, even a helicopter was frozen.",
+  "src": "S6"
+ },
+ {
+  "id": "h3",
+  "kind": "vo",
+  "text": "Chen Zhi was charged in New York. But he was not in New York.",
+  "src": "S1"
+ },
+ {
+  "id": "h4",
+  "kind": "vo",
+  "text": "On the sixth of January, Cambodia arrested him. It stripped him of his Cambodian citizenship. And the next day, it sent him not to America, but to China.",
+  "src": "S7"
+ },
+ {
+  "id": "h5",
+  "kind": "vo",
+  "text": "China's police say he will be prosecuted under Chinese law. As of the end of December, no public verdict has been announced.",
+  "src": "S7"
+ },
+ {
+  "id": "h6",
+  "kind": "vo",
+  "text": "And from a distance, his lawyers fight for the bitcoin in an American court.",
+  "src": "S8, S11"
+ },
+ {
+  "id": "h7",
+  "kind": "vo",
+  "text": "Their argument: the government has never explained how it took coins that sat still since twenty twenty, and is using frauds from later years to justify keeping them.",
+  "src": "S8"
+ },
+ {
+  "id": "h8",
+  "kind": "vo",
+  "text": "The Prince Group calls the whole case cover for a giant cash grab.",
+  "src": "S8"
+ },
+ {
+  "id": "c7",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "7 \u00b7 WHO GETS PAID"
+ },
+ {
+  "id": "k1",
+  "kind": "vo",
+  "text": "So who gets the money? The people who lost it would seem like the obvious answer.",
+  "src": "S9"
+ },
+ {
+  "id": "k2",
+  "kind": "vo",
+  "text": "Hundreds of alleged victims hired lawyers. Lawyers for thousands of victims of Iranian terrorism filed claims as well.",
+  "src": "S8"
+ },
+ {
+  "id": "k3",
+  "kind": "vo",
+  "text": "In September, a federal judge in Brooklyn rejected nine victims who tried to fight for the coins.",
+  "src": "S9"
+ },
+ {
+  "id": "k4",
+  "kind": "vo",
+  "text": "They had lost real money. But they couldn't trace their money into these exact wallets. So, in the eyes of the court, they had no claim to them.",
+  "src": "S9"
+ },
+ {
+  "id": "k5",
+  "kind": "vo",
+  "text": "The judge pointed them to another door. If the government wins, victims can ask the Justice Department for a share. It's called remission. And it isn't guaranteed.",
+  "src": "S9, S10"
+ },
+ {
+  "id": "k5b",
+  "kind": "vo",
+  "text": "And even then, what victims receive depends on what the coins are worth when they are finally sold.",
+  "src": "S10"
+ },
+ {
+  "id": "k6",
+  "kind": "vo",
+  "text": "Others worry the coins could end up in America's new strategic bitcoin reserve. The order that created it makes an exception for money owed to identifiable victims.",
+  "src": "S8, S10"
+ },
+ {
+  "id": "k7",
+  "kind": "vo",
+  "text": "And while everyone argues, the pile keeps changing size.",
+  "src": "S10"
+ },
+ {
+  "id": "k8",
+  "kind": "vo",
+  "text": "In October twenty twenty-five, it was worth fifteen billion dollars. By late December twenty twenty-six, with bitcoin near fifty thousand, about six billion.",
+  "src": "S10, S12"
+ },
+ {
+  "id": "k9",
+  "kind": "vo",
+  "text": "Nine billion dollars of value, gone. Without a single coin being spent.",
+  "src": "S10, S12"
+ },
+ {
+  "id": "c8a",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "STATUS \u00b7 30 DECEMBER 2026"
+ },
+ {
+  "id": "f1",
+  "kind": "vo",
+  "text": "So, as of the end of December. One hundred and twenty-seven thousand bitcoin are held by the United States. The forfeiture is not final.",
+  "src": "S10, S11"
+ },
+ {
+  "id": "f2",
+  "kind": "vo",
+  "text": "Chen Zhi is held in China. He has never been tried in public. His company denies the charges.",
+  "src": "S7, S8"
+ },
+ {
+  "id": "f3",
+  "kind": "vo",
+  "text": "China says America stole the coins. America says it seized them lawfully. Neither has shown how the keys changed hands.",
+  "src": "S5, S8"
+ },
+ {
+  "id": "f4",
+  "kind": "vo",
+  "text": "The victims are still waiting for a door that may or may not open.",
+  "src": "S9, S10"
+ },
+ {
+  "id": "f5",
+  "kind": "vo",
+  "text": "Somewhere, someone guessed a weak key in twenty twenty. We still don't know who.",
+  "src": "S2, S3"
+ },
+ {
+  "id": "f6",
+  "kind": "vo",
+  "text": "And the message is still there, written into the blockchain. Please return our funds.",
+  "src": "S3"
+ },
+ {
+  "id": "f7",
+  "kind": "vo",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "src": null
+ },
+ {
+  "id": "c8",
+  "kind": "card",
+  "dur": 3.0,
+  "text": "SOURCES IN THE DESCRIPTION"
+ }
+]
