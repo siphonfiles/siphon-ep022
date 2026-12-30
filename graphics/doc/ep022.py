@@ -168,7 +168,7 @@ def build(tl):
         ST("Almost 6% of all bitcoin mining.", G_, v=1))
     L("d4", P(G.wash_flow, source="[S1] [S8]"), IL("d4_pipe_money", "in", statement="Scam money in. Clean bitcoin out."))
     L("d5", IL("d5_counting_room", "in", kicker="QUOTED BY PROSECUTORS", source="[S1]"),
-        ST("\u201cThe profit is considerable, because there is no cost.\u201d", I_, v=2))
+        ST("\u201cThe profit is considerable, because there is no cost\u201d", I_, v=2))
     L("d6", IL("d6_coins_vault_shelves", "in", kicker="END OF 2020 \u00b7 WELL OVER 100,000 BTC", source="[S2]"), ST("Sitting in its own wallets.", A, v=3))
     L("d7", IL("d7_empty_vault_shelves", "in", kicker="28 DECEMBER 2020", source="[S2]"), ST("Almost all of it disappeared.", R_, v=3))
 
