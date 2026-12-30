@@ -1,0 +1,260 @@
+{
+ "a1_ministry_atrium": [
+  648,
+  53,
+  70,
+  "slow"
+ ],
+ "a3_bond_certificate": [
+  1291,
+  136,
+  70,
+  "slow"
+ ],
+ "a4_vip_lounge": [
+  1012,
+  841,
+  83,
+  "slow"
+ ],
+ "a5_champagne_tower": [
+  589,
+  420,
+  70,
+  "slow"
+ ],
+ "a7_bank_statements": [
+  1218,
+  22,
+  111,
+  "flicker"
+ ],
+ "a8_three_doors": [
+  998,
+  336,
+  70,
+  "slow"
+ ],
+ "b3b_wire_terminal": [
+  585,
+  176,
+  70,
+  "slow"
+ ],
+ "b5_safe_deposit": [
+  832,
+  56,
+  198,
+  "flicker"
+ ],
+ "b7_jet_window": [
+  863,
+  327,
+  70,
+  "slow"
+ ],
+ "b8_world_map_pins": [
+  935,
+  469,
+  70,
+  "slow"
+ ],
+ "d10_document_pages": [
+  1683,
+  192,
+  219,
+  "flicker"
+ ],
+ "d11b_press_room": [
+  888,
+  55,
+  102,
+  "flicker"
+ ],
+ "d1_receipt_roll": [
+  1336,
+  96,
+  70,
+  "slow"
+ ],
+ "d3_hotel_lobby": [
+  798,
+  334,
+  79,
+  "slow"
+ ],
+ "d4_gallery_wall": [
+  1873,
+  369,
+  137,
+  "flicker"
+ ],
+ "d4b_painting_crate": [
+  998,
+  384,
+  184,
+  "flicker"
+ ],
+ "d5_diamond_box": [
+  1178,
+  159,
+  70,
+  "slow"
+ ],
+ "d6_casino_table": [
+  502,
+  36,
+  220,
+  "flicker"
+ ],
+ "d7b_cinema_seats": [
+  1451,
+  419,
+  70,
+  "slow"
+ ],
+ "d8_clapperboard": [
+  920,
+  234,
+  70,
+  "slow"
+ ],
+ "e10_wanted_board": [
+  1564,
+  597,
+  99,
+  "flicker"
+ ],
+ "e4_envelope_cash": [
+  1777,
+  307,
+  90,
+  "flicker"
+ ],
+ "e5_witness_stand": [
+  934,
+  195,
+  113,
+  "flicker"
+ ],
+ "e6_jury_box": [
+  484,
+  247,
+  70,
+  "slow"
+ ],
+ "e7_prison_corridor": [
+  356,
+  68,
+  70,
+  "slow"
+ ],
+ "e9_suitcase_cash_empty": [
+  1140,
+  428,
+  220,
+  "flicker"
+ ],
+ "h10_interest_clock": [
+  1418,
+  433,
+  111,
+  "flicker"
+ ],
+ "h11_payment_slips": [
+  1570,
+  147,
+  220,
+  "flicker"
+ ],
+ "h13_calendar_2039": [
+  25,
+  310,
+  70,
+  "slow"
+ ],
+ "h1_ballot_box": [
+  56,
+  346,
+  209,
+  "flicker"
+ ],
+ "h4b_plain_notes": [
+  1210,
+  26,
+  145,
+  "flicker"
+ ],
+ "h5_appeal_files": [
+  114,
+  141,
+  183,
+  "flicker"
+ ],
+ "h8_vault_return": [
+  1004,
+  88,
+  220,
+  "flicker"
+ ],
+ "k10_private_account": [
+  1284,
+  117,
+  215,
+  "flicker"
+ ],
+ "k10b_bank_lobby_kl": [
+  817,
+  530,
+  70,
+  "slow"
+ ],
+ "k12_gift_box": [
+  1488,
+  547,
+  125,
+  "flicker"
+ ],
+ "k1_bond_trading_floor": [
+  889,
+  47,
+  70,
+  "slow"
+ ],
+ "k1b_promissory_note": [
+  1463,
+  201,
+  142,
+  "flicker"
+ ],
+ "k4_island_postbox": [
+  451,
+  173,
+  99,
+  "flicker"
+ ],
+ "k8b_bar_chart": [
+  1509,
+  47,
+  110,
+  "flicker"
+ ],
+ "t4_evidence_boxes": [
+  877,
+  84,
+  207,
+  "flicker"
+ ],
+ "t6_ledger_2039": [
+  1402,
+  5,
+  70,
+  "slow"
+ ],
+ "t6b_tax_envelopes": [
+  1012,
+  128,
+  220,
+  "flicker"
+ ]
+}

@@ -1,0 +1,623 @@
+1
+00:00:00,600 --> 00:00:05,141
+Am 5. Dezember, zur Frühstückszeit in Europa, ging eine Meldung um die Welt.
+
+2
+00:00:05,141 --> 00:00:06,798
+Satoshis Coins bewegen sich.
+
+3
+00:00:07,158 --> 00:00:09,558
+50 Bitcoin, geschürft im Dezember 2009,
+
+4
+00:00:09,558 --> 00:00:13,397
+hatten zum ersten Mal seit fast 17 Jahren eine Wallet verlassen.
+
+5
+00:00:13,757 --> 00:00:18,407
+Eine der größten Blockchain-Analysefirmen hatte diese Wallet als die von Satoshi Nakamoto markiert.
+
+6
+00:00:18,407 --> 00:00:19,620
+Dem Erfinder von Bitcoin.
+
+7
+00:00:19,980 --> 00:00:21,924
+Innerhalb von Stunden war die Markierung verschwunden.
+
+8
+00:00:21,924 --> 00:00:24,929
+Die Firma sagte, die Coins gehörten einem frühen Miner.
+
+9
+00:00:24,929 --> 00:00:25,813
+Nicht Satoshi.
+
+10
+00:00:26,173 --> 00:00:27,304
+Es war ein Fehlalarm.
+
+11
+00:00:27,304 --> 00:00:30,211
+Aber ein paar Stunden lang hielt der ganze Markt den Atem an.
+
+12
+00:00:30,571 --> 00:00:34,971
+Denn irgendwo auf der Blockchain liegen rund 1,1 Millionen Bitcoin.
+
+13
+00:00:34,971 --> 00:00:36,238
+Etwa 50 Milliarden Dollar.
+
+14
+00:00:36,598 --> 00:00:39,621
+Unberührt seit 2010. Für jeden sichtbar.
+
+15
+00:00:39,621 --> 00:00:42,493
+Und bisher für niemanden erreichbar.
+
+16
+00:00:42,853 --> 00:00:45,004
+Dies ist die Geschichte des Geldes, das sich nie bewegt hat.
+
+17
+00:00:45,004 --> 00:00:46,617
+Und all derer, die versuchen, daranzukommen.
+
+18
+00:00:51,867 --> 00:00:58,041
+Im Januar 2009 schaltete jemand unter dem Namen Satoshi Nakamoto den ersten Bitcoin-Computer ein.
+
+19
+00:00:58,401 --> 00:01:01,734
+Etwa alle 10 Minuten erzeugte das Netzwerk neue Coins.
+
+20
+00:01:01,734 --> 00:01:02,537
+Jeweils 50.
+
+21
+00:01:02,537 --> 00:01:06,055
+Und im ersten Jahr betrieb es fast niemand sonst.
+
+22
+00:01:06,415 --> 00:01:09,046
+Also sammelte eine einzige Maschine die meisten Belohnungen ein.
+
+23
+00:01:09,046 --> 00:01:10,975
+Block für Block, Tag für Tag.
+
+24
+00:01:11,335 --> 00:01:16,904
+2013 bemerkte ein Forscher namens Sergio Demian Lerner ein Muster in diesen frühen Blöcken.
+
+25
+00:01:16,904 --> 00:01:19,441
+Einen Fingerabdruck, hinterlassen von einem dominanten Miner.
+
+26
+00:01:19,801 --> 00:01:22,194
+Es wurde als Patoshi-Muster bekannt.
+
+27
+00:01:22,194 --> 00:01:24,832
+Und es deutete auf rund 1,1 Millionen Coins.
+
+28
+00:01:25,192 --> 00:01:27,225
+Niemand kann beweisen, dass sie Satoshi gehören.
+
+29
+00:01:27,225 --> 00:01:30,479
+Aber fast jeder, der die Blockchain untersucht, glaubt es.
+
+30
+00:01:30,839 --> 00:01:33,700
+Nur eine Überweisung aus dieser Zeit ist berühmt.
+
+31
+00:01:33,700 --> 00:01:38,673
+Im Januar 2009 schickte Satoshi 10 Coins an einen Programmierer namens Hal Finney.
+
+32
+00:01:39,033 --> 00:01:43,081
+Es war die erste Zahlung von Person zu Person in der Geschichte von Bitcoin.
+
+33
+00:01:43,081 --> 00:01:43,531
+Ein Test.
+
+34
+00:01:43,891 --> 00:01:46,518
+Danach lag der große Haufen einfach da.
+
+35
+00:01:46,518 --> 00:01:49,014
+Zu heutigen Preisen rund 50 Milliarden Dollar.
+
+36
+00:01:49,374 --> 00:01:53,095
+Das würde den, der ihn kontrolliert, unter die reichsten Menschen der Welt bringen.
+
+37
+00:01:53,095 --> 00:01:55,198
+Ohne dass je eine einzige Münze ausgegeben wurde.
+
+38
+00:01:57,698 --> 00:02:02,970
+Am 12. Dezember 2010 schrieb Satoshi zum letzten Mal in einem Bitcoin-Forum.
+
+39
+00:02:03,330 --> 00:02:06,022
+Eine technische Notiz zu einer neuen Version der Software.
+
+40
+00:02:06,022 --> 00:02:07,140
+Nichts über einen Abschied.
+
+41
+00:02:07,500 --> 00:02:09,575
+Ein paar Monate später, im April 2011,
+
+42
+00:02:09,575 --> 00:02:12,505
+erhielt ein Entwickler namens Mike Hearn eine E-Mail.
+
+43
+00:02:12,865 --> 00:02:15,090
+Darin stand: „Ich habe mich anderen Dingen zugewandt.
+
+44
+00:02:15,090 --> 00:02:17,543
+Es ist in guten Händen bei Gavin und allen anderen.“
+
+45
+00:02:17,903 --> 00:02:20,977
+Und dann Stille. Seit mehr als 15 Jahren.
+
+46
+00:02:21,337 --> 00:02:23,204
+Keine Interviews. Keine Fotos.
+
+47
+00:02:23,204 --> 00:02:24,324
+Keine signierte Nachricht.
+
+48
+00:02:24,324 --> 00:02:26,627
+Keine einzige Münze aus dem großen Haufen hat sich bewegt.
+
+49
+00:02:26,987 --> 00:02:28,748
+Damit bleiben drei Möglichkeiten.
+
+50
+00:02:28,748 --> 00:02:30,776
+Die Person ist nicht mehr da. Die Schlüssel sind weg.
+
+51
+00:02:30,776 --> 00:02:32,751
+Oder beides ist noch da draußen und wartet.
+
+52
+00:02:33,111 --> 00:02:34,202
+Niemand weiß, was davon.
+
+53
+00:02:34,202 --> 00:02:37,991
+Und genau diese Ungewissheit macht das Vermögen so seltsam.
+
+54
+00:02:40,491 --> 00:02:43,648
+Denn wenn man den Besitzer nicht findet, versuchen die Leute, einen zu benennen.
+
+55
+00:02:44,008 --> 00:02:48,976
+2014 brachte Newsweek einen kalifornischen Ingenieur namens Dorian Nakamoto aufs Titelblatt.
+
+56
+00:02:48,976 --> 00:02:51,245
+Er sagte, er habe nichts damit zu tun.
+
+57
+00:02:51,605 --> 00:02:56,106
+Über die Jahre haben Journalisten eine lange Liste von Kryptografen und Entwicklern genannt.
+
+58
+00:02:56,106 --> 00:02:58,249
+Jede genannte lebende Person hat es bestritten.
+
+59
+00:02:58,609 --> 00:03:01,062
+Zwei der Genannten, Hal Finney und Len Sassaman,
+
+60
+00:03:01,062 --> 00:03:03,462
+starben, bevor die Theorien über sie aufkamen.
+
+61
+00:03:03,462 --> 00:03:04,742
+Es wurden nie Schlüssel vorgelegt.
+
+62
+00:03:05,102 --> 00:03:09,823
+Im April zeigte eine Recherche der New York Times auf einen britischen Kryptografen, Adam Back.
+
+63
+00:03:09,823 --> 00:03:10,528
+Er bestritt es.
+
+64
+00:03:10,888 --> 00:03:14,463
+Diesen Monat nannte ein viraler Post einen anderen Entwickler, David Schwartz.
+
+65
+00:03:14,463 --> 00:03:15,397
+Auch er bestritt es.
+
+66
+00:03:15,397 --> 00:03:18,642
+Und der Streamer, dem der Post zugeschrieben wurde, sagte, er sei gefälscht.
+
+67
+00:03:19,002 --> 00:03:21,628
+Nur ein Mann hat je versucht, es vor Gericht zu beweisen.
+
+68
+00:03:21,988 --> 00:03:26,571
+Ein australischer Informatiker namens Craig Wright behauptete jahrelang, er sei Satoshi.
+
+69
+00:03:26,931 --> 00:03:30,520
+2024 entschied ein Richter am High Court in London, dass er es nicht ist.
+
+70
+00:03:30,520 --> 00:03:33,032
+Dass er das Bitcoin-Papier nicht geschrieben hat.
+
+71
+00:03:33,392 --> 00:03:36,716
+Der Richter stellte fest, dass Wright umfassend und wiederholt gelogen
+
+72
+00:03:36,716 --> 00:03:38,690
+und Dokumente in großem Stil gefälscht hatte.
+
+73
+00:03:39,050 --> 00:03:42,205
+Später im selben Jahr erhob er die Behauptung erneut in neuen Klagen.
+
+74
+00:03:42,205 --> 00:03:45,633
+Er erhielt 12 Monate Haft, für 2 Jahre zur Bewährung ausgesetzt.
+
+75
+00:03:45,993 --> 00:03:49,198
+Und es gibt einen einfachen Test, den keiner von ihnen je bestanden hat.
+
+76
+00:03:49,198 --> 00:03:51,121
+Eine Münze aus den frühen Blöcken bewegen.
+
+77
+00:03:51,121 --> 00:03:53,418
+Oder eine Nachricht mit den ursprünglichen Schlüsseln signieren.
+
+78
+00:03:53,778 --> 00:03:54,730
+Niemand hat es getan.
+
+79
+00:03:57,230 --> 00:04:00,231
+Wenn niemand die Coins beansprucht, kann sie dann jemand anderes nehmen?
+
+80
+00:04:00,591 --> 00:04:04,287
+2026 hat es jemand versucht. In einem Gerichtssaal in New York.
+
+81
+00:04:04,647 --> 00:04:08,954
+Ein Kläger, der sich Noah Doe nennt, mit zwei kleinen Firmen aus Wyoming,
+
+82
+00:04:08,954 --> 00:04:12,695
+bat einen Richter, ihnen mehr als 39.000 alte Bitcoin-Adressen zuzusprechen.
+
+83
+00:04:13,055 --> 00:04:16,375
+In diesen Adressen: rund 3,7 Millionen Coins.
+
+84
+00:04:16,375 --> 00:04:20,940
+Darunter, laut Zählung von Galaxy Research, die mit Satoshi verbundenen.
+
+85
+00:04:21,300 --> 00:04:24,022
+Ihr Argument war das New Yorker Gesetz über verlorenes Eigentum.
+
+86
+00:04:24,022 --> 00:04:27,118
+Dieselbe Art von Gesetz, die für eine im Zug liegen gelassene Geldbörse gilt.
+
+87
+00:04:27,478 --> 00:04:29,169
+Sie sagten, sie hätten die Coins gefunden,
+
+88
+00:04:29,169 --> 00:04:31,922
+der Polizei gemeldet, und niemand habe sich gemeldet.
+
+89
+00:04:31,922 --> 00:04:33,564
+Also sollten die Coins jetzt ihnen gehören.
+
+90
+00:04:33,924 --> 00:04:36,860
+In ihrer Klageschrift bewerteten sie jede Adresse mit unter 10 Dollar.
+
+91
+00:04:37,220 --> 00:04:42,262
+Ein Anwalt, der selbst Bitcoin besitzt, Ian Cohen, schaltete sich unentgeltlich ein, um dagegen zu argumentieren.
+
+92
+00:04:42,622 --> 00:04:43,888
+Sein Argument war einfach.
+
+93
+00:04:43,888 --> 00:04:47,263
+Bloße Untätigkeit, egal wie lange, ist keine Aufgabe von Eigentum.
+
+94
+00:04:47,623 --> 00:04:49,773
+Im Juni setzte der Richter das Verfahren aus.
+
+95
+00:04:50,133 --> 00:04:52,261
+Und dann antwortete die Blockchain selbst.
+
+96
+00:04:52,261 --> 00:04:55,164
+Dutzende der angeblich verlorenen Adressen begannen, Coins zu bewegen.
+
+97
+00:04:55,524 --> 00:04:58,597
+Im Juli ließen die Kläger stillschweigend 44 davon fallen.
+
+98
+00:04:58,597 --> 00:05:01,308
+Ihre Besitzer hatten offensichtlich nie etwas verloren.
+
+99
+00:05:01,668 --> 00:05:05,130
+Soweit öffentliche Unterlagen zeigen, ist der Fall weiter offen.
+
+100
+00:05:05,130 --> 00:05:07,958
+Und keine einzige Münze hat deswegen den Besitzer gewechselt.
+
+101
+00:05:10,458 --> 00:05:12,160
+Das Gericht kommt nicht an die Coins heran.
+
+102
+00:05:12,160 --> 00:05:13,650
+Aber es gibt eine zweite Bedrohung.
+
+103
+00:05:13,650 --> 00:05:15,459
+Und die braucht keinen Richter.
+
+104
+00:05:15,819 --> 00:05:20,034
+Bitcoin wird durch eine Art Mathematik geschützt, die heutige Computer nicht knacken können.
+
+105
+00:05:20,394 --> 00:05:24,105
+Ein ausreichend großer Quantencomputer könnte es theoretisch eines Tages.
+
+106
+00:05:24,465 --> 00:05:27,355
+Und Satoshis Coins liegen in der ältesten Art von Adresse.
+
+107
+00:05:27,355 --> 00:05:30,244
+Der Art, die ihren öffentlichen Schlüssel der ganzen Welt zeigt.
+
+108
+00:05:30,604 --> 00:05:32,126
+Heute kann sie niemand knacken.
+
+109
+00:05:32,126 --> 00:05:33,594
+Aber sollte dieser Tag je kommen,
+
+110
+00:05:33,594 --> 00:05:36,964
+liegt der größte Preis der Blockchain offen da.
+
+111
+00:05:37,324 --> 00:05:39,539
+Also brachte der Gründer von Binance im Juni,
+
+112
+00:05:39,539 --> 00:05:42,386
+Changpeng Zhao, in einem Podcast eine Idee ins Spiel.
+
+113
+00:05:42,746 --> 00:05:45,308
+Bitcoin so aufrüsten, dass es Quantencomputern standhält.
+
+114
+00:05:45,308 --> 00:05:48,161
+Allen 6 bis 12 Monate geben, um ihre Coins zu bewegen.
+
+115
+00:05:48,161 --> 00:05:50,490
+Und wenn sich Satoshis Coins dann immer noch nicht bewegen,
+
+116
+00:05:50,490 --> 00:05:52,935
+könnte die Community beschließen, sie einzufrieren.
+
+117
+00:05:53,295 --> 00:05:55,113
+Er sagte, es sei nicht seine Entscheidung.
+
+118
+00:05:55,113 --> 00:05:57,215
+Aber die Idee spaltete die Bitcoin-Welt.
+
+119
+00:05:57,575 --> 00:06:01,835
+Für die einen bricht das Einfrieren fremder Coins das eine Versprechen, das Bitcoin gibt.
+
+120
+00:06:01,835 --> 00:06:05,915
+Für die anderen ist es schlimmer, 50 Milliarden Dollar dem ersten Quantendieb zu überlassen.
+
+121
+00:06:06,275 --> 00:06:09,400
+Es gibt bereits einen Entwurf namens BIP-361,
+
+122
+00:06:09,400 --> 00:06:12,587
+der die alten Signaturen nach einer Frist beenden würde.
+
+123
+00:06:12,587 --> 00:06:15,024
+Es ist ein Entwurf. Nichts wurde beschlossen.
+
+124
+00:06:15,384 --> 00:06:21,492
+Und am 3. Dezember machten neun bekannte Bitcoin-Entwickler Post-Quanten-Signaturen zu ihrer obersten Priorität.
+
+125
+00:06:21,492 --> 00:06:24,127
+Erste Entwürfe sollen bis Ende Januar vorliegen.
+
+126
+00:06:24,487 --> 00:06:28,405
+Ob irgendetwas davon übernommen wird, entscheiden die Menschen, die Bitcoin betreiben.
+
+127
+00:06:28,405 --> 00:06:30,334
+Nicht sie. Und nicht Satoshi.
+
+128
+00:06:32,834 --> 00:06:35,013
+Was uns zurück zum 5. Dezember bringt.
+
+129
+00:06:35,373 --> 00:06:38,170
+Die Coins, die sich an jenem Morgen bewegten, gehörten nicht Satoshi.
+
+130
+00:06:38,170 --> 00:06:39,858
+Aber sie stammten aus derselben Zeit.
+
+131
+00:06:40,218 --> 00:06:44,508
+Seit dem 3. Dezember hatten sich mehr als 130 frühe Belohnungen zu je 50 Coins bewegt.
+
+132
+00:06:44,508 --> 00:06:48,128
+Die meisten davon, so die Analysten, von einem einzigen frühen Miner.
+
+133
+00:06:48,488 --> 00:06:51,747
+Jemand aus diesen ersten Jahren hatte noch die Schlüssel.
+
+134
+00:06:51,747 --> 00:06:52,725
+17 Jahre später.
+
+135
+00:06:53,085 --> 00:06:55,937
+Und genau das lässt die Leute über den großen Haufen rätseln.
+
+136
+00:06:56,297 --> 00:07:00,745
+Am 20. Dezember schrieb Adam Back, er glaube, Satoshi werde die Coins bewegen.
+
+137
+00:07:00,745 --> 00:07:05,016
+Die Vorstellung, er sei tot oder habe seine Schlüssel vernichtet, nannte er reine Spekulation.
+
+138
+00:07:05,376 --> 00:07:08,582
+Einen Tag später nannte er auch seine eigene Vorhersage Spekulation.
+
+139
+00:07:08,942 --> 00:07:10,499
+Aber er verwies auf 2027,
+
+140
+00:07:10,499 --> 00:07:14,426
+wenn ein sichererer Adresstyp kommen könnte, als eine Art Test.
+
+141
+00:07:14,786 --> 00:07:17,776
+Wenn sich die Coins je bewegen, könnte das der Moment sein.
+
+142
+00:07:18,136 --> 00:07:21,502
+Bewegen sie sich, erfährt die Welt, dass noch jemand die Schlüssel hat.
+
+143
+00:07:21,862 --> 00:07:23,848
+Wenn nicht, wird die Frage schwieriger.
+
+144
+00:07:23,848 --> 00:07:26,828
+Einfrieren oder dem überlassen, der das Schloss zuerst knackt.
+
+145
+00:07:29,928 --> 00:07:31,743
+Also, Stand Ende Dezember.
+
+146
+00:07:31,743 --> 00:07:36,523
+Rund 1,1 Millionen Bitcoin, mit Satoshi verbunden durch ein Muster in den ältesten Blöcken.
+
+147
+00:07:36,883 --> 00:07:39,872
+Unberührt seit 2010, so die Analysten.
+
+148
+00:07:40,232 --> 00:07:43,179
+Der eine Mann, der sie beanspruchte, wurde von einem Gericht als Betrüger eingestuft.
+
+149
+00:07:43,179 --> 00:07:45,308
+Jede andere genannte Person hat es bestritten.
+
+150
+00:07:45,668 --> 00:07:48,114
+Eine Klage, die sie an sich bringen wollte, steckt fest.
+
+151
+00:07:48,114 --> 00:07:50,506
+Ein Plan, sie einzufrieren, ist noch immer nur eine Debatte.
+
+152
+00:07:50,866 --> 00:07:54,868
+Und die einzige Person, die alles klären könnte, hat seit 2011 kein Wort gesagt.
+
+153
+00:07:55,228 --> 00:07:57,362
+50 Milliarden Dollar. Vor aller Augen.
+
+154
+00:07:57,362 --> 00:07:59,192
+Und niemand kann sie anrühren.
+
+155
+00:07:59,552 --> 00:08:00,685
+Das ist Siphon Files.
+
+156
+00:08:00,685 --> 00:08:03,705
+Jede Aussage in diesem Video ist in der Beschreibung belegt.

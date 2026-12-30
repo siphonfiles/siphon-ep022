@@ -1,0 +1,623 @@
+1
+00:00:00,600 --> 00:00:05,141
+Pada 5 Desember, saat sarapan di Eropa, sebuah peringatan beredar ke seluruh dunia.
+
+2
+00:00:05,141 --> 00:00:06,798
+Koin Satoshi bergerak.
+
+3
+00:00:07,158 --> 00:00:09,558
+50 bitcoin, ditambang pada Desember 2009,
+
+4
+00:00:09,558 --> 00:00:13,397
+keluar dari sebuah dompet untuk pertama kalinya dalam hampir 17 tahun.
+
+5
+00:00:13,757 --> 00:00:18,407
+Salah satu perusahaan pelacak blockchain terbesar memberi label dompet itu sebagai milik Satoshi Nakamoto.
+
+6
+00:00:18,407 --> 00:00:19,620
+Penemu Bitcoin.
+
+7
+00:00:19,980 --> 00:00:21,924
+Dalam beberapa jam, label itu hilang.
+
+8
+00:00:21,924 --> 00:00:24,929
+Perusahaan itu mengatakan koin tersebut milik seorang penambang awal.
+
+9
+00:00:24,929 --> 00:00:25,813
+Bukan milik Satoshi.
+
+10
+00:00:26,173 --> 00:00:27,304
+Itu alarm palsu.
+
+11
+00:00:27,304 --> 00:00:30,211
+Tapi selama beberapa jam, seluruh pasar menahan napas.
+
+12
+00:00:30,571 --> 00:00:34,971
+Karena di suatu tempat di blockchain ada sekitar 1,1 juta bitcoin.
+
+13
+00:00:34,971 --> 00:00:36,238
+Sekitar 50 miliar dolar.
+
+14
+00:00:36,598 --> 00:00:39,621
+Tak tersentuh sejak 2010. Bisa dilihat siapa saja.
+
+15
+00:00:39,621 --> 00:00:42,493
+Dan sejauh ini, tak terjangkau oleh siapa pun.
+
+16
+00:00:42,853 --> 00:00:45,004
+Ini kisah uang yang tak pernah bergerak.
+
+17
+00:00:45,004 --> 00:00:46,617
+Dan semua orang yang berusaha meraihnya.
+
+18
+00:00:51,867 --> 00:00:58,041
+Pada Januari 2009, seseorang yang memakai nama Satoshi Nakamoto menyalakan komputer Bitcoin pertama.
+
+19
+00:00:58,401 --> 00:01:01,734
+Kira-kira setiap 10 menit, jaringan membuat koin baru.
+
+20
+00:01:01,734 --> 00:01:02,537
+50 sekaligus.
+
+21
+00:01:02,537 --> 00:01:06,055
+Dan pada tahun pertama, hampir tak ada orang lain yang menjalankannya.
+
+22
+00:01:06,415 --> 00:01:09,046
+Jadi satu mesin mengumpulkan sebagian besar imbalan.
+
+23
+00:01:09,046 --> 00:01:10,975
+Blok demi blok, hari demi hari.
+
+24
+00:01:11,335 --> 00:01:16,904
+Pada 2013, seorang peneliti bernama Sergio Demian Lerner melihat pola di blok-blok awal itu.
+
+25
+00:01:16,904 --> 00:01:19,441
+Sidik jari yang ditinggalkan satu penambang dominan.
+
+26
+00:01:19,801 --> 00:01:22,194
+Pola itu dikenal sebagai pola Patoshi.
+
+27
+00:01:22,194 --> 00:01:24,832
+Dan menunjuk ke sekitar 1,1 juta koin.
+
+28
+00:01:25,192 --> 00:01:27,225
+Tak ada yang bisa membuktikan koin itu milik Satoshi.
+
+29
+00:01:27,225 --> 00:01:30,479
+Tapi hampir semua orang yang mempelajari blockchain meyakininya.
+
+30
+00:01:30,839 --> 00:01:33,700
+Hanya satu transfer dari masa itu yang terkenal.
+
+31
+00:01:33,700 --> 00:01:38,673
+Pada Januari 2009, Satoshi mengirim 10 koin kepada seorang programmer bernama Hal Finney.
+
+32
+00:01:39,033 --> 00:01:43,081
+Itu pembayaran antarorang pertama dalam sejarah Bitcoin.
+
+33
+00:01:43,081 --> 00:01:43,531
+Sebuah uji coba.
+
+34
+00:01:43,891 --> 00:01:46,518
+Setelah itu, tumpukan besar itu diam saja di sana.
+
+35
+00:01:46,518 --> 00:01:49,014
+Dengan harga hari ini, sekitar 50 miliar dolar.
+
+36
+00:01:49,374 --> 00:01:53,095
+Itu akan menempatkan siapa pun yang menguasainya di antara orang terkaya di Bumi.
+
+37
+00:01:53,095 --> 00:01:55,198
+Tanpa satu koin pun pernah dibelanjakan.
+
+38
+00:01:57,698 --> 00:02:02,970
+Pada 12 Desember 2010, Satoshi menulis di forum Bitcoin untuk terakhir kalinya.
+
+39
+00:02:03,330 --> 00:02:06,022
+Catatan teknis tentang versi baru perangkat lunak.
+
+40
+00:02:06,022 --> 00:02:07,140
+Tak ada soal pergi.
+
+41
+00:02:07,500 --> 00:02:09,575
+Beberapa bulan kemudian, pada April 2011,
+
+42
+00:02:09,575 --> 00:02:12,505
+seorang pengembang bernama Mike Hearn menerima email.
+
+43
+00:02:12,865 --> 00:02:15,090
+Isinya: "Saya sudah beralih ke hal lain.
+
+44
+00:02:15,090 --> 00:02:17,543
+Ini ada di tangan yang tepat bersama Gavin dan semuanya."
+
+45
+00:02:17,903 --> 00:02:20,977
+Lalu, sunyi. Selama lebih dari 15 tahun.
+
+46
+00:02:21,337 --> 00:02:23,204
+Tak ada wawancara. Tak ada foto.
+
+47
+00:02:23,204 --> 00:02:24,324
+Tak ada pesan bertanda tangan.
+
+48
+00:02:24,324 --> 00:02:26,627
+Tak satu koin pun dari tumpukan besar itu bergerak.
+
+49
+00:02:26,987 --> 00:02:28,748
+Tersisa tiga kemungkinan.
+
+50
+00:02:28,748 --> 00:02:30,776
+Orangnya sudah tiada. Kuncinya sudah hilang.
+
+51
+00:02:30,776 --> 00:02:32,751
+Atau keduanya masih ada di luar sana, menunggu.
+
+52
+00:02:33,111 --> 00:02:34,202
+Tak ada yang tahu yang mana.
+
+53
+00:02:34,202 --> 00:02:37,991
+Dan ketidakpastian itulah yang membuat kekayaan ini begitu aneh.
+
+54
+00:02:40,491 --> 00:02:43,648
+Karena jika pemiliknya tak bisa ditemukan, orang akan mencoba menunjuk seseorang.
+
+55
+00:02:44,008 --> 00:02:48,976
+Pada 2014, Newsweek memasang seorang insinyur California bernama Dorian Nakamoto di sampulnya.
+
+56
+00:02:48,976 --> 00:02:51,245
+Ia bilang tak ada hubungannya dengan itu.
+
+57
+00:02:51,605 --> 00:02:56,106
+Selama bertahun-tahun, jurnalis menyebut daftar panjang kriptografer dan pengembang.
+
+58
+00:02:56,106 --> 00:02:58,249
+Setiap orang hidup yang disebut telah membantahnya.
+
+59
+00:02:58,609 --> 00:03:01,062
+Dua dari nama itu, Hal Finney dan Len Sassaman,
+
+60
+00:03:01,062 --> 00:03:03,462
+meninggal sebelum teori tentang mereka muncul.
+
+61
+00:03:03,462 --> 00:03:04,742
+Tak pernah ada kunci yang ditunjukkan.
+
+62
+00:03:05,102 --> 00:03:09,823
+Pada April, investigasi New York Times menunjuk seorang kriptografer Inggris, Adam Back.
+
+63
+00:03:09,823 --> 00:03:10,528
+Ia membantahnya.
+
+64
+00:03:10,888 --> 00:03:14,463
+Bulan ini, sebuah unggahan viral menyebut pengembang lain, David Schwartz.
+
+65
+00:03:14,463 --> 00:03:15,397
+Ia juga membantah.
+
+66
+00:03:15,397 --> 00:03:18,642
+Dan streamer yang disebut sebagai pengunggahnya mengatakan unggahan itu palsu.
+
+67
+00:03:19,002 --> 00:03:21,628
+Hanya satu orang yang pernah mencoba membuktikannya di pengadilan.
+
+68
+00:03:21,988 --> 00:03:26,571
+Seorang ilmuwan komputer Australia bernama Craig Wright bertahun-tahun mengaku sebagai Satoshi.
+
+69
+00:03:26,931 --> 00:03:30,520
+Pada 2024, seorang hakim Pengadilan Tinggi di London memutuskan bahwa ia bukan Satoshi.
+
+70
+00:03:30,520 --> 00:03:33,032
+Bahwa ia tidak menulis makalah Bitcoin.
+
+71
+00:03:33,392 --> 00:03:36,716
+Hakim menyimpulkan Wright telah berbohong secara luas dan berulang kali
+
+72
+00:03:36,716 --> 00:03:38,690
+serta memalsukan dokumen dalam skala besar.
+
+73
+00:03:39,050 --> 00:03:42,205
+Belakangan tahun itu, ia terus mengulang klaim yang sama dalam gugatan baru.
+
+74
+00:03:42,205 --> 00:03:45,633
+Ia dijatuhi hukuman 12 bulan penjara, ditangguhkan selama 2 tahun.
+
+75
+00:03:45,993 --> 00:03:49,198
+Dan ada satu ujian sederhana yang tak pernah lulus oleh siapa pun dari mereka.
+
+76
+00:03:49,198 --> 00:03:51,121
+Pindahkan satu koin dari blok-blok awal.
+
+77
+00:03:51,121 --> 00:03:53,418
+Atau tanda tangani satu pesan dengan kunci aslinya.
+
+78
+00:03:53,778 --> 00:03:54,730
+Tak seorang pun melakukannya.
+
+79
+00:03:57,230 --> 00:04:00,231
+Jika tak ada yang mengklaim koin itu, bisakah orang lain mengambilnya?
+
+80
+00:04:00,591 --> 00:04:04,287
+Pada 2026, seseorang mencobanya. Di ruang sidang New York.
+
+81
+00:04:04,647 --> 00:04:08,954
+Seorang penggugat yang menyebut dirinya Noah Doe, bersama dua perusahaan kecil dari Wyoming,
+
+82
+00:04:08,954 --> 00:04:12,695
+meminta hakim memberikan lebih dari 39.000 alamat Bitcoin lama kepada mereka.
+
+83
+00:04:13,055 --> 00:04:16,375
+Di dalam alamat-alamat itu: sekitar 3,7 juta koin.
+
+84
+00:04:16,375 --> 00:04:20,940
+Termasuk, menurut hitungan Galaxy Research, koin yang terkait dengan Satoshi.
+
+85
+00:04:21,300 --> 00:04:24,022
+Argumen mereka adalah hukum New York tentang barang hilang.
+
+86
+00:04:24,022 --> 00:04:27,118
+Jenis hukum yang sama yang berlaku untuk dompet tertinggal di kereta.
+
+87
+00:04:27,478 --> 00:04:29,169
+Mereka bilang telah menemukan koin itu,
+
+88
+00:04:29,169 --> 00:04:31,922
+melaporkannya ke polisi, dan tak ada yang datang mengaku.
+
+89
+00:04:31,922 --> 00:04:33,564
+Jadi sekarang koin itu seharusnya milik mereka.
+
+90
+00:04:33,924 --> 00:04:36,860
+Dalam gugatan, mereka menilai tiap alamat kurang dari 10 dolar.
+
+91
+00:04:37,220 --> 00:04:42,262
+Seorang pengacara pemilik bitcoin, Ian Cohen, turun tangan tanpa dibayar untuk menentangnya.
+
+92
+00:04:42,622 --> 00:04:43,888
+Argumennya sederhana.
+
+93
+00:04:43,888 --> 00:04:47,263
+Sekadar tidak aktif, selama apa pun, bukanlah penelantaran.
+
+94
+00:04:47,623 --> 00:04:49,773
+Pada Juni, hakim menangguhkan perkara itu.
+
+95
+00:04:50,133 --> 00:04:52,261
+Lalu blockchain menjawab sendiri.
+
+96
+00:04:52,261 --> 00:04:55,164
+Puluhan alamat yang disebut hilang mulai memindahkan koin.
+
+97
+00:04:55,524 --> 00:04:58,597
+Pada Juli, para penggugat diam-diam mencoret 44 di antaranya.
+
+98
+00:04:58,597 --> 00:05:01,308
+Pemiliknya jelas tak pernah kehilangan apa pun.
+
+99
+00:05:01,668 --> 00:05:05,130
+Sejauh yang ditunjukkan dokumen publik, perkara itu belum selesai.
+
+100
+00:05:05,130 --> 00:05:07,958
+Dan tak satu koin pun berpindah tangan karenanya.
+
+101
+00:05:10,458 --> 00:05:12,160
+Pengadilan tak bisa menjangkau koin itu.
+
+102
+00:05:12,160 --> 00:05:13,650
+Tapi ada ancaman kedua.
+
+103
+00:05:13,650 --> 00:05:15,459
+Dan yang ini tak butuh hakim.
+
+104
+00:05:15,819 --> 00:05:20,034
+Bitcoin dilindungi oleh jenis matematika yang tak bisa dipecahkan komputer masa kini.
+
+105
+00:05:20,394 --> 00:05:24,105
+Komputer kuantum yang cukup besar, secara teori, suatu hari, bisa.
+
+106
+00:05:24,465 --> 00:05:27,355
+Dan koin Satoshi tersimpan di jenis alamat paling tua.
+
+107
+00:05:27,355 --> 00:05:30,244
+Jenis yang memperlihatkan kunci publiknya ke seluruh dunia.
+
+108
+00:05:30,604 --> 00:05:32,126
+Tak ada yang bisa membobolnya hari ini.
+
+109
+00:05:32,126 --> 00:05:33,594
+Tapi jika hari itu tiba,
+
+110
+00:05:33,594 --> 00:05:36,964
+hadiah terbesar di blockchain terpampang di depan mata.
+
+111
+00:05:37,324 --> 00:05:39,539
+Maka pada Juni, pendiri Binance,
+
+112
+00:05:39,539 --> 00:05:42,386
+Changpeng Zhao, melontarkan sebuah ide di podcast.
+
+113
+00:05:42,746 --> 00:05:45,308
+Perbarui Bitcoin agar tahan terhadap komputer kuantum.
+
+114
+00:05:45,308 --> 00:05:48,161
+Beri semua orang 6 sampai 12 bulan untuk memindahkan koin mereka.
+
+115
+00:05:48,161 --> 00:05:50,490
+Dan jika koin Satoshi tetap tak bergerak,
+
+116
+00:05:50,490 --> 00:05:52,935
+komunitas bisa memutuskan untuk membekukannya.
+
+117
+00:05:53,295 --> 00:05:55,113
+Ia bilang itu bukan keputusannya.
+
+118
+00:05:55,113 --> 00:05:57,215
+Tapi ide itu membelah dunia Bitcoin.
+
+119
+00:05:57,575 --> 00:06:01,835
+Bagi sebagian orang, membekukan koin siapa pun melanggar satu-satunya janji Bitcoin.
+
+120
+00:06:01,835 --> 00:06:05,915
+Bagi yang lain, membiarkan 50 miliar dolar untuk pencuri kuantum pertama lebih buruk.
+
+121
+00:06:06,275 --> 00:06:09,400
+Sudah ada draf usulan, bernama BIP-361,
+
+122
+00:06:09,400 --> 00:06:12,587
+yang akan mengakhiri tanda tangan lama setelah tenggat waktu.
+
+123
+00:06:12,587 --> 00:06:15,024
+Ini draf. Belum ada yang diadopsi.
+
+124
+00:06:15,384 --> 00:06:21,492
+Dan pada 3 Desember, sembilan pengembang Bitcoin ternama menjadikan tanda tangan pascakuantum prioritas utama mereka.
+
+125
+00:06:21,492 --> 00:06:24,127
+Dengan draf pertama ditargetkan akhir Januari.
+
+126
+00:06:24,487 --> 00:06:28,405
+Apakah semua ini diadopsi bergantung pada orang-orang yang menjalankan Bitcoin.
+
+127
+00:06:28,405 --> 00:06:30,334
+Bukan mereka. Dan bukan Satoshi.
+
+128
+00:06:32,834 --> 00:06:35,013
+Yang membawa kita kembali ke 5 Desember.
+
+129
+00:06:35,373 --> 00:06:38,170
+Koin yang bergerak pagi itu bukan milik Satoshi.
+
+130
+00:06:38,170 --> 00:06:39,858
+Tapi berasal dari masa yang sama.
+
+131
+00:06:40,218 --> 00:06:44,508
+Sejak 3 Desember, lebih dari 130 imbalan awal masing-masing 50 koin telah bergerak.
+
+132
+00:06:44,508 --> 00:06:48,128
+Sebagian besar, kata para pelacak, dari satu penambang awal.
+
+133
+00:06:48,488 --> 00:06:51,747
+Seseorang dari tahun-tahun pertama itu masih memegang kuncinya.
+
+134
+00:06:51,747 --> 00:06:52,725
+17 tahun kemudian.
+
+135
+00:06:53,085 --> 00:06:55,937
+Dan itulah yang membuat orang bertanya-tanya soal tumpukan besar itu.
+
+136
+00:06:56,297 --> 00:07:00,745
+Pada 20 Desember, Adam Back menulis bahwa ia mengira Satoshi akan memindahkan koinnya.
+
+137
+00:07:00,745 --> 00:07:05,016
+Gagasan bahwa ia sudah meninggal, atau membakar kuncinya, ia sebut spekulasi belaka.
+
+138
+00:07:05,376 --> 00:07:08,582
+Sehari kemudian, ia menyebut prediksinya sendiri juga spekulasi.
+
+139
+00:07:08,942 --> 00:07:10,499
+Tapi ia menunjuk 2027,
+
+140
+00:07:10,499 --> 00:07:14,426
+saat jenis alamat yang lebih aman mungkin hadir, sebagai semacam ujian.
+
+141
+00:07:14,786 --> 00:07:17,776
+Jika koin itu suatu saat akan bergerak, itu mungkin momennya.
+
+142
+00:07:18,136 --> 00:07:21,502
+Jika bergerak, dunia tahu bahwa seseorang masih memegang kuncinya.
+
+143
+00:07:21,862 --> 00:07:23,848
+Jika tidak, pertanyaannya makin sulit.
+
+144
+00:07:23,848 --> 00:07:26,828
+Bekukan, atau biarkan untuk siapa pun yang pertama membobol kuncinya.
+
+145
+00:07:29,928 --> 00:07:31,743
+Jadi, per akhir Desember.
+
+146
+00:07:31,743 --> 00:07:36,523
+Sekitar 1,1 juta bitcoin, dikaitkan dengan Satoshi lewat pola di blok-blok tertua.
+
+147
+00:07:36,883 --> 00:07:39,872
+Tak tersentuh sejak 2010, menurut para pelacak.
+
+148
+00:07:40,232 --> 00:07:43,179
+Satu-satunya orang yang mengklaimnya dinyatakan penipu oleh pengadilan.
+
+149
+00:07:43,179 --> 00:07:45,308
+Semua orang lain yang disebut telah membantahnya.
+
+150
+00:07:45,668 --> 00:07:48,114
+Gugatan yang mencoba mengambilnya mandek.
+
+151
+00:07:48,114 --> 00:07:50,506
+Rencana untuk membekukannya masih sebatas perdebatan.
+
+152
+00:07:50,866 --> 00:07:54,868
+Dan satu-satunya orang yang bisa menuntaskan semuanya tak bersuara sejak 2011.
+
+153
+00:07:55,228 --> 00:07:57,362
+50 miliar dolar. Di depan mata.
+
+154
+00:07:57,362 --> 00:07:59,192
+Dan tak ada yang bisa menyentuhnya.
+
+155
+00:07:59,552 --> 00:08:00,685
+Ini Siphon Files.
+
+156
+00:08:00,685 --> 00:08:03,705
+Setiap klaim dalam video ini ada sumbernya di deskripsi.

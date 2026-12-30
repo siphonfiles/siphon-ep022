@@ -1,0 +1,447 @@
+[
+ {
+  "id": "t1",
+  "text": "March, this year. A bank in Glendale, Wisconsin. Two men pull up to its cash machine.",
+  "seed": 1
+ },
+ {
+  "id": "t2",
+  "text": "Neither of them puts in a card. Neither of them types a PIN.",
+  "seed": 1
+ },
+ {
+  "id": "t3",
+  "text": "One of them opens the front of the machine with a key. The screen goes black. Then it starts again, as if nothing happened.",
+  "seed": 1
+ },
+ {
+  "id": "t4",
+  "text": "They drive away. About an hour later, they come back.",
+  "seed": 1
+ },
+ {
+  "id": "t5",
+  "text": "And the machine starts handing them money. Stack after stack. One of them fans the notes out and takes a selfie.",
+  "seed": 1
+ },
+ {
+  "id": "t5b",
+  "text": "Two men, a key, and about an hour.",
+  "seed": 1
+ },
+ {
+  "id": "t6",
+  "text": "Roughly a hundred and ten thousand dollars. Nobody's account was touched. Nobody's card was stolen.",
+  "seed": 1
+ },
+ {
+  "id": "t6b",
+  "text": "The FBI has a name for this. It calls it a new way to rob a bank. And last year, it happened more than seven hundred times.",
+  "seed": 1
+ },
+ {
+  "id": "a1",
+  "text": "To understand how this works, you have to forget what a cash machine looks like from the outside.",
+  "seed": 1
+ },
+ {
+  "id": "a2",
+  "text": "Inside, it's really three things. A safe full of notes. A mechanism that counts them out. And an ordinary computer.",
+  "seed": 1
+ },
+ {
+  "id": "a3",
+  "text": "Many of them run Windows. The same kind of system that might be on your desk.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "When you put your card in, that computer asks your bank one question: is this person allowed to have the money?",
+  "seed": 1
+ },
+ {
+  "id": "a5",
+  "text": "If the bank says yes, the computer tells the mechanism how many notes to count.",
+  "seed": 1
+ },
+ {
+  "id": "a5b",
+  "text": "Engineers call that layer of orders XFS. It's a shared standard, so machines from different makers understand the same commands.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "The safe is built to stop a crowbar. The weak point is the conversation between the computer and the cash.",
+  "seed": 1
+ },
+ {
+  "id": "a7",
+  "text": "Because the mechanism doesn't check who's asking. It just counts.",
+  "seed": 1
+ },
+ {
+  "id": "a8",
+  "text": "So if someone else is giving the orders, the bank never gets asked at all.",
+  "seed": 1
+ },
+ {
+  "id": "a8b",
+  "text": "No card. No account. No transaction for anyone to dispute. Just a machine doing what it was told.",
+  "seed": 1
+ },
+ {
+  "id": "b1",
+  "text": "The idea isn't new. In the summer of 2010, a security researcher named Barnaby Jack walked onto a stage in Las Vegas.",
+  "seed": 1
+ },
+ {
+  "id": "b2",
+  "text": "It was Black Hat, one of the biggest hacking conferences in the world. Beside him, two ordinary cash machines.",
+  "seed": 1
+ },
+ {
+  "id": "b2b",
+  "text": "He had tried to give the same talk a year earlier. It was pulled at the last minute, after an ATM maker objected.",
+  "seed": 1
+ },
+ {
+  "id": "b3",
+  "text": "He didn't touch the safe. He didn't pick a lock.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "One of the machines, he reached from somewhere else entirely, over a network.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "The screen lit up with a single word. Jackpot. A little tune started playing.",
+  "seed": 1
+ },
+ {
+  "id": "b6",
+  "text": "And the machines began to spit out money, in front of the whole room.",
+  "seed": 1
+ },
+ {
+  "id": "b7",
+  "text": "He wasn't stealing. He was warning the industry.",
+  "seed": 1
+ },
+ {
+  "id": "b7b",
+  "text": "The two makers whose machines he used had already fixed the flaws he showed.",
+  "seed": 1
+ },
+ {
+  "id": "b8",
+  "text": "His message was simple: these machines trust whatever is talking to them.",
+  "seed": 1
+ },
+ {
+  "id": "b9",
+  "text": "Barnaby Jack died in 2013. By then, the warning had already left the conference hall.",
+  "seed": 1
+ },
+ {
+  "id": "k1",
+  "text": "That same year, 2013, security researchers found something new on cash machines in Mexico.",
+  "seed": 1
+ },
+ {
+  "id": "k2",
+  "text": "A piece of malware. They called it Ploutus, after the Greek god of wealth.",
+  "seed": 1
+ },
+ {
+  "id": "k3",
+  "text": "Once it was on a machine, the cash mechanism answered to it instead of the bank.",
+  "seed": 1
+ },
+ {
+  "id": "k3b",
+  "text": "A later version could be told to pay out by a text message, sent from a phone.",
+  "seed": 1
+ },
+ {
+  "id": "k4",
+  "text": "For almost five years after that, there wasn't a single confirmed case in the United States.",
+  "seed": 1
+ },
+ {
+  "id": "k5",
+  "text": "Then, in January 2018, the US Secret Service sent a quiet warning to American banks.",
+  "seed": 1
+ },
+ {
+  "id": "k6",
+  "text": "The attacks had crossed the border. For the first time, cash machines in the United States had been emptied this way.",
+  "seed": 1
+ },
+ {
+  "id": "k6b",
+  "text": "According to the warning, the crews dressed as ATM technicians. Nobody looks twice at a man fixing a cash machine.",
+  "seed": 1
+ },
+ {
+  "id": "k6c",
+  "text": "To anyone walking past, the screen just said the machine was out of service.",
+  "seed": 1
+ },
+ {
+  "id": "k6d",
+  "text": "And in earlier attacks, the alert said, the notes came out at forty every twenty-three seconds.",
+  "seed": 1
+ },
+ {
+  "id": "k6e",
+  "text": "The cash went into a large bag. Then the technicians came back to collect their equipment.",
+  "seed": 1
+ },
+ {
+  "id": "k6f",
+  "text": "In those first American cases, the Secret Service said, more than a million dollars was taken.",
+  "seed": 1
+ },
+ {
+  "id": "k7",
+  "text": "The method needed one thing the stage show didn't. Somebody had to stand at the machine.",
+  "seed": 1
+ },
+ {
+  "id": "k8",
+  "text": "Which is exactly what the camera in Glendale shows.",
+  "seed": 1
+ },
+ {
+  "id": "k9",
+  "text": "Not a hacker in a dark room on the other side of the world. Two men in a car park, with a key.",
+  "seed": 1
+ },
+ {
+  "id": "d1",
+  "text": "In February this year, the FBI put out an alert to banks across the country.",
+  "seed": 1
+ },
+ {
+  "id": "d2",
+  "text": "Since 2020, one thousand nine hundred jackpotting attacks had been reported in the United States.",
+  "seed": 1
+ },
+ {
+  "id": "d3",
+  "text": "More than seven hundred of them happened in 2025 alone.",
+  "seed": 1
+ },
+ {
+  "id": "d4",
+  "text": "That one year cost banks more than twenty million dollars.",
+  "seed": 1
+ },
+ {
+  "id": "d4b",
+  "text": "Across the cases it has brought since 2021, the Justice Department puts the losses at roughly forty million dollars.",
+  "seed": 1
+ },
+ {
+  "id": "d5",
+  "text": "In the FBI's words, the cash can come out in minutes. And often, nobody notices until it's gone.",
+  "seed": 1
+ },
+ {
+  "id": "d6",
+  "text": "A week after Glendale, in Greenfield, another town near Milwaukee, about two hundred and thirty thousand dollars came out of another bank's machine.",
+  "seed": 1
+ },
+ {
+  "id": "d6b",
+  "text": "Nobody has said whether the two were connected.",
+  "seed": 1
+ },
+ {
+  "id": "d7",
+  "text": "In Texas, across one county, more than two hundred and thirty-six thousand dollars went the same way.",
+  "seed": 1
+ },
+ {
+  "id": "d8",
+  "text": "On New Year's Eve 2025, prosecutors say, a machine in Norwich, Connecticut was hit too.",
+  "seed": 1
+ },
+ {
+  "id": "d9",
+  "text": "And here's the part people get wrong. If you used one of those machines, your money was never in danger.",
+  "seed": 1
+ },
+ {
+  "id": "d10",
+  "text": "Jackpotting doesn't take money from accounts. It takes it from the machine. The bank, or the small business that owns the machine, pays.",
+  "seed": 1
+ },
+ {
+  "id": "d10b",
+  "text": "Which is also why most people have never heard of it.",
+  "seed": 1
+ },
+ {
+  "id": "e1",
+  "text": "So who is doing this?",
+  "seed": 1
+ },
+ {
+  "id": "e2",
+  "text": "In a courthouse in Nebraska, federal prosecutors have been building the biggest case of its kind.",
+  "seed": 1
+ },
+ {
+  "id": "e3",
+  "text": "By February, ninety-three people had been charged.",
+  "seed": 1
+ },
+ {
+  "id": "e3b",
+  "text": "It started with fifty-four in December 2025. Then thirty-one more in January. Then six more.",
+  "seed": 1
+ },
+ {
+  "id": "e4",
+  "text": "The Justice Department links the case to a Venezuelan gang that the US government has designated a terrorist organisation.",
+  "seed": 1
+ },
+ {
+  "id": "e5",
+  "text": "According to the indictments, the crews travelled in groups, with several vehicles.",
+  "seed": 1
+ },
+ {
+  "id": "e6",
+  "text": "They'd look at a bank or a credit union first. Where the machine stood. What kind of alarm it had.",
+  "seed": 1
+ },
+ {
+  "id": "e7",
+  "text": "Then, prosecutors allege, they opened the machine and put the malware on it.",
+  "seed": 1
+ },
+ {
+  "id": "e8",
+  "text": "The losses to the banks in that case, so far: more than six million dollars.",
+  "seed": 1
+ },
+ {
+  "id": "e8b",
+  "text": "And at least one point seven million more that they tried to take and didn't get.",
+  "seed": 1
+ },
+ {
+  "id": "e9",
+  "text": "Each attempt, according to the Justice Department, cost the bank more than a hundred thousand dollars.",
+  "seed": 1
+ },
+ {
+  "id": "e10",
+  "text": "The charges include bank fraud, bank burglary and damage to computers.",
+  "seed": 1
+ },
+ {
+  "id": "e11",
+  "text": "The maximum sentences run from twenty years to three hundred and thirty-five.",
+  "seed": 1
+ },
+ {
+  "id": "e11b",
+  "text": "It isn't only Nebraska. Earlier this year, two men were arrested in Augusta, Maine, after what prosecutors call an attempted jackpotting.",
+  "seed": 1
+ },
+ {
+  "id": "e12",
+  "text": "None of this has been proven in court yet. These are charges. Every one of them is presumed innocent.",
+  "seed": 1
+ },
+ {
+  "id": "h1",
+  "text": "So why is a trick from a 2010 conference still working?",
+  "seed": 1
+ },
+ {
+  "id": "h2",
+  "text": "Because the weakness isn't a bug in one machine. It's in how these machines are built.",
+  "seed": 1
+ },
+ {
+  "id": "h2b",
+  "text": "Back in 2018, the Secret Service's advice was blunt. Machines still running Windows XP were the easiest targets. Update them.",
+  "seed": 1
+ },
+ {
+  "id": "h3",
+  "text": "The FBI's advice to banks reads almost like a list of what's been left open.",
+  "seed": 1
+ },
+ {
+  "id": "h4",
+  "text": "Locks you can't simply buy online. An alarm when the service door opens and nobody was due.",
+  "seed": 1
+ },
+ {
+  "id": "h5",
+  "text": "Sensors for vibration and heat. Cameras that keep their footage.",
+  "seed": 1
+ },
+ {
+  "id": "h6",
+  "text": "Encrypt the computer inside. Check, every time it starts, that it's still the computer the bank installed.",
+  "seed": 1
+ },
+ {
+  "id": "h7",
+  "text": "And if anything looks wrong, shut the machine down before it pays out.",
+  "seed": 1
+ },
+ {
+  "id": "h7b",
+  "text": "Train the people who service the machines to notice when something is off. And tell the other banks what you've seen.",
+  "seed": 1
+ },
+ {
+  "id": "h8",
+  "text": "None of that is new technology. It's the same idea Barnaby Jack showed on stage. Don't trust whatever is talking to you.",
+  "seed": 1
+ },
+ {
+  "id": "h9",
+  "text": "If you ever see someone with the front of a cash machine open, and no bank van in sight, that's worth a call.",
+  "seed": 1
+ },
+ {
+  "id": "f1",
+  "text": "So, as of the end of December. Nineteen hundred attacks in the United States since 2020.",
+  "seed": 1
+ },
+ {
+  "id": "f2",
+  "text": "More than twenty million dollars in a single year. Ninety-three people charged in one case alone.",
+  "seed": 1
+ },
+ {
+  "id": "f3",
+  "text": "No customer accounts emptied. Just the machines.",
+  "seed": 1
+ },
+ {
+  "id": "f4",
+  "text": "And in Glendale, the men from the video? In the reports we found, nobody has been charged for it yet.",
+  "seed": 1
+ },
+ {
+  "id": "f5",
+  "text": "Somewhere, there's a selfie with a fan of banknotes. Taken in front of a camera that recorded every second.",
+  "seed": 1
+ },
+ {
+  "id": "f6",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "seed": 1
+ }
+]

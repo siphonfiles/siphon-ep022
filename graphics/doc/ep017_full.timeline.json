@@ -1,0 +1,677 @@
+{
+ "beats": [
+  {
+   "id": "t1",
+   "kind": "vo",
+   "start": 0.6,
+   "end": 6.3,
+   "text": "On the seventeenth of December, a company in the Indian city of Pune got a text message from its bank."
+  },
+  {
+   "id": "t2",
+   "kind": "vo",
+   "start": 6.66,
+   "end": 11.924,
+   "text": "Four hundred and fifty thousand rupees had just left its account. Nobody at the company had sent it."
+  },
+  {
+   "id": "t3",
+   "kind": "vo",
+   "start": 12.284,
+   "end": 18.897,
+   "text": "They wrote to the bank. The bank's engineers went looking. And the small transfer turned out to be the end of a very long thread."
+  },
+  {
+   "id": "t4",
+   "kind": "vo",
+   "start": 19.257,
+   "end": 25.818,
+   "text": "Over four days, more than one thousand one hundred transfers had left Bank of Maharashtra, one of India's state-owned banks."
+  },
+  {
+   "id": "t5",
+   "kind": "vo",
+   "start": 26.178,
+   "end": 32.669,
+   "text": "Nine hundred and twenty-five million rupees. About ten million dollars. Sent to accounts at fifty-seven different banks."
+  },
+  {
+   "id": "t6",
+   "kind": "vo",
+   "start": 33.029,
+   "end": 37.795,
+   "text": "Among the accounts that were drained: a state fund for rural roads, and India's cricket board."
+  },
+  {
+   "id": "t6b",
+   "kind": "vo",
+   "start": 38.155,
+   "end": 44.73,
+   "text": "Nobody clicked a bad link. Nobody gave away a password. So how did the money get out, and where did it go?"
+  },
+  {
+   "id": "c0",
+   "kind": "card",
+   "start": 45.08,
+   "end": 47.48,
+   "text": "WHERE DID THE MONEY GO?"
+  },
+  {
+   "id": "c1",
+   "kind": "card",
+   "start": 47.83,
+   "end": 49.63,
+   "text": "1 \u00b7 A DOOR WITH TWO KEYS"
+  },
+  {
+   "id": "a0",
+   "kind": "vo",
+   "start": 49.98,
+   "end": 56.7,
+   "text": "Bank of Maharashtra has been around since 1935. Its head office is in Pune, and it's owned by the Indian state."
+  },
+  {
+   "id": "a1",
+   "kind": "vo",
+   "start": 57.06,
+   "end": 63.28,
+   "text": "Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it."
+  },
+  {
+   "id": "a2",
+   "kind": "vo",
+   "start": 63.64,
+   "end": 66.639,
+   "text": "At Bank of Maharashtra, that service is called Maha Pay."
+  },
+  {
+   "id": "a3",
+   "kind": "vo",
+   "start": 66.999,
+   "end": 72.026,
+   "text": "And because a single upload can move millions, it's protected like a door with two keys."
+  },
+  {
+   "id": "a4",
+   "kind": "vo",
+   "start": 72.386,
+   "end": 76.694,
+   "text": "The first key is a person called the maker. The maker prepares the payment."
+  },
+  {
+   "id": "a5",
+   "kind": "vo",
+   "start": 77.054,
+   "end": 80.909,
+   "text": "The second key is a different person, the checker. The checker approves it."
+  },
+  {
+   "id": "a6",
+   "kind": "vo",
+   "start": 81.269,
+   "end": 84.316,
+   "text": "One person can never do both. That's the whole point."
+  },
+  {
+   "id": "a7",
+   "kind": "vo",
+   "start": 84.676,
+   "end": 89.888,
+   "text": "And on top of that, a one-time password, sent to the customer's own phone, before anything leaves."
+  },
+  {
+   "id": "a8",
+   "kind": "vo",
+   "start": 90.248,
+   "end": 93.109,
+   "text": "Two people and a code. For years, that was enough."
+  },
+  {
+   "id": "c2",
+   "kind": "card",
+   "start": 93.459,
+   "end": 95.259,
+   "text": "2 \u00b7 FOUR DAYS"
+  },
+  {
+   "id": "b1",
+   "kind": "vo",
+   "start": 95.609,
+   "end": 100.139,
+   "text": "On Monday, the fourteenth of December, the first unauthorised payment went out."
+  },
+  {
+   "id": "b2",
+   "kind": "vo",
+   "start": 100.499,
+   "end": 104.102,
+   "text": "Police say the attackers had got inside the bank's own systems."
+  },
+  {
+   "id": "b3",
+   "kind": "vo",
+   "start": 104.462,
+   "end": 109.027,
+   "text": "Not into a customer's phone. Not into a customer's laptop. Into the bank."
+  },
+  {
+   "id": "b4",
+   "kind": "vo",
+   "start": 109.387,
+   "end": 115.212,
+   "text": "According to the preliminary investigation reported in the Indian press, they changed who was allowed to approve what."
+  },
+  {
+   "id": "b5",
+   "kind": "vo",
+   "start": 115.572,
+   "end": 118.909,
+   "text": "One identity, they allege, ended up holding both keys."
+  },
+  {
+   "id": "b6",
+   "kind": "vo",
+   "start": 119.269,
+   "end": 126.509,
+   "text": "Investigators found a user name nobody could explain. Five letters. T, M, P, O, S."
+  },
+  {
+   "id": "b7",
+   "kind": "vo",
+   "start": 126.869,
+   "end": 134.506,
+   "text": "And the one-time passwords? Police say that step was tampered with too. The payments went through without the real account holders ever confirming them."
+  },
+  {
+   "id": "b8",
+   "kind": "vo",
+   "start": 134.866,
+   "end": 139.504,
+   "text": "So for four days, the bank was sending out money, and every check it ran said yes."
+  },
+  {
+   "id": "b9",
+   "kind": "vo",
+   "start": 139.864,
+   "end": 143.958,
+   "text": "Transfer after transfer. One thousand, one hundred and thirteen of them."
+  },
+  {
+   "id": "b9b",
+   "kind": "vo",
+   "start": 144.318,
+   "end": 149.079,
+   "text": "Not one big transfer. Hundreds and hundreds of smaller ones, spread over four days."
+  },
+  {
+   "id": "b10",
+   "kind": "vo",
+   "start": 149.439,
+   "end": 157.095,
+   "text": "Most of it came out of one account: a Maharashtra government fund that pays for roads in villages. About eight hundred and sixty million rupees."
+  },
+  {
+   "id": "b11",
+   "kind": "vo",
+   "start": 157.455,
+   "end": 163.79,
+   "text": "Another thirty-nine million came out of an account linked to the B C C I, the body that runs cricket in India."
+  },
+  {
+   "id": "b12",
+   "kind": "vo",
+   "start": 164.15,
+   "end": 166.91,
+   "text": "How the attackers first got in is still not known."
+  },
+  {
+   "id": "b13",
+   "kind": "vo",
+   "start": 167.27,
+   "end": 170.061,
+   "text": "And for four days, nobody at the bank noticed."
+  },
+  {
+   "id": "c3",
+   "kind": "card",
+   "start": 170.411,
+   "end": 172.211,
+   "text": "3 \u00b7 THE TEXT MESSAGE"
+  },
+  {
+   "id": "k1",
+   "kind": "vo",
+   "start": 172.561,
+   "end": 175.788,
+   "text": "It wasn't the bank's monitoring that noticed. It was a customer."
+  },
+  {
+   "id": "k2",
+   "kind": "vo",
+   "start": 176.148,
+   "end": 182.48,
+   "text": "A company in Pune, with text alerts switched on, saw a debit it didn't recognise, on the seventeenth."
+  },
+  {
+   "id": "k3",
+   "kind": "vo",
+   "start": 182.84,
+   "end": 185.358,
+   "text": "It emailed the bank: we never made this payment."
+  },
+  {
+   "id": "k4",
+   "kind": "vo",
+   "start": 185.718,
+   "end": 189.361,
+   "text": "The bank's software team opened Maha Pay. And found the trail."
+  },
+  {
+   "id": "k5",
+   "kind": "vo",
+   "start": 189.721,
+   "end": 194.327,
+   "text": "On the eighteenth, the bank went to the police. On the nineteenth, it told the stock exchanges."
+  },
+  {
+   "id": "k6",
+   "kind": "vo",
+   "start": 194.687,
+   "end": 199.846,
+   "text": "That first filing didn't say how much was gone. It said the impact was not expected to be material."
+  },
+  {
+   "id": "k7",
+   "kind": "vo",
+   "start": 200.206,
+   "end": 203.77,
+   "text": "The next trading day, the bank's shares fell about six per cent."
+  },
+  {
+   "id": "k8",
+   "kind": "vo",
+   "start": 204.13,
+   "end": 210.665,
+   "text": "On the twentieth, the cricket board put out its own statement. The bank had put every rupee back. The board had lost nothing."
+  },
+  {
+   "id": "k8b",
+   "kind": "vo",
+   "start": 211.025,
+   "end": 216.867,
+   "text": "The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign."
+  },
+  {
+   "id": "k9",
+   "kind": "vo",
+   "start": 217.227,
+   "end": 223.317,
+   "text": "The money for the village roads came back as well. About eight hundred and sixty million rupees, put back by the bank."
+  },
+  {
+   "id": "k10",
+   "kind": "vo",
+   "start": 223.677,
+   "end": 228.239,
+   "text": "So the customers were made whole. Which means the money that's missing now is the bank's."
+  },
+  {
+   "id": "k11",
+   "kind": "vo",
+   "start": 228.599,
+   "end": 230.143,
+   "text": "And that money was already moving."
+  },
+  {
+   "id": "c4",
+   "kind": "card",
+   "start": 230.493,
+   "end": 232.293,
+   "text": "4 \u00b7 WHERE IT WENT"
+  },
+  {
+   "id": "d1",
+   "kind": "vo",
+   "start": 232.643,
+   "end": 237.267,
+   "text": "The transfers didn't go to one account. They went to accounts at fifty-seven banks."
+  },
+  {
+   "id": "d2",
+   "kind": "vo",
+   "start": 237.627,
+   "end": 241.686,
+   "text": "Many of them, police say, are what investigators call money mule accounts."
+  },
+  {
+   "id": "d3",
+   "kind": "vo",
+   "start": 242.046,
+   "end": 247.944,
+   "text": "A mule account is a bank account rented out. The owner gets a commission. Someone else uses it to move money."
+  },
+  {
+   "id": "d4",
+   "kind": "vo",
+   "start": 248.304,
+   "end": 254.614,
+   "text": "Investigators have now flagged more than seventy-one thousand accounts. Over thirty-five thousand are frozen."
+  },
+  {
+   "id": "d4b",
+   "kind": "vo",
+   "start": 254.974,
+   "end": 260.8,
+   "text": "The first six people police detained had, police say, received more than a hundred million rupees between them."
+  },
+  {
+   "id": "d5",
+   "kind": "vo",
+   "start": 261.16,
+   "end": 263.775,
+   "text": "But a lot of the money didn't stay digital for long."
+  },
+  {
+   "id": "d6",
+   "kind": "vo",
+   "start": 264.135,
+   "end": 270.598,
+   "text": "Pune's police commissioner says about five hundred and ten million rupees was taken out in cash. More than half of everything."
+  },
+  {
+   "id": "d6b",
+   "kind": "vo",
+   "start": 270.958,
+   "end": 274.743,
+   "text": "And once cash leaves a branch, following it gets much harder."
+  },
+  {
+   "id": "d7",
+   "kind": "vo",
+   "start": 275.103,
+   "end": 280.543,
+   "text": "Across thirteen states. Maharashtra. Kerala. Karnataka. Delhi. Gujarat."
+  },
+  {
+   "id": "d8",
+   "kind": "vo",
+   "start": 280.903,
+   "end": 289.428,
+   "text": "Cash machines have daily limits. So most of it, around four hundred and fifty million, came out over the counter, with cheques and withdrawal slips."
+  },
+  {
+   "id": "d9",
+   "kind": "vo",
+   "start": 289.788,
+   "end": 293.924,
+   "text": "Ordinary branches. Ordinary forms. Real names on real accounts."
+  },
+  {
+   "id": "d10",
+   "kind": "vo",
+   "start": 294.284,
+   "end": 300.064,
+   "text": "Some of the rest, investigators say, was turned into crypto. They're tracing wallets and exchange accounts."
+  },
+  {
+   "id": "d11",
+   "kind": "vo",
+   "start": 300.424,
+   "end": 303.754,
+   "text": "Frozen so far: about two hundred and ten million rupees."
+  },
+  {
+   "id": "d12",
+   "kind": "vo",
+   "start": 304.114,
+   "end": 309.301,
+   "text": "So roughly a quarter is stopped. More than half is cash. And somewhere, someone is holding it."
+  },
+  {
+   "id": "c5",
+   "kind": "card",
+   "start": 309.651,
+   "end": 311.451,
+   "text": "5 \u00b7 THE WARNING"
+  },
+  {
+   "id": "e1",
+   "kind": "vo",
+   "start": 311.801,
+   "end": 313.882,
+   "text": "Here's the part that made headlines in India."
+  },
+  {
+   "id": "e1b",
+   "kind": "vo",
+   "start": 314.242,
+   "end": 322.101,
+   "text": "On the fourth of December, ten days before the first transfer, the governor of India's central bank had warned in public about cyber threats to banks."
+  },
+  {
+   "id": "e2",
+   "kind": "vo",
+   "start": 322.461,
+   "end": 330.15,
+   "text": "On the nineteenth of November, almost a month before the attack, India's deputy national security adviser chaired a meeting on cyber threats to banks."
+  },
+  {
+   "id": "e3",
+   "kind": "vo",
+   "start": 330.51,
+   "end": 334.699,
+   "text": "The central bank was there. The national cyber agency was there. Banks were there."
+  },
+  {
+   "id": "e4",
+   "kind": "vo",
+   "start": 335.059,
+   "end": 341.684,
+   "text": "A list of suspicious internet addresses was handed out, with an instruction: tighten your defences, and watch for these."
+  },
+  {
+   "id": "e5",
+   "kind": "vo",
+   "start": 342.044,
+   "end": 349.652,
+   "text": "According to the Indian Express, some of the addresses used against Bank of Maharashtra were on that list. Addresses traced to China and Hong Kong."
+  },
+  {
+   "id": "e6",
+   "kind": "vo",
+   "start": 350.012,
+   "end": 356.963,
+   "text": "An address is where a connection comes from. It isn't who's behind it. Nobody has been publicly identified as the attacker."
+  },
+  {
+   "id": "e7",
+   "kind": "vo",
+   "start": 357.323,
+   "end": 366.332,
+   "text": "Weeks earlier, India's cyber agency had also warned about a group it calls Crafty Falcon, using public AI tools to automate attacks on payment systems."
+  },
+  {
+   "id": "e8",
+   "kind": "vo",
+   "start": 366.692,
+   "end": 369.45,
+   "text": "No official source has linked that group to this case."
+  },
+  {
+   "id": "e9",
+   "kind": "vo",
+   "start": 369.81,
+   "end": 373.077,
+   "text": "What the sources don't say is what the bank did with the list."
+  },
+  {
+   "id": "e10",
+   "kind": "vo",
+   "start": 373.437,
+   "end": 375.057,
+   "text": "And Pune has seen this before."
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "start": 375.417,
+   "end": 383.064,
+   "text": "In August 2018, another bank in the same city, Cosmos, lost about nine hundred and forty million rupees in two days."
+  },
+  {
+   "id": "e12",
+   "kind": "vo",
+   "start": 383.424,
+   "end": 390.342,
+   "text": "That time, the attackers went through the system that talks to cash machines. Cloned cards were used to pull out money in more than twenty countries."
+  },
+  {
+   "id": "e13",
+   "kind": "vo",
+   "start": 390.702,
+   "end": 393.851,
+   "text": "Eight years later, almost the same amount. A different door."
+  },
+  {
+   "id": "c6",
+   "kind": "card",
+   "start": 394.201,
+   "end": 396.001,
+   "text": "6 \u00b7 THE HUNT"
+  },
+  {
+   "id": "h1",
+   "kind": "vo",
+   "start": 396.351,
+   "end": 399.126,
+   "text": "The police in Pune put two hundred people on the case."
+  },
+  {
+   "id": "h2",
+   "kind": "vo",
+   "start": 399.486,
+   "end": 404.765,
+   "text": "On the twenty-seventh of December, they made the first arrests. A couple, picked up in Pune."
+  },
+  {
+   "id": "h2b",
+   "kind": "vo",
+   "start": 405.125,
+   "end": 408.326,
+   "text": "By then, police had questioned more than sixteen people."
+  },
+  {
+   "id": "h3",
+   "kind": "vo",
+   "start": 408.686,
+   "end": 412.539,
+   "text": "Police allege they used about thirteen million rupees of the stolen money."
+  },
+  {
+   "id": "h4",
+   "kind": "vo",
+   "start": 412.899,
+   "end": 419.262,
+   "text": "And they allege the couple found bank accounts through middlemen, by offering the owners a commission, dressed up as an investment."
+  },
+  {
+   "id": "h5",
+   "kind": "vo",
+   "start": 419.622,
+   "end": 425.331,
+   "text": "The next day, two more. Two men from Barmer, in Rajasthan, accused of making cash withdrawals."
+  },
+  {
+   "id": "h6",
+   "kind": "vo",
+   "start": 425.691,
+   "end": 429.56,
+   "text": "Four people arrested. All of them, so far, on the money's way out."
+  },
+  {
+   "id": "h7",
+   "kind": "vo",
+   "start": 429.92,
+   "end": 432.072,
+   "text": "None of them is accused of breaking into the bank."
+  },
+  {
+   "id": "h8",
+   "kind": "vo",
+   "start": 432.432,
+   "end": 436.639,
+   "text": "The people who got inside the bank's systems, who rewrote the keys, haven't been named."
+  },
+  {
+   "id": "h9",
+   "kind": "vo",
+   "start": 436.999,
+   "end": 441.316,
+   "text": "Police are still following the money, crypto included. The investigation is open."
+  },
+  {
+   "id": "c7a",
+   "kind": "card",
+   "start": 441.666,
+   "end": 444.066,
+   "text": "STATUS \u00b7 30 DECEMBER 2026"
+  },
+  {
+   "id": "f1",
+   "kind": "vo",
+   "start": 444.416,
+   "end": 450.17,
+   "text": "So, as of the end of December. Nine hundred and twenty-five million rupees out, in four days."
+  },
+  {
+   "id": "f2",
+   "kind": "vo",
+   "start": 450.53,
+   "end": 456.36,
+   "text": "Every customer refunded, by the bank. More than half of the money gone in cash. About a quarter frozen."
+  },
+  {
+   "id": "f3",
+   "kind": "vo",
+   "start": 456.72,
+   "end": 460.76,
+   "text": "Four arrests, on the cash side. The door itself, still a mystery."
+  },
+  {
+   "id": "f3b",
+   "kind": "vo",
+   "start": 461.12,
+   "end": 465.397,
+   "text": "And the people who actually broke in? No names. No faces. No arrests."
+  },
+  {
+   "id": "f4",
+   "kind": "vo",
+   "start": 465.757,
+   "end": 469.765,
+   "text": "And if anyone offers you money to use your bank account, now you know what it's for."
+  },
+  {
+   "id": "f5",
+   "kind": "vo",
+   "start": 470.125,
+   "end": 476.608,
+   "text": "It all started with one text message, about four hundred and fifty thousand rupees, that one company refused to ignore."
+  },
+  {
+   "id": "f6",
+   "kind": "vo",
+   "start": 476.968,
+   "end": 481.121,
+   "text": "This is Siphon Files. Every claim in this video is sourced in the description."
+  },
+  {
+   "id": "c7",
+   "kind": "card",
+   "start": 481.471,
+   "end": 484.471,
+   "text": "SOURCES IN THE DESCRIPTION"
+  }
+ ],
+ "total": 487.821
+}

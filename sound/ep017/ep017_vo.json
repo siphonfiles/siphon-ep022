@@ -1,0 +1,437 @@
+[
+ {
+  "id": "t1",
+  "text": "On the seventeenth of December, a company in the Indian city of Pune got a text message from its bank.",
+  "seed": 1
+ },
+ {
+  "id": "t2",
+  "text": "Four hundred and fifty thousand rupees had just left its account. Nobody at the company had sent it.",
+  "seed": 1
+ },
+ {
+  "id": "t3",
+  "text": "They wrote to the bank. The bank's engineers went looking. And the small transfer turned out to be the end of a very long thread.",
+  "seed": 1
+ },
+ {
+  "id": "t4",
+  "text": "Over four days, more than one thousand one hundred transfers had left Bank of Maharashtra, one of India's state-owned banks.",
+  "seed": 1
+ },
+ {
+  "id": "t5",
+  "text": "Nine hundred and twenty-five million rupees. About ten million dollars. Sent to accounts at fifty-seven different banks.",
+  "seed": 1
+ },
+ {
+  "id": "t6",
+  "text": "Among the accounts that were drained: a state fund for rural roads, and India's cricket board.",
+  "seed": 1
+ },
+ {
+  "id": "t6b",
+  "text": "Nobody clicked a bad link. Nobody gave away a password. So how did the money get out, and where did it go?",
+  "seed": 1
+ },
+ {
+  "id": "a0",
+  "text": "Bank of Maharashtra has been around since 1935. Its head office is in Pune, and it's owned by the Indian state.",
+  "seed": 1
+ },
+ {
+  "id": "a1",
+  "text": "Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it.",
+  "seed": 1
+ },
+ {
+  "id": "a2",
+  "text": "At Bank of Maharashtra, that service is called Maha Pay.",
+  "seed": 1
+ },
+ {
+  "id": "a3",
+  "text": "And because a single upload can move millions, it's protected like a door with two keys.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "The first key is a person called the maker. The maker prepares the payment.",
+  "seed": 1
+ },
+ {
+  "id": "a5",
+  "text": "The second key is a different person, the checker. The checker approves it.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "One person can never do both. That's the whole point.",
+  "seed": 1
+ },
+ {
+  "id": "a7",
+  "text": "And on top of that, a one-time password, sent to the customer's own phone, before anything leaves.",
+  "seed": 1
+ },
+ {
+  "id": "a8",
+  "text": "Two people and a code. For years, that was enough.",
+  "seed": 1
+ },
+ {
+  "id": "b1",
+  "text": "On Monday, the fourteenth of December, the first unauthorised payment went out.",
+  "seed": 1
+ },
+ {
+  "id": "b2",
+  "text": "Police say the attackers had got inside the bank's own systems.",
+  "seed": 1
+ },
+ {
+  "id": "b3",
+  "text": "Not into a customer's phone. Not into a customer's laptop. Into the bank.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "According to the preliminary investigation reported in the Indian press, they changed who was allowed to approve what.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "One identity, they allege, ended up holding both keys.",
+  "seed": 1
+ },
+ {
+  "id": "b6",
+  "text": "Investigators found a user name nobody could explain. Five letters. T, M, P, O, S.",
+  "seed": 1
+ },
+ {
+  "id": "b7",
+  "text": "And the one-time passwords? Police say that step was tampered with too. The payments went through without the real account holders ever confirming them.",
+  "seed": 1
+ },
+ {
+  "id": "b8",
+  "text": "So for four days, the bank was sending out money, and every check it ran said yes.",
+  "seed": 1
+ },
+ {
+  "id": "b9",
+  "text": "Transfer after transfer. One thousand, one hundred and thirteen of them.",
+  "seed": 1
+ },
+ {
+  "id": "b9b",
+  "text": "Not one big transfer. Hundreds and hundreds of smaller ones, spread over four days.",
+  "seed": 1
+ },
+ {
+  "id": "b10",
+  "text": "Most of it came out of one account: a Maharashtra government fund that pays for roads in villages. About eight hundred and sixty million rupees.",
+  "seed": 1
+ },
+ {
+  "id": "b11",
+  "text": "Another thirty-nine million came out of an account linked to the B C C I, the body that runs cricket in India.",
+  "seed": 1
+ },
+ {
+  "id": "b12",
+  "text": "How the attackers first got in is still not known.",
+  "seed": 1
+ },
+ {
+  "id": "b13",
+  "text": "And for four days, nobody at the bank noticed.",
+  "seed": 1
+ },
+ {
+  "id": "k1",
+  "text": "It wasn't the bank's monitoring that noticed. It was a customer.",
+  "seed": 1
+ },
+ {
+  "id": "k2",
+  "text": "A company in Pune, with text alerts switched on, saw a debit it didn't recognise, on the seventeenth.",
+  "seed": 1
+ },
+ {
+  "id": "k3",
+  "text": "It emailed the bank: we never made this payment.",
+  "seed": 1
+ },
+ {
+  "id": "k4",
+  "text": "The bank's software team opened Maha Pay. And found the trail.",
+  "seed": 1
+ },
+ {
+  "id": "k5",
+  "text": "On the eighteenth, the bank went to the police. On the nineteenth, it told the stock exchanges.",
+  "seed": 1
+ },
+ {
+  "id": "k6",
+  "text": "That first filing didn't say how much was gone. It said the impact was not expected to be material.",
+  "seed": 1
+ },
+ {
+  "id": "k7",
+  "text": "The next trading day, the bank's shares fell about six per cent.",
+  "seed": 1
+ },
+ {
+  "id": "k8",
+  "text": "On the twentieth, the cricket board put out its own statement. The bank had put every rupee back. The board had lost nothing.",
+  "seed": 1
+ },
+ {
+  "id": "k8b",
+  "text": "The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign.",
+  "seed": 1
+ },
+ {
+  "id": "k9",
+  "text": "The money for the village roads came back as well. About eight hundred and sixty million rupees, put back by the bank.",
+  "seed": 1
+ },
+ {
+  "id": "k10",
+  "text": "So the customers were made whole. Which means the money that's missing now is the bank's.",
+  "seed": 1
+ },
+ {
+  "id": "k11",
+  "text": "And that money was already moving.",
+  "seed": 1
+ },
+ {
+  "id": "d1",
+  "text": "The transfers didn't go to one account. They went to accounts at fifty-seven banks.",
+  "seed": 1
+ },
+ {
+  "id": "d2",
+  "text": "Many of them, police say, are what investigators call money mule accounts.",
+  "seed": 1
+ },
+ {
+  "id": "d3",
+  "text": "A mule account is a bank account rented out. The owner gets a commission. Someone else uses it to move money.",
+  "seed": 1
+ },
+ {
+  "id": "d4",
+  "text": "Investigators have now flagged more than seventy-one thousand accounts. Over thirty-five thousand are frozen.",
+  "seed": 1
+ },
+ {
+  "id": "d4b",
+  "text": "The first six people police detained had, police say, received more than a hundred million rupees between them.",
+  "seed": 1
+ },
+ {
+  "id": "d5",
+  "text": "But a lot of the money didn't stay digital for long.",
+  "seed": 1
+ },
+ {
+  "id": "d6",
+  "text": "Pune's police commissioner says about five hundred and ten million rupees was taken out in cash. More than half of everything.",
+  "seed": 1
+ },
+ {
+  "id": "d6b",
+  "text": "And once cash leaves a branch, following it gets much harder.",
+  "seed": 1
+ },
+ {
+  "id": "d7",
+  "text": "Across thirteen states. Maharashtra. Kerala. Karnataka. Delhi. Gujarat.",
+  "seed": 1
+ },
+ {
+  "id": "d8",
+  "text": "Cash machines have daily limits. So most of it, around four hundred and fifty million, came out over the counter, with cheques and withdrawal slips.",
+  "seed": 1
+ },
+ {
+  "id": "d9",
+  "text": "Ordinary branches. Ordinary forms. Real names on real accounts.",
+  "seed": 1
+ },
+ {
+  "id": "d10",
+  "text": "Some of the rest, investigators say, was turned into crypto. They're tracing wallets and exchange accounts.",
+  "seed": 1
+ },
+ {
+  "id": "d11",
+  "text": "Frozen so far: about two hundred and ten million rupees.",
+  "seed": 1
+ },
+ {
+  "id": "d12",
+  "text": "So roughly a quarter is stopped. More than half is cash. And somewhere, someone is holding it.",
+  "seed": 1
+ },
+ {
+  "id": "e1",
+  "text": "Here's the part that made headlines in India.",
+  "seed": 1
+ },
+ {
+  "id": "e1b",
+  "text": "On the fourth of December, ten days before the first transfer, the governor of India's central bank had warned in public about cyber threats to banks.",
+  "seed": 1
+ },
+ {
+  "id": "e2",
+  "text": "On the nineteenth of November, almost a month before the attack, India's deputy national security adviser chaired a meeting on cyber threats to banks.",
+  "seed": 1
+ },
+ {
+  "id": "e3",
+  "text": "The central bank was there. The national cyber agency was there. Banks were there.",
+  "seed": 1
+ },
+ {
+  "id": "e4",
+  "text": "A list of suspicious internet addresses was handed out, with an instruction: tighten your defences, and watch for these.",
+  "seed": 1
+ },
+ {
+  "id": "e5",
+  "text": "According to the Indian Express, some of the addresses used against Bank of Maharashtra were on that list. Addresses traced to China and Hong Kong.",
+  "seed": 1
+ },
+ {
+  "id": "e6",
+  "text": "An address is where a connection comes from. It isn't who's behind it. Nobody has been publicly identified as the attacker.",
+  "seed": 1
+ },
+ {
+  "id": "e7",
+  "text": "Weeks earlier, India's cyber agency had also warned about a group it calls Crafty Falcon, using public AI tools to automate attacks on payment systems.",
+  "seed": 1
+ },
+ {
+  "id": "e8",
+  "text": "No official source has linked that group to this case.",
+  "seed": 1
+ },
+ {
+  "id": "e9",
+  "text": "What the sources don't say is what the bank did with the list.",
+  "seed": 1
+ },
+ {
+  "id": "e10",
+  "text": "And Pune has seen this before.",
+  "seed": 1
+ },
+ {
+  "id": "e11",
+  "text": "In August 2018, another bank in the same city, Cosmos, lost about nine hundred and forty million rupees in two days.",
+  "seed": 1
+ },
+ {
+  "id": "e12",
+  "text": "That time, the attackers went through the system that talks to cash machines. Cloned cards were used to pull out money in more than twenty countries.",
+  "seed": 1
+ },
+ {
+  "id": "e13",
+  "text": "Eight years later, almost the same amount. A different door.",
+  "seed": 1
+ },
+ {
+  "id": "h1",
+  "text": "The police in Pune put two hundred people on the case.",
+  "seed": 1
+ },
+ {
+  "id": "h2",
+  "text": "On the twenty-seventh of December, they made the first arrests. A couple, picked up in Pune.",
+  "seed": 1
+ },
+ {
+  "id": "h2b",
+  "text": "By then, police had questioned more than sixteen people.",
+  "seed": 1
+ },
+ {
+  "id": "h3",
+  "text": "Police allege they used about thirteen million rupees of the stolen money.",
+  "seed": 1
+ },
+ {
+  "id": "h4",
+  "text": "And they allege the couple found bank accounts through middlemen, by offering the owners a commission, dressed up as an investment.",
+  "seed": 1
+ },
+ {
+  "id": "h5",
+  "text": "The next day, two more. Two men from Barmer, in Rajasthan, accused of making cash withdrawals.",
+  "seed": 1
+ },
+ {
+  "id": "h6",
+  "text": "Four people arrested. All of them, so far, on the money's way out.",
+  "seed": 1
+ },
+ {
+  "id": "h7",
+  "text": "None of them is accused of breaking into the bank.",
+  "seed": 1
+ },
+ {
+  "id": "h8",
+  "text": "The people who got inside the bank's systems, who rewrote the keys, haven't been named.",
+  "seed": 1
+ },
+ {
+  "id": "h9",
+  "text": "Police are still following the money, crypto included. The investigation is open.",
+  "seed": 1
+ },
+ {
+  "id": "f1",
+  "text": "So, as of the end of December. Nine hundred and twenty-five million rupees out, in four days.",
+  "seed": 1
+ },
+ {
+  "id": "f2",
+  "text": "Every customer refunded, by the bank. More than half of the money gone in cash. About a quarter frozen.",
+  "seed": 1
+ },
+ {
+  "id": "f3",
+  "text": "Four arrests, on the cash side. The door itself, still a mystery.",
+  "seed": 1
+ },
+ {
+  "id": "f3b",
+  "text": "And the people who actually broke in? No names. No faces. No arrests.",
+  "seed": 1
+ },
+ {
+  "id": "f4",
+  "text": "And if anyone offers you money to use your bank account, now you know what it's for.",
+  "seed": 1
+ },
+ {
+  "id": "f5",
+  "text": "It all started with one text message, about four hundred and fifty thousand rupees, that one company refused to ignore.",
+  "seed": 1
+ },
+ {
+  "id": "f6",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "seed": 1
+ }
+]

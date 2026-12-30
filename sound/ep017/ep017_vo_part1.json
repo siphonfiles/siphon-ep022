@@ -1,0 +1,147 @@
+[
+ {
+  "id": "t1",
+  "text": "On the seventeenth of December, a company in the Indian city of Pune got a text message from its bank.",
+  "seed": 1
+ },
+ {
+  "id": "t2",
+  "text": "Four hundred and fifty thousand rupees had just left its account. Nobody at the company had sent it.",
+  "seed": 1
+ },
+ {
+  "id": "t3",
+  "text": "They wrote to the bank. The bank's engineers went looking. And the small transfer turned out to be the end of a very long thread.",
+  "seed": 1
+ },
+ {
+  "id": "t4",
+  "text": "Over four days, more than one thousand one hundred transfers had left Bank of Maharashtra, one of India's state-owned banks.",
+  "seed": 1
+ },
+ {
+  "id": "t5",
+  "text": "Nine hundred and twenty-five million rupees. About ten million dollars. Sent to accounts at fifty-seven different banks.",
+  "seed": 1
+ },
+ {
+  "id": "t6",
+  "text": "Among the accounts that were drained: a state fund for rural roads, and India's cricket board.",
+  "seed": 1
+ },
+ {
+  "id": "t6b",
+  "text": "Nobody clicked a bad link. Nobody gave away a password. So how did the money get out, and where did it go?",
+  "seed": 1
+ },
+ {
+  "id": "a0",
+  "text": "Bank of Maharashtra has been around since 1935. Its head office is in Pune, and it's owned by the Indian state.",
+  "seed": 1
+ },
+ {
+  "id": "a1",
+  "text": "Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it.",
+  "seed": 1
+ },
+ {
+  "id": "a2",
+  "text": "At Bank of Maharashtra, that service is called Maha Pay.",
+  "seed": 1
+ },
+ {
+  "id": "a3",
+  "text": "And because a single upload can move millions, it's protected like a door with two keys.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "The first key is a person called the maker. The maker prepares the payment.",
+  "seed": 1
+ },
+ {
+  "id": "a5",
+  "text": "The second key is a different person, the checker. The checker approves it.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "One person can never do both. That's the whole point.",
+  "seed": 1
+ },
+ {
+  "id": "a7",
+  "text": "And on top of that, a one-time password, sent to the customer's own phone, before anything leaves.",
+  "seed": 1
+ },
+ {
+  "id": "a8",
+  "text": "Two people and a code. For years, that was enough.",
+  "seed": 1
+ },
+ {
+  "id": "b1",
+  "text": "On Monday, the fourteenth of December, the first unauthorised payment went out.",
+  "seed": 1
+ },
+ {
+  "id": "b2",
+  "text": "Police say the attackers had got inside the bank's own systems.",
+  "seed": 1
+ },
+ {
+  "id": "b3",
+  "text": "Not into a customer's phone. Not into a customer's laptop. Into the bank.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "According to the preliminary investigation reported in the Indian press, they changed who was allowed to approve what.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "One identity, they allege, ended up holding both keys.",
+  "seed": 1
+ },
+ {
+  "id": "b6",
+  "text": "Investigators found a user name nobody could explain. Five letters. T, M, P, O, S.",
+  "seed": 1
+ },
+ {
+  "id": "b7",
+  "text": "And the one-time passwords? Police say that step was tampered with too. The payments went through without the real account holders ever confirming them.",
+  "seed": 1
+ },
+ {
+  "id": "b8",
+  "text": "So for four days, the bank was sending out money, and every check it ran said yes.",
+  "seed": 1
+ },
+ {
+  "id": "b9",
+  "text": "Transfer after transfer. One thousand, one hundred and thirteen of them.",
+  "seed": 1
+ },
+ {
+  "id": "b9b",
+  "text": "Not one big transfer. Hundreds and hundreds of smaller ones, spread over four days.",
+  "seed": 1
+ },
+ {
+  "id": "b10",
+  "text": "Most of it came out of one account: a Maharashtra government fund that pays for roads in villages. About eight hundred and sixty million rupees.",
+  "seed": 1
+ },
+ {
+  "id": "b11",
+  "text": "Another thirty-nine million came out of an account linked to the B C C I, the body that runs cricket in India.",
+  "seed": 1
+ },
+ {
+  "id": "b12",
+  "text": "How the attackers first got in is still not known.",
+  "seed": 1
+ }
+]

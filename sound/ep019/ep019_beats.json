@@ -1,0 +1,590 @@
+[
+ {
+  "id": "t1",
+  "kind": "vo",
+  "text": "August 2014. Two people are planning a new cryptocurrency. One of them writes an email about how it should end.",
+  "src": "S2"
+ },
+ {
+  "id": "t2",
+  "kind": "vo",
+  "text": "She calls it the exit strategy. And the first option on her list is this.",
+  "src": "S2"
+ },
+ {
+  "id": "t3",
+  "kind": "vo",
+  "text": "Take the money and run, and blame someone else.",
+  "src": "S1, S2"
+ },
+ {
+  "id": "t4",
+  "kind": "vo",
+  "text": "Three years later, she got on a flight from Sofia to Athens, and she was never seen again.",
+  "src": "S8"
+ },
+ {
+  "id": "t5",
+  "kind": "vo",
+  "text": "By then, people around the world had put more than four billion dollars into her coin.",
+  "src": "S9"
+ },
+ {
+  "id": "t6",
+  "kind": "vo",
+  "text": "So far, American prosecutors have about forty million of it ready to give back. Roughly one dollar in every hundred.",
+  "src": "S9"
+ },
+ {
+  "id": "t7",
+  "kind": "vo",
+  "text": "This is the story of where the rest went.",
+  "src": null
+ },
+ {
+  "id": "c0",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "WHERE DID ONECOIN'S $4 BILLION GO?"
+ },
+ {
+  "id": "c1",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "1 \u00b7 THE COIN"
+ },
+ {
+  "id": "a1",
+  "kind": "vo",
+  "text": "The woman who wrote that email was Ruja Ignatova. Doctor Ruja, on stage. The Cryptoqueen, to her fans.",
+  "src": "S3, S8"
+ },
+ {
+  "id": "a2",
+  "kind": "vo",
+  "text": "She had a doctorate in law, and a company in Sofia, Bulgaria, called OneCoin.",
+  "src": "S1, S15"
+ },
+ {
+  "id": "a3",
+  "kind": "vo",
+  "text": "Her co-founder was a Swedish British salesman named Sebastian Greenwood.",
+  "src": "S3"
+ },
+ {
+  "id": "a4",
+  "kind": "vo",
+  "text": "The pitch was simple. Bitcoin had made early buyers rich. OneCoin would be the next one. Some called it the Bitcoin killer.",
+  "src": "S3"
+ },
+ {
+  "id": "a5",
+  "kind": "vo",
+  "text": "You didn't buy the coin directly. You bought an education package, and the coins came with it.",
+  "src": "S2"
+ },
+ {
+  "id": "a6",
+  "kind": "vo",
+  "text": "And then you were paid for bringing in the next buyer. And the one after that.",
+  "src": "S3"
+ },
+ {
+  "id": "a7",
+  "kind": "vo",
+  "text": "On a screen, your coins grew. The price only ever seemed to go one way.",
+  "src": "S2"
+ },
+ {
+  "id": "a8",
+  "kind": "vo",
+  "text": "But a real cryptocurrency keeps a public record that anyone can check. OneCoin didn't have one.",
+  "src": "S1, S3"
+ },
+ {
+  "id": "a9",
+  "kind": "vo",
+  "text": "Prosecutors say the price was simply set by the company. In one email, she talked about simulating ups and downs, to look real.",
+  "src": "S2"
+ },
+ {
+  "id": "a10",
+  "kind": "vo",
+  "text": "Privately, the founders had a name for their product. Trashy coin.",
+  "src": "S2"
+ },
+ {
+  "id": "a10b",
+  "kind": "vo",
+  "text": "In another email, she put it even more plainly. They weren't really mining anything. They were just telling people things.",
+  "src": "S16"
+ },
+ {
+  "id": "a11",
+  "kind": "vo",
+  "text": "Nobody could trace their money. And nobody could spend a single coin on anything.",
+  "src": "S1"
+ },
+ {
+  "id": "c2",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "2 \u00b7 THE MONEY MACHINE"
+ },
+ {
+  "id": "b1",
+  "kind": "vo",
+  "text": "None of that slowed it down. It ran on people recruiting people. Friends selling to friends. Families selling to families.",
+  "src": "S3"
+ },
+ {
+  "id": "b2",
+  "kind": "vo",
+  "text": "Then came the big events. Ruja on stage, under the lights, promising a coin that would change the world.",
+  "src": "S3"
+ },
+ {
+  "id": "b3",
+  "kind": "vo",
+  "text": "In just two years, from late 2014 to late 2016, the company took in more than four billion dollars.",
+  "src": "S14"
+ },
+ {
+  "id": "b4",
+  "kind": "vo",
+  "text": "According to the court filings, nearly three billion of that was counted as profit.",
+  "src": "S14"
+ },
+ {
+  "id": "b5",
+  "kind": "vo",
+  "text": "Greenwood alone took a cut of the sales every month. By the end, about three hundred million dollars.",
+  "src": "S3"
+ },
+ {
+  "id": "b5b",
+  "kind": "vo",
+  "text": "In one message to her brother, Greenwood called the people buying the coin idiots.",
+  "src": "S17"
+ },
+ {
+  "id": "b6",
+  "kind": "vo",
+  "text": "Millions of people. Real money in. Numbers on a screen out.",
+  "src": "S3"
+ },
+ {
+  "id": "b7",
+  "kind": "vo",
+  "text": "And a promise that, any day now, the coin would be listed on a real exchange, where you could finally sell it.",
+  "src": "S3"
+ },
+ {
+  "id": "b7c",
+  "kind": "vo",
+  "text": "Inside, one of her emails set out the goals for the price. Always close the day high. Build confidence.",
+  "src": "S2"
+ },
+ {
+  "id": "b8",
+  "kind": "vo",
+  "text": "That day never came.",
+  "src": "S3"
+ },
+ {
+  "id": "b9",
+  "kind": "vo",
+  "text": "Because you can't list a coin that doesn't really exist.",
+  "src": "S1"
+ },
+ {
+  "id": "b9b",
+  "kind": "vo",
+  "text": "In 2014 she had written to Greenwood that this might not be something to be proud of. Except in private, she added, when they made the money.",
+  "src": "S17"
+ },
+ {
+  "id": "c3",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "3 \u00b7 THIRTEEN DAYS"
+ },
+ {
+  "id": "k1",
+  "kind": "vo",
+  "text": "By 2017, investigators in several countries were closing in.",
+  "src": "S8"
+ },
+ {
+  "id": "k1b",
+  "kind": "vo",
+  "text": "In India, police had already arrested eighteen people for selling it.",
+  "src": "S16"
+ },
+ {
+  "id": "k2",
+  "kind": "vo",
+  "text": "On the twelfth of October, a court in New York quietly charged Ruja Ignatova with fraud and money laundering. The charges were sealed.",
+  "src": "S8"
+ },
+ {
+  "id": "k3",
+  "kind": "vo",
+  "text": "The FBI believes she may have been tipped off.",
+  "src": "S8"
+ },
+ {
+  "id": "k4",
+  "kind": "vo",
+  "text": "Thirteen days later, on the twenty-fifth, she boarded an ordinary budget flight from Sofia to Athens.",
+  "src": "S8"
+ },
+ {
+  "id": "k5",
+  "kind": "vo",
+  "text": "She landed. And that is the last confirmed sighting of her.",
+  "src": "S8"
+ },
+ {
+  "id": "k6",
+  "kind": "vo",
+  "text": "No arrest. No body. No bank transfer anyone could follow. She just stopped.",
+  "src": "S8"
+ },
+ {
+  "id": "k7",
+  "kind": "vo",
+  "text": "Back in Sofia, her company kept selling. Her younger brother, Konstantin, stepped up to run it.",
+  "src": "S7"
+ },
+ {
+  "id": "k8",
+  "kind": "vo",
+  "text": "He told investors the coin was real, and that a public launch was coming. Prosecutors later said none of that was true.",
+  "src": "S7"
+ },
+ {
+  "id": "k9",
+  "kind": "vo",
+  "text": "The coins kept going on sale. The money kept coming in.",
+  "src": "S7"
+ },
+ {
+  "id": "k10",
+  "kind": "vo",
+  "text": "And the question the rest of this video is about is simple. Where did it all go?",
+  "src": null
+ },
+ {
+  "id": "c4",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "4 \u00b7 FOLLOWING THE MONEY"
+ },
+ {
+  "id": "d1",
+  "kind": "vo",
+  "text": "Most of it, nobody can point to. But some trails were followed all the way to a courtroom.",
+  "src": "S4"
+ },
+ {
+  "id": "d2",
+  "kind": "vo",
+  "text": "The biggest runs through a man named Mark Scott. A partner at a large American law firm.",
+  "src": "S4"
+ },
+ {
+  "id": "d3",
+  "kind": "vo",
+  "text": "In 2016, he set up a set of investment funds in the British Virgin Islands. He called them the Fenero funds.",
+  "src": "S4"
+ },
+ {
+  "id": "d4",
+  "kind": "vo",
+  "text": "On paper, the money inside came from wealthy European families.",
+  "src": "S4"
+ },
+ {
+  "id": "d5",
+  "kind": "vo",
+  "text": "In reality, according to the jury, it was about four hundred million dollars of OneCoin money.",
+  "src": "S4"
+ },
+ {
+  "id": "d6",
+  "kind": "vo",
+  "text": "The funds made the money look like a respectable investment. Then it moved on.",
+  "src": "S4"
+ },
+ {
+  "id": "d7",
+  "kind": "vo",
+  "text": "Scott was paid more than fifty million dollars for it.",
+  "src": "S4"
+ },
+ {
+  "id": "d8",
+  "kind": "vo",
+  "text": "He bought a yacht. Luxury cars. Houses by the sea.",
+  "src": "S4"
+ },
+ {
+  "id": "d8b",
+  "kind": "vo",
+  "text": "A fifty-seven-foot yacht. Homes on Cape Cod. All paid for, prosecutors said, with Ruja's money.",
+  "src": "S4"
+ },
+ {
+  "id": "d9",
+  "kind": "vo",
+  "text": "A second trail. A businessman named Gilbert Armenta. Her former boyfriend.",
+  "src": "S5"
+ },
+ {
+  "id": "d10",
+  "kind": "vo",
+  "text": "He admitted laundering about three hundred million dollars of OneCoin money.",
+  "src": "S5"
+ },
+ {
+  "id": "d11",
+  "kind": "vo",
+  "text": "A third. The company's own head of legal and compliance, the person meant to keep it honest.",
+  "src": "S6"
+ },
+ {
+  "id": "d12",
+  "kind": "vo",
+  "text": "Prosecutors say she arranged the transfer of a hundred and ten million dollars.",
+  "src": "S6"
+ },
+ {
+  "id": "d12b",
+  "kind": "vo",
+  "text": "And when Scott was arrested in 2018, prosecutors say she panicked, and started burning documents.",
+  "src": "S6"
+ },
+ {
+  "id": "d13",
+  "kind": "vo",
+  "text": "And then there were the homes. Two flats in London, registered to the woman who had vanished.",
+  "src": "S12"
+ },
+ {
+  "id": "d14",
+  "kind": "vo",
+  "text": "Add up the amounts named in these court cases, and you reach about a billion dollars.",
+  "src": "S3, S4, S5, S6"
+ },
+ {
+  "id": "d15",
+  "kind": "vo",
+  "text": "Out of more than four.",
+  "src": "S9"
+ },
+ {
+  "id": "c5",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "5 \u00b7 THE PEOPLE LEFT BEHIND"
+ },
+ {
+  "id": "e1",
+  "kind": "vo",
+  "text": "The people around her were not so lucky.",
+  "src": null
+ },
+ {
+  "id": "e2",
+  "kind": "vo",
+  "text": "Greenwood was arrested at his home on a Thai island in 2018. He pleaded guilty.",
+  "src": "S3"
+ },
+ {
+  "id": "e3",
+  "kind": "vo",
+  "text": "In 2023, a judge in New York gave him twenty years in prison, and ordered him to forfeit three hundred million dollars.",
+  "src": "S3"
+ },
+ {
+  "id": "e3b",
+  "kind": "vo",
+  "text": "I destroyed my life, he told the court, and caused irreparable harm to many others.",
+  "src": "S3"
+ },
+ {
+  "id": "e4",
+  "kind": "vo",
+  "text": "Mark Scott was convicted at trial. In 2024, he got ten years.",
+  "src": "S4"
+ },
+ {
+  "id": "e4b",
+  "kind": "vo",
+  "text": "Prosecutors had asked for seventeen.",
+  "src": "S4"
+ },
+ {
+  "id": "e5",
+  "kind": "vo",
+  "text": "Gilbert Armenta. Five years. The head of compliance. Four.",
+  "src": "S5, S6"
+ },
+ {
+  "id": "e6",
+  "kind": "vo",
+  "text": "Her brother cooperated with prosecutors, and testified against Scott. He walked free with the time he had already served.",
+  "src": "S7"
+ },
+ {
+  "id": "e7",
+  "kind": "vo",
+  "text": "And the victims? Prosecutors said most of them would probably never get any of their money back.",
+  "src": "S3"
+ },
+ {
+  "id": "e8",
+  "kind": "vo",
+  "text": "In April this year, the Justice Department finally opened a claims process. About forty million dollars, for people who bought between 2014 and 2019.",
+  "src": "S9"
+ },
+ {
+  "id": "e9",
+  "kind": "vo",
+  "text": "In Germany, prosecutors sold the two London flats. About ten million euros, set aside for victims.",
+  "src": "S12"
+ },
+ {
+  "id": "e10",
+  "kind": "vo",
+  "text": "Fifty million, give or take. Against four billion.",
+  "src": "S9, S12"
+ },
+ {
+  "id": "c6",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "6 \u00b7 WHERE IS SHE?"
+ },
+ {
+  "id": "h1",
+  "kind": "vo",
+  "text": "Which leaves the one person who knows where the rest is.",
+  "src": null
+ },
+ {
+  "id": "h2",
+  "kind": "vo",
+  "text": "In 2022, the FBI put Ruja Ignatova on its Ten Most Wanted list. Only the eleventh woman in the list's history.",
+  "src": "S8"
+ },
+ {
+  "id": "h2b",
+  "kind": "vo",
+  "text": "Europol had already added her to Europe's most wanted list that spring.",
+  "src": "S18"
+ },
+ {
+  "id": "h3",
+  "kind": "vo",
+  "text": "Two years later, the American government raised the reward to five million dollars.",
+  "src": "S8"
+ },
+ {
+  "id": "h3b",
+  "kind": "vo",
+  "text": "The FBI says she may be travelling on a German passport. To the Emirates, to Russia, to Germany, to Greece, or somewhere in Eastern Europe.",
+  "src": "S8"
+ },
+ {
+  "id": "h4",
+  "kind": "vo",
+  "text": "Germany has filed its own charges. So has Bulgaria. Both cases are waiting for a defendant who isn't there.",
+  "src": "S11, S13"
+ },
+ {
+  "id": "h5",
+  "kind": "vo",
+  "text": "There's a darker theory. In 2023, a Bulgarian investigative outlet published police documents claiming she was killed in 2018.",
+  "src": "S10"
+ },
+ {
+  "id": "h6",
+  "kind": "vo",
+  "text": "But the documents were unsigned. The source was reportedly drunk. And no authority has ever confirmed it.",
+  "src": "S10"
+ },
+ {
+  "id": "h7",
+  "kind": "vo",
+  "text": "As of this video, the FBI still lists her as wanted. Alive, as far as the law is concerned.",
+  "src": "S8"
+ },
+ {
+  "id": "h8",
+  "kind": "vo",
+  "text": "Maybe she's living somewhere under a new name. Maybe she's gone. Nobody can say.",
+  "src": "S8, S10"
+ },
+ {
+  "id": "h9",
+  "kind": "vo",
+  "text": "And wherever she is, the missing billions are somewhere too.",
+  "src": null
+ },
+ {
+  "id": "c7a",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "STATUS \u00b7 30 DECEMBER 2026"
+ },
+ {
+  "id": "f1",
+  "kind": "vo",
+  "text": "So, as of the end of December. More than four billion dollars in.",
+  "src": "S9"
+ },
+ {
+  "id": "f2",
+  "kind": "vo",
+  "text": "Roughly a billion traced in court. About fifty million on its way back to victims.",
+  "src": "S3, S4, S9, S12"
+ },
+ {
+  "id": "f3",
+  "kind": "vo",
+  "text": "Her partner, the lawyer, the ex-boyfriend and the compliance chief, all sentenced. Her brother, free. And the founder, missing for more than nine years.",
+  "src": "S3, S4, S5, S6, S7, S8"
+ },
+ {
+  "id": "f4",
+  "kind": "vo",
+  "text": "And an email from 2014, which laid out the plan before the first coin was ever sold.",
+  "src": "S2"
+ },
+ {
+  "id": "f5",
+  "kind": "vo",
+  "text": "Take the money. Run. Blame someone else.",
+  "src": "S1, S2"
+ },
+ {
+  "id": "f6",
+  "kind": "vo",
+  "text": "Nine years on, only one part of that plan is certain. She ran.",
+  "src": "S8"
+ },
+ {
+  "id": "f7",
+  "kind": "vo",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "src": null
+ },
+ {
+  "id": "c7",
+  "kind": "card",
+  "dur": 3.0,
+  "text": "SOURCES IN THE DESCRIPTION"
+ }
+]

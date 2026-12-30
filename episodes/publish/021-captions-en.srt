@@ -1,0 +1,624 @@
+1
+00:00:00,600 --> 00:00:05,141
+On 5 December, at breakfast time in Europe, an alert went round the world.
+
+2
+00:00:05,141 --> 00:00:06,798
+Satoshi's coins are moving.
+
+3
+00:00:07,158 --> 00:00:09,558
+50 bitcoin, mined in December 2009,
+
+4
+00:00:09,558 --> 00:00:13,397
+had left a wallet for the first time in almost 17 years.
+
+5
+00:00:13,757 --> 00:00:18,407
+One of the biggest blockchain tracking firms had that wallet labelled as Satoshi Nakamoto's.
+
+6
+00:00:18,407 --> 00:00:19,620
+The inventor of Bitcoin.
+
+7
+00:00:19,980 --> 00:00:21,924
+Within hours, the label was gone.
+
+8
+00:00:21,924 --> 00:00:24,929
+The firm said the coins belonged to an early miner.
+
+9
+00:00:24,929 --> 00:00:25,813
+Not to Satoshi.
+
+10
+00:00:26,173 --> 00:00:27,304
+It was a false alarm.
+
+11
+00:00:27,304 --> 00:00:30,211
+But for a few hours, the whole market held its breath.
+
+12
+00:00:30,571 --> 00:00:34,971
+Because somewhere on the blockchain sit about 1.1 million bitcoin.
+
+13
+00:00:34,971 --> 00:00:36,238
+Around $50 billion.
+
+14
+00:00:36,598 --> 00:00:39,621
+Untouched since 2010. Visible to anyone.
+
+15
+00:00:39,621 --> 00:00:42,493
+And, so far, out of reach of everyone.
+
+16
+00:00:42,853 --> 00:00:45,004
+This is the story of the money that never moved.
+
+17
+00:00:45,004 --> 00:00:46,617
+And of everyone trying to get to it.
+
+18
+00:00:51,867 --> 00:00:58,041
+In January 2009, someone using the name Satoshi Nakamoto switched on the first Bitcoin computer.
+
+19
+00:00:58,401 --> 00:01:01,734
+Every 10 minutes or so, the network created new coins.
+
+20
+00:01:01,734 --> 00:01:02,537
+50 at a time.
+
+21
+00:01:02,537 --> 00:01:06,055
+And in the first year, almost nobody else was running it.
+
+22
+00:01:06,415 --> 00:01:09,046
+So one machine collected most of the rewards.
+
+23
+00:01:09,046 --> 00:01:10,975
+Block after block, day after day.
+
+24
+00:01:11,335 --> 00:01:16,904
+In 2013, a researcher called Sergio Demian Lerner noticed a pattern in those early blocks.
+
+25
+00:01:16,904 --> 00:01:19,441
+A fingerprint left by one dominant miner.
+
+26
+00:01:19,801 --> 00:01:22,194
+It became known as the Patoshi pattern.
+
+27
+00:01:22,194 --> 00:01:24,832
+And it pointed to around 1.1 million coins.
+
+28
+00:01:25,192 --> 00:01:27,225
+Nobody can prove they belong to Satoshi.
+
+29
+00:01:27,225 --> 00:01:30,479
+But almost everyone who studies the blockchain believes they do.
+
+30
+00:01:30,839 --> 00:01:33,700
+Only one transfer from that era is famous.
+
+31
+00:01:33,700 --> 00:01:38,673
+In January 2009, Satoshi sent 10 coins to a programmer called Hal Finney.
+
+32
+00:01:39,033 --> 00:01:43,081
+It was the first person-to-person payment in Bitcoin's history.
+
+33
+00:01:43,081 --> 00:01:43,531
+A test.
+
+34
+00:01:43,891 --> 00:01:46,518
+After that, the big pile just sat there.
+
+35
+00:01:46,518 --> 00:01:49,014
+At today's prices, around $50 billion.
+
+36
+00:01:49,374 --> 00:01:53,095
+That would put whoever controls it among the richest people on Earth.
+
+37
+00:01:53,095 --> 00:01:55,198
+Without a single coin ever being spent.
+
+38
+00:01:57,698 --> 00:02:02,970
+On 12 December 2010, Satoshi posted on a Bitcoin forum for the last time.
+
+39
+00:02:03,330 --> 00:02:06,022
+A technical note about a new version of the software.
+
+40
+00:02:06,022 --> 00:02:07,140
+Nothing about leaving.
+
+41
+00:02:07,500 --> 00:02:09,575
+A few months later, in April 2011,
+
+42
+00:02:09,575 --> 00:02:12,505
+a developer called Mike Hearn received an email.
+
+43
+00:02:12,865 --> 00:02:15,090
+It said: I've moved on to other things.
+
+44
+00:02:15,090 --> 00:02:17,543
+It's in good hands with Gavin and everyone.
+
+45
+00:02:17,903 --> 00:02:20,977
+And then, silence. For more than 15 years.
+
+46
+00:02:21,337 --> 00:02:23,204
+No interviews. No photographs.
+
+47
+00:02:23,204 --> 00:02:24,324
+No signed message.
+
+48
+00:02:24,324 --> 00:02:26,627
+Not one coin from the big pile moved.
+
+49
+00:02:26,987 --> 00:02:28,748
+Which leaves three possibilities.
+
+50
+00:02:28,748 --> 00:02:30,776
+The person is gone. The keys are gone.
+
+51
+00:02:30,776 --> 00:02:32,751
+Or both are still out there, waiting.
+
+52
+00:02:33,111 --> 00:02:34,202
+Nobody knows which.
+
+53
+00:02:34,202 --> 00:02:37,991
+And that uncertainty is exactly what makes the fortune so strange.
+
+54
+00:02:40,491 --> 00:02:43,648
+Because if you can't find the owner, people will try to name one.
+
+55
+00:02:44,008 --> 00:02:48,976
+In 2014, Newsweek put a Californian engineer called Dorian Nakamoto on its cover.
+
+56
+00:02:48,976 --> 00:02:51,245
+He said he had nothing to do with it.
+
+57
+00:02:51,605 --> 00:02:56,106
+Over the years, journalists have named a long list of cryptographers and developers.
+
+58
+00:02:56,106 --> 00:02:58,249
+Every living person named has denied it.
+
+59
+00:02:58,609 --> 00:03:01,062
+Two of the names, Hal Finney and Len Sassaman,
+
+60
+00:03:01,062 --> 00:03:03,462
+died before the theories about them appeared.
+
+61
+00:03:03,462 --> 00:03:04,742
+No keys were ever shown.
+
+62
+00:03:05,102 --> 00:03:09,823
+In April, a New York Times investigation pointed at a British cryptographer, Adam Back.
+
+63
+00:03:09,823 --> 00:03:10,528
+He denied it.
+
+64
+00:03:10,888 --> 00:03:14,463
+This month, a viral post named another developer, David Schwartz.
+
+65
+00:03:14,463 --> 00:03:15,397
+He denied it too.
+
+66
+00:03:15,397 --> 00:03:18,642
+And the streamer it was credited to said the post was fake.
+
+67
+00:03:19,002 --> 00:03:21,628
+Only one man ever tried to prove it in court.
+
+68
+00:03:21,988 --> 00:03:26,571
+An Australian computer scientist called Craig Wright said for years that he was Satoshi.
+
+69
+00:03:26,931 --> 00:03:30,520
+In 2024, a High Court judge in London ruled that he was not.
+
+70
+00:03:30,520 --> 00:03:33,032
+That he had not written the Bitcoin paper.
+
+71
+00:03:33,392 --> 00:03:36,716
+The judge found that Wright had lied extensively and repeatedly,
+
+72
+00:03:36,716 --> 00:03:38,690
+and forged documents on a grand scale.
+
+73
+00:03:39,050 --> 00:03:42,205
+Later that year, he kept making the claim in new lawsuits.
+
+74
+00:03:42,205 --> 00:03:45,633
+He was given a 12-month prison sentence, suspended for 2 years.
+
+75
+00:03:45,993 --> 00:03:49,198
+And there's a simple test that none of them has ever passed.
+
+76
+00:03:49,198 --> 00:03:51,121
+Move one coin from the early blocks.
+
+77
+00:03:51,121 --> 00:03:53,418
+Or sign one message with the original keys.
+
+78
+00:03:53,778 --> 00:03:54,730
+No one has.
+
+79
+00:03:57,230 --> 00:04:00,231
+If nobody claims the coins, can somebody else take them?
+
+80
+00:04:00,591 --> 00:04:04,287
+In 2026, someone tried. In a New York courtroom.
+
+81
+00:04:04,647 --> 00:04:08,954
+A plaintiff calling himself Noah Doe, with two small companies from Wyoming,
+
+82
+00:04:08,954 --> 00:04:12,695
+asked a judge to give them more than 39,000 old Bitcoin addresses.
+
+83
+00:04:13,055 --> 00:04:16,375
+Inside those addresses: about 3.7 million coins.
+
+84
+00:04:16,375 --> 00:04:20,940
+Including, by Galaxy Research's count, the ones linked to Satoshi.
+
+85
+00:04:21,300 --> 00:04:24,022
+Their argument was New York's law on lost property.
+
+86
+00:04:24,022 --> 00:04:27,118
+The same kind of law that covers a wallet left on a train.
+
+87
+00:04:27,478 --> 00:04:29,169
+They said they had found the coins,
+
+88
+00:04:29,169 --> 00:04:31,922
+reported them to the police, and nobody had come forward.
+
+89
+00:04:31,922 --> 00:04:33,564
+So now the coins should be theirs.
+
+90
+00:04:33,924 --> 00:04:36,860
+In their filing, they valued each address at under $10.
+
+91
+00:04:37,220 --> 00:04:42,262
+A lawyer who owns bitcoin, Ian Cohen, stepped in, unpaid, to argue against it.
+
+92
+00:04:42,622 --> 00:04:43,888
+His point was simple.
+
+93
+00:04:43,888 --> 00:04:47,263
+Mere inactivity, no matter how long, is not abandonment.
+
+94
+00:04:47,623 --> 00:04:49,773
+In June, the judge paused the case.
+
+95
+00:04:50,133 --> 00:04:52,261
+And then the blockchain answered for itself.
+
+96
+00:04:52,261 --> 00:04:55,164
+Dozens of the so-called lost addresses started moving coins.
+
+97
+00:04:55,524 --> 00:04:58,597
+In July, the plaintiffs quietly dropped 44 of them.
+
+98
+00:04:58,597 --> 00:05:01,308
+Their owners had clearly never lost anything.
+
+99
+00:05:01,668 --> 00:05:05,130
+As far as public filings show, the case is still unresolved.
+
+100
+00:05:05,130 --> 00:05:07,958
+And not one coin has changed hands because of it.
+
+101
+00:05:10,458 --> 00:05:12,160
+The court can't reach the coins.
+
+102
+00:05:12,160 --> 00:05:13,650
+But there's a second threat.
+
+103
+00:05:13,650 --> 00:05:15,459
+And this one doesn't need a judge.
+
+104
+00:05:15,819 --> 00:05:20,034
+Bitcoin is protected by a kind of maths that today's computers can't break.
+
+105
+00:05:20,394 --> 00:05:24,105
+A big enough quantum computer, in theory, one day, could.
+
+106
+00:05:24,465 --> 00:05:27,355
+And Satoshi's coins sit in the oldest kind of address.
+
+107
+00:05:27,355 --> 00:05:30,244
+The kind that shows its public key to the whole world.
+
+108
+00:05:30,604 --> 00:05:32,126
+Nobody can break them today.
+
+109
+00:05:32,126 --> 00:05:33,594
+But if that day ever comes,
+
+110
+00:05:33,594 --> 00:05:36,964
+the biggest prize on the blockchain is sitting in plain sight.
+
+111
+00:05:37,324 --> 00:05:39,539
+So in June, the founder of Binance,
+
+112
+00:05:39,539 --> 00:05:42,386
+Changpeng Zhao, floated an idea on a podcast.
+
+113
+00:05:42,746 --> 00:05:45,308
+Upgrade Bitcoin to resist quantum computers.
+
+114
+00:05:45,308 --> 00:05:48,161
+Give everyone 6 to 12 months to move their coins.
+
+115
+00:05:48,161 --> 00:05:50,490
+And if Satoshi's coins still don't move,
+
+116
+00:05:50,490 --> 00:05:52,935
+the community could decide to freeze them.
+
+117
+00:05:53,295 --> 00:05:55,113
+He said it was not his decision.
+
+118
+00:05:55,113 --> 00:05:57,215
+But the idea split the Bitcoin world.
+
+119
+00:05:57,575 --> 00:06:01,835
+For some, freezing anyone's coins breaks the one promise Bitcoin makes.
+
+120
+00:06:01,835 --> 00:06:05,915
+For others, leaving $50 billion to the first quantum thief is worse.
+
+121
+00:06:06,275 --> 00:06:09,400
+There is already a draft proposal, called BIP-361,
+
+122
+00:06:09,400 --> 00:06:12,587
+that would end the old signatures after a deadline.
+
+123
+00:06:12,587 --> 00:06:15,024
+It's a draft. Nothing has been adopted.
+
+124
+00:06:15,384 --> 00:06:21,492
+And on 3 December, nine well-known Bitcoin developers made post-quantum signatures their top priority.
+
+125
+00:06:21,492 --> 00:06:24,127
+With first drafts due by the end of January.
+
+126
+00:06:24,487 --> 00:06:28,405
+Whether any of it is adopted is up to the people who run Bitcoin.
+
+127
+00:06:28,405 --> 00:06:30,334
+Not to them. And not to Satoshi.
+
+128
+00:06:32,834 --> 00:06:35,013
+Which brings us back to 5 December.
+
+129
+00:06:35,373 --> 00:06:38,170
+The coins that moved that morning were not Satoshi's.
+
+130
+00:06:38,170 --> 00:06:39,858
+But they came from the same era.
+
+131
+00:06:40,218 --> 00:06:44,508
+Since 3 December, more than 130 early 50-coin rewards had moved.
+
+132
+00:06:44,508 --> 00:06:48,128
+Most of them, the trackers said, from one early miner.
+
+133
+00:06:48,488 --> 00:06:51,747
+Someone from those first years still had the keys.
+
+134
+00:06:51,747 --> 00:06:52,725
+17 years later.
+
+135
+00:06:53,085 --> 00:06:55,937
+And that is what makes people wonder about the big pile.
+
+136
+00:06:56,297 --> 00:07:00,745
+On 20 December, Adam Back wrote that he thinks Satoshi will move the coins.
+
+137
+00:07:00,745 --> 00:07:05,016
+The idea that he's dead, or burned his keys, he called pure speculation.
+
+138
+00:07:05,376 --> 00:07:08,582
+A day later, he called his own prediction speculation too.
+
+139
+00:07:08,942 --> 00:07:10,499
+But he pointed to 2027,
+
+140
+00:07:10,499 --> 00:07:14,426
+when a safer address type could arrive, as a kind of test.
+
+141
+00:07:14,786 --> 00:07:17,776
+If the coins are ever going to move, that may be the moment.
+
+142
+00:07:18,136 --> 00:07:21,502
+If they move, the world learns that someone still holds the keys.
+
+143
+00:07:21,862 --> 00:07:23,848
+If they don't, the question gets harder.
+
+144
+00:07:23,848 --> 00:07:26,828
+Freeze them, or leave them to whoever breaks the lock first.
+
+145
+00:07:29,928 --> 00:07:31,743
+So, as of the end of December.
+
+146
+00:07:31,743 --> 00:07:36,523
+About 1.1 million bitcoin, linked to Satoshi by a pattern in the oldest blocks.
+
+147
+00:07:36,883 --> 00:07:39,872
+Untouched since 2010, according to the trackers.
+
+148
+00:07:40,232 --> 00:07:43,179
+One man who claimed them was ruled a fraud by a court.
+
+149
+00:07:43,179 --> 00:07:45,308
+Every other person named has denied it.
+
+150
+00:07:45,668 --> 00:07:48,114
+A lawsuit that tried to take them has stalled.
+
+151
+00:07:48,114 --> 00:07:50,506
+A plan to freeze them is still only a debate.
+
+152
+00:07:50,866 --> 00:07:54,868
+And the only person who can settle all of it has not said a word since 2011.
+
+153
+00:07:55,228 --> 00:07:57,362
+$50 billion. In plain sight.
+
+154
+00:07:57,362 --> 00:07:59,192
+And nobody can touch it.
+
+155
+00:07:59,552 --> 00:08:00,685
+This is Siphon Files.
+
+156
+00:08:00,685 --> 00:08:03,705
+Every claim in this video is sourced in the description.
+

@@ -1,0 +1,200 @@
+{
+ "a10_trash_bin": [
+  931,
+  159,
+  220,
+  "flicker"
+ ],
+ "a1b_gown_hanger": [
+  225,
+  28,
+  95,
+  "flicker"
+ ],
+ "a6_recruit_chain": [
+  894,
+  107,
+  163,
+  "flicker"
+ ],
+ "a7_laptop_chart": [
+  514,
+  190,
+  70,
+  "slow"
+ ],
+ "b1_living_room_meeting": [
+  923,
+  555,
+  187,
+  "flicker"
+ ],
+ "b2_stage_confetti": [
+  468,
+  1135,
+  70,
+  "slow"
+ ],
+ "b5_monthly_calendar": [
+  786,
+  680,
+  72,
+  "slow"
+ ],
+ "b6_many_screens": [
+  746,
+  73,
+  75,
+  "slow"
+ ],
+ "b7c_closing_bell": [
+  1071,
+  615,
+  70,
+  "slow"
+ ],
+ "b9b_champagne": [
+  993,
+  711,
+  70,
+  "slow"
+ ],
+ "d11_compliance_desk": [
+  1139,
+  97,
+  220,
+  "flicker"
+ ],
+ "d12b_fireplace_papers": [
+  832,
+  610,
+  82,
+  "slow"
+ ],
+ "d14_scales": [
+  1387,
+  737,
+  70,
+  "slow"
+ ],
+ "d4_family_portraits": [
+  206,
+  331,
+  72,
+  "slow"
+ ],
+ "d6_wire_transfers": [
+  1268,
+  214,
+  70,
+  "slow"
+ ],
+ "e3_courtroom_empty": [
+  574,
+  398,
+  101,
+  "flicker"
+ ],
+ "e5_prison_corridor": [
+  1349,
+  90,
+  129,
+  "flicker"
+ ],
+ "e6_witness_chair": [
+  1425,
+  210,
+  94,
+  "flicker"
+ ],
+ "f4_email_old": [
+  712,
+  128,
+  220,
+  "flicker"
+ ],
+ "f5_airport_corridor": [
+  1489,
+  334,
+  70,
+  "slow"
+ ],
+ "h2_corkboard": [
+  685,
+  597,
+  102,
+  "flicker"
+ ],
+ "h6_unsigned_papers": [
+  662,
+  61,
+  220,
+  "flicker"
+ ],
+ "k1_police_files": [
+  948,
+  110,
+  220,
+  "flicker"
+ ],
+ "k2b_sealed_envelope": [
+  1282,
+  213,
+  193,
+  "flicker"
+ ],
+ "k4b_plane_window": [
+  834,
+  381,
+  220,
+  "flicker"
+ ],
+ "k5_athens_arrivals": [
+  1122,
+  318,
+  70,
+  "slow"
+ ],
+ "k6_empty_seat": [
+  1238,
+  12,
+  122,
+  "flicker"
+ ],
+ "k9_queue_tickets": [
+  1580,
+  25,
+  90,
+  "flicker"
+ ],
+ "t1_email_printout": [
+  1193,
+  77,
+  211,
+  "flicker"
+ ],
+ "t3_suitcase_door": [
+  1060,
+  113,
+  85,
+  "slow"
+ ],
+ "t4_sofia_departures": [
+  377,
+  214,
+  70,
+  "slow"
+ ],
+ "t5_coin_pile_gold": [
+  914,
+  806,
+  160,
+  "flicker"
+ ],
+ "t7_empty_vault": [
+  976,
+  1093,
+  72,
+  "slow"
+ ]
+}

@@ -1,0 +1,156 @@
+Am 5. Dezember, zur Frühstückszeit in Europa, ging eine Meldung um die Welt.
+Satoshis Coins bewegen sich.
+50 Bitcoin, geschürft im Dezember 2009,
+hatten zum ersten Mal seit fast 17 Jahren eine Wallet verlassen.
+Eine der größten Blockchain-Analysefirmen hatte diese Wallet als die von Satoshi Nakamoto markiert.
+Dem Erfinder von Bitcoin.
+Innerhalb von Stunden war die Markierung verschwunden.
+Die Firma sagte, die Coins gehörten einem frühen Miner.
+Nicht Satoshi.
+Es war ein Fehlalarm.
+Aber ein paar Stunden lang hielt der ganze Markt den Atem an.
+Denn irgendwo auf der Blockchain liegen rund 1,1 Millionen Bitcoin.
+Etwa 50 Milliarden Dollar.
+Unberührt seit 2010. Für jeden sichtbar.
+Und bisher für niemanden erreichbar.
+Dies ist die Geschichte des Geldes, das sich nie bewegt hat.
+Und all derer, die versuchen, daranzukommen.
+Im Januar 2009 schaltete jemand unter dem Namen Satoshi Nakamoto den ersten Bitcoin-Computer ein.
+Etwa alle 10 Minuten erzeugte das Netzwerk neue Coins.
+Jeweils 50.
+Und im ersten Jahr betrieb es fast niemand sonst.
+Also sammelte eine einzige Maschine die meisten Belohnungen ein.
+Block für Block, Tag für Tag.
+2013 bemerkte ein Forscher namens Sergio Demian Lerner ein Muster in diesen frühen Blöcken.
+Einen Fingerabdruck, hinterlassen von einem dominanten Miner.
+Es wurde als Patoshi-Muster bekannt.
+Und es deutete auf rund 1,1 Millionen Coins.
+Niemand kann beweisen, dass sie Satoshi gehören.
+Aber fast jeder, der die Blockchain untersucht, glaubt es.
+Nur eine Überweisung aus dieser Zeit ist berühmt.
+Im Januar 2009 schickte Satoshi 10 Coins an einen Programmierer namens Hal Finney.
+Es war die erste Zahlung von Person zu Person in der Geschichte von Bitcoin.
+Ein Test.
+Danach lag der große Haufen einfach da.
+Zu heutigen Preisen rund 50 Milliarden Dollar.
+Das würde den, der ihn kontrolliert, unter die reichsten Menschen der Welt bringen.
+Ohne dass je eine einzige Münze ausgegeben wurde.
+Am 12. Dezember 2010 schrieb Satoshi zum letzten Mal in einem Bitcoin-Forum.
+Eine technische Notiz zu einer neuen Version der Software.
+Nichts über einen Abschied.
+Ein paar Monate später, im April 2011,
+erhielt ein Entwickler namens Mike Hearn eine E-Mail.
+Darin stand: „Ich habe mich anderen Dingen zugewandt.
+Es ist in guten Händen bei Gavin und allen anderen.“
+Und dann Stille. Seit mehr als 15 Jahren.
+Keine Interviews. Keine Fotos.
+Keine signierte Nachricht.
+Keine einzige Münze aus dem großen Haufen hat sich bewegt.
+Damit bleiben drei Möglichkeiten.
+Die Person ist nicht mehr da. Die Schlüssel sind weg.
+Oder beides ist noch da draußen und wartet.
+Niemand weiß, was davon.
+Und genau diese Ungewissheit macht das Vermögen so seltsam.
+Denn wenn man den Besitzer nicht findet, versuchen die Leute, einen zu benennen.
+2014 brachte Newsweek einen kalifornischen Ingenieur namens Dorian Nakamoto aufs Titelblatt.
+Er sagte, er habe nichts damit zu tun.
+Über die Jahre haben Journalisten eine lange Liste von Kryptografen und Entwicklern genannt.
+Jede genannte lebende Person hat es bestritten.
+Zwei der Genannten, Hal Finney und Len Sassaman,
+starben, bevor die Theorien über sie aufkamen.
+Es wurden nie Schlüssel vorgelegt.
+Im April zeigte eine Recherche der New York Times auf einen britischen Kryptografen, Adam Back.
+Er bestritt es.
+Diesen Monat nannte ein viraler Post einen anderen Entwickler, David Schwartz.
+Auch er bestritt es.
+Und der Streamer, dem der Post zugeschrieben wurde, sagte, er sei gefälscht.
+Nur ein Mann hat je versucht, es vor Gericht zu beweisen.
+Ein australischer Informatiker namens Craig Wright behauptete jahrelang, er sei Satoshi.
+2024 entschied ein Richter am High Court in London, dass er es nicht ist.
+Dass er das Bitcoin-Papier nicht geschrieben hat.
+Der Richter stellte fest, dass Wright umfassend und wiederholt gelogen
+und Dokumente in großem Stil gefälscht hatte.
+Später im selben Jahr erhob er die Behauptung erneut in neuen Klagen.
+Er erhielt 12 Monate Haft, für 2 Jahre zur Bewährung ausgesetzt.
+Und es gibt einen einfachen Test, den keiner von ihnen je bestanden hat.
+Eine Münze aus den frühen Blöcken bewegen.
+Oder eine Nachricht mit den ursprünglichen Schlüsseln signieren.
+Niemand hat es getan.
+Wenn niemand die Coins beansprucht, kann sie dann jemand anderes nehmen?
+2026 hat es jemand versucht. In einem Gerichtssaal in New York.
+Ein Kläger, der sich Noah Doe nennt, mit zwei kleinen Firmen aus Wyoming,
+bat einen Richter, ihnen mehr als 39.000 alte Bitcoin-Adressen zuzusprechen.
+In diesen Adressen: rund 3,7 Millionen Coins.
+Darunter, laut Zählung von Galaxy Research, die mit Satoshi verbundenen.
+Ihr Argument war das New Yorker Gesetz über verlorenes Eigentum.
+Dieselbe Art von Gesetz, die für eine im Zug liegen gelassene Geldbörse gilt.
+Sie sagten, sie hätten die Coins gefunden,
+der Polizei gemeldet, und niemand habe sich gemeldet.
+Also sollten die Coins jetzt ihnen gehören.
+In ihrer Klageschrift bewerteten sie jede Adresse mit unter 10 Dollar.
+Ein Anwalt, der selbst Bitcoin besitzt, Ian Cohen, schaltete sich unentgeltlich ein, um dagegen zu argumentieren.
+Sein Argument war einfach.
+Bloße Untätigkeit, egal wie lange, ist keine Aufgabe von Eigentum.
+Im Juni setzte der Richter das Verfahren aus.
+Und dann antwortete die Blockchain selbst.
+Dutzende der angeblich verlorenen Adressen begannen, Coins zu bewegen.
+Im Juli ließen die Kläger stillschweigend 44 davon fallen.
+Ihre Besitzer hatten offensichtlich nie etwas verloren.
+Soweit öffentliche Unterlagen zeigen, ist der Fall weiter offen.
+Und keine einzige Münze hat deswegen den Besitzer gewechselt.
+Das Gericht kommt nicht an die Coins heran.
+Aber es gibt eine zweite Bedrohung.
+Und die braucht keinen Richter.
+Bitcoin wird durch eine Art Mathematik geschützt, die heutige Computer nicht knacken können.
+Ein ausreichend großer Quantencomputer könnte es theoretisch eines Tages.
+Und Satoshis Coins liegen in der ältesten Art von Adresse.
+Der Art, die ihren öffentlichen Schlüssel der ganzen Welt zeigt.
+Heute kann sie niemand knacken.
+Aber sollte dieser Tag je kommen,
+liegt der größte Preis der Blockchain offen da.
+Also brachte der Gründer von Binance im Juni,
+Changpeng Zhao, in einem Podcast eine Idee ins Spiel.
+Bitcoin so aufrüsten, dass es Quantencomputern standhält.
+Allen 6 bis 12 Monate geben, um ihre Coins zu bewegen.
+Und wenn sich Satoshis Coins dann immer noch nicht bewegen,
+könnte die Community beschließen, sie einzufrieren.
+Er sagte, es sei nicht seine Entscheidung.
+Aber die Idee spaltete die Bitcoin-Welt.
+Für die einen bricht das Einfrieren fremder Coins das eine Versprechen, das Bitcoin gibt.
+Für die anderen ist es schlimmer, 50 Milliarden Dollar dem ersten Quantendieb zu überlassen.
+Es gibt bereits einen Entwurf namens BIP-361,
+der die alten Signaturen nach einer Frist beenden würde.
+Es ist ein Entwurf. Nichts wurde beschlossen.
+Und am 3. Dezember machten neun bekannte Bitcoin-Entwickler Post-Quanten-Signaturen zu ihrer obersten Priorität.
+Erste Entwürfe sollen bis Ende Januar vorliegen.
+Ob irgendetwas davon übernommen wird, entscheiden die Menschen, die Bitcoin betreiben.
+Nicht sie. Und nicht Satoshi.
+Was uns zurück zum 5. Dezember bringt.
+Die Coins, die sich an jenem Morgen bewegten, gehörten nicht Satoshi.
+Aber sie stammten aus derselben Zeit.
+Seit dem 3. Dezember hatten sich mehr als 130 frühe Belohnungen zu je 50 Coins bewegt.
+Die meisten davon, so die Analysten, von einem einzigen frühen Miner.
+Jemand aus diesen ersten Jahren hatte noch die Schlüssel.
+17 Jahre später.
+Und genau das lässt die Leute über den großen Haufen rätseln.
+Am 20. Dezember schrieb Adam Back, er glaube, Satoshi werde die Coins bewegen.
+Die Vorstellung, er sei tot oder habe seine Schlüssel vernichtet, nannte er reine Spekulation.
+Einen Tag später nannte er auch seine eigene Vorhersage Spekulation.
+Aber er verwies auf 2027,
+wenn ein sichererer Adresstyp kommen könnte, als eine Art Test.
+Wenn sich die Coins je bewegen, könnte das der Moment sein.
+Bewegen sie sich, erfährt die Welt, dass noch jemand die Schlüssel hat.
+Wenn nicht, wird die Frage schwieriger.
+Einfrieren oder dem überlassen, der das Schloss zuerst knackt.
+Also, Stand Ende Dezember.
+Rund 1,1 Millionen Bitcoin, mit Satoshi verbunden durch ein Muster in den ältesten Blöcken.
+Unberührt seit 2010, so die Analysten.
+Der eine Mann, der sie beanspruchte, wurde von einem Gericht als Betrüger eingestuft.
+Jede andere genannte Person hat es bestritten.
+Eine Klage, die sie an sich bringen wollte, steckt fest.
+Ein Plan, sie einzufrieren, ist noch immer nur eine Debatte.
+Und die einzige Person, die alles klären könnte, hat seit 2011 kein Wort gesagt.
+50 Milliarden Dollar. Vor aller Augen.
+Und niemand kann sie anrühren.
+Das ist Siphon Files.
+Jede Aussage in diesem Video ist in der Beschreibung belegt.

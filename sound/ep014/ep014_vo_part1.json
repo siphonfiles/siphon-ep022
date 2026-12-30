@@ -1,0 +1,137 @@
+[
+ {
+  "id": "t1",
+  "text": "On the eighth of November, 2022, the head of one of the world's biggest crypto exchanges sent his staff a short message.",
+  "seed": 1
+ },
+ {
+  "id": "t2",
+  "text": "In the last seventy-two hours, he wrote, customers had pulled out roughly six billion dollars.",
+  "seed": 1
+ },
+ {
+  "id": "t3",
+  "text": "The rest of them never got the chance. Withdrawals stopped. Three days later, FTX was bankrupt.",
+  "seed": 1
+ },
+ {
+  "id": "t4",
+  "text": "Customers of its main exchange were short about eight point seven billion dollars.",
+  "seed": 1
+ },
+ {
+  "id": "t5",
+  "text": "Here's the strange part. Today, most of those customers have been paid back more than a hundred per cent.",
+  "seed": 1
+ },
+ {
+  "id": "t5b",
+  "text": "And yet many of them will tell you they lost most of what they had.",
+  "seed": 1
+ },
+ {
+  "id": "t6",
+  "text": "So where did the eight billion actually go? And where did the money that came back come from?",
+  "seed": 1
+ },
+ {
+  "id": "a1",
+  "text": "FTX was run by Sam Bankman-Fried. He also owned a trading firm called Alameda Research.",
+  "seed": 1
+ },
+ {
+  "id": "a2",
+  "text": "In public, he said the two were kept apart. Alameda was a customer like any other.",
+  "seed": 1
+ },
+ {
+  "id": "a3",
+  "text": "In the code, it wasn't. His co-founder, Gary Wang, later testified that in 2019, Bankman-Fried asked for a special setting.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "It was called allow negative. It meant Alameda could keep withdrawing, even when its balance was below zero.",
+  "seed": 1
+ },
+ {
+  "id": "a5",
+  "text": "Other big traders had credit lines in the millions. Alameda's, Wang testified, was raised step by step to about sixty-five billion dollars.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "And the money behind that credit line belonged to FTX's customers.",
+  "seed": 1
+ },
+ {
+  "id": "a7",
+  "text": "Customer cash often didn't even land at FTX. For years, deposits were sent to bank accounts controlled by Alameda.",
+  "seed": 1
+ },
+ {
+  "id": "a7b",
+  "text": "One of those accounts belonged to a company called North Dimension. By the end of 2021, it had taken in at least a billion dollars of customer deposits.",
+  "seed": 1
+ },
+ {
+  "id": "a8",
+  "text": "Picture it simply. You send a thousand dollars to buy bitcoin. Your screen shows the money, and the coin.",
+  "seed": 1
+ },
+ {
+  "id": "a9",
+  "text": "But the money itself is already somewhere else. Working for a trading firm you never chose.",
+  "seed": 1
+ },
+ {
+  "id": "a10",
+  "text": "As long as only a few customers ask for their money at the same time, nobody sees the hole.",
+  "seed": 1
+ },
+ {
+  "id": "b1",
+  "text": "So what did Alameda do with it? At the trial, the people closest to Bankman-Fried laid it out.",
+  "seed": 1
+ },
+ {
+  "id": "b2",
+  "text": "In 2021, he wanted the rival exchange Binance off his list of shareholders. The price was about two point one billion dollars.",
+  "seed": 1
+ },
+ {
+  "id": "b3",
+  "text": "Caroline Ellison, who ran Alameda, testified that money borrowed from FTX helped pay for it.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "Then came the venture bets. In January 2022, he announced a two billion dollar fund, FTX Ventures.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "According to Ellison, that money came from Alameda too.",
+  "seed": 1
+ },
+ {
+  "id": "b6",
+  "text": "Some of those bets were wild. One was five hundred million dollars in a young artificial intelligence company called Anthropic.",
+  "seed": 1
+ },
+ {
+  "id": "b7",
+  "text": "Another was a stake in the trading app Robinhood. Five hundred and forty-six million dollars, borrowed from Alameda.",
+  "seed": 1
+ },
+ {
+  "id": "b8",
+  "text": "Then there was the money that went straight to the people at the top.",
+  "seed": 1
+ },
+ {
+  "id": "b9",
+  "text": "According to the bankruptcy filings, Alameda lent Bankman-Fried one billion dollars personally.",
+  "seed": 1
+ }
+]

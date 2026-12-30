@@ -1,0 +1,156 @@
+Il 5 dicembre, all'ora di colazione in Europa, un allarme ha fatto il giro del mondo.
+Le monete di Satoshi si stanno muovendo.
+50 bitcoin, minati nel dicembre 2009,
+avevano lasciato un portafoglio per la prima volta in quasi 17 anni.
+Una delle più grandi società di analisi della blockchain aveva etichettato quel portafoglio come di Satoshi Nakamoto.
+L'inventore di Bitcoin.
+Nel giro di poche ore, l'etichetta era sparita.
+La società disse che le monete appartenevano a un miner dei primi tempi.
+Non a Satoshi.
+Era un falso allarme.
+Ma per qualche ora, tutto il mercato trattenne il respiro.
+Perché da qualche parte sulla blockchain ci sono circa 1,1 milioni di bitcoin.
+Circa 50 miliardi di dollari.
+Intatti dal 2010. Visibili a chiunque.
+E, finora, fuori dalla portata di tutti.
+Questa è la storia dei soldi che non si sono mai mossi.
+E di tutti quelli che cercano di arrivarci.
+Nel gennaio 2009, qualcuno che usava il nome Satoshi Nakamoto accese il primo computer Bitcoin.
+Più o meno ogni 10 minuti, la rete creava nuove monete.
+50 alla volta.
+E nel primo anno, quasi nessun altro lo faceva girare.
+Così una sola macchina raccolse la maggior parte delle ricompense.
+Blocco dopo blocco, giorno dopo giorno.
+Nel 2013, un ricercatore di nome Sergio Demian Lerner notò uno schema in quei primi blocchi.
+Un'impronta lasciata da un miner dominante.
+Divenne noto come schema Patoshi.
+E indicava circa 1,1 milioni di monete.
+Nessuno può provare che siano di Satoshi.
+Ma quasi tutti quelli che studiano la blockchain lo credono.
+Un solo trasferimento di quel periodo è famoso.
+Nel gennaio 2009, Satoshi inviò 10 monete a un programmatore di nome Hal Finney.
+Fu il primo pagamento da persona a persona nella storia di Bitcoin.
+Un test.
+Dopo di che, il grande mucchio rimase semplicemente lì.
+Ai prezzi di oggi, circa 50 miliardi di dollari.
+Abbastanza da mettere chi lo controlla tra le persone più ricche della Terra.
+Senza che una sola moneta sia mai stata spesa.
+Il 12 dicembre 2010, Satoshi scrisse su un forum di Bitcoin per l'ultima volta.
+Una nota tecnica su una nuova versione del software.
+Niente sul fatto di andarsene.
+Qualche mese dopo, nell'aprile 2011,
+uno sviluppatore di nome Mike Hearn ricevette un'email.
+Diceva: «Sono passato ad altro.
+È in buone mani con Gavin e con tutti gli altri».
+E poi, silenzio. Per più di 15 anni.
+Nessuna intervista. Nessuna foto.
+Nessun messaggio firmato.
+Neanche una moneta del grande mucchio si è mossa.
+Restano tre possibilità.
+La persona non c'è più. Le chiavi non ci sono più.
+Oppure entrambe sono ancora là fuori, in attesa.
+Nessuno sa quale.
+Ed è proprio questa incertezza a rendere così strana questa fortuna.
+Perché se non trovi il proprietario, la gente proverà a indicarne uno.
+Nel 2014, Newsweek mise in copertina un ingegnere californiano di nome Dorian Nakamoto.
+Lui disse di non c'entrare nulla.
+Negli anni, i giornalisti hanno indicato una lunga lista di crittografi e sviluppatori.
+Ogni persona vivente indicata ha negato.
+Due dei nomi, Hal Finney e Len Sassaman,
+sono morti prima che comparissero le teorie su di loro.
+Nessuna chiave è mai stata mostrata.
+Ad aprile, un'inchiesta del New York Times ha indicato un crittografo britannico, Adam Back.
+Lui ha negato.
+Questo mese, un post virale ha indicato un altro sviluppatore, David Schwartz.
+Anche lui ha negato.
+E lo streamer a cui era attribuito ha detto che il post era falso.
+Un solo uomo ha mai provato a dimostrarlo in tribunale.
+Un informatico australiano di nome Craig Wright ha sostenuto per anni di essere Satoshi.
+Nel 2024, un giudice dell'Alta Corte di Londra ha stabilito che non lo è.
+Che non ha scritto il documento di Bitcoin.
+Il giudice ha accertato che Wright aveva mentito ampiamente e ripetutamente
+e falsificato documenti su larga scala.
+Più tardi quell'anno, ha continuato a sostenerlo in nuove cause.
+Ha ricevuto una condanna a 12 mesi di carcere, sospesa per 2 anni.
+E c'è un test semplice che nessuno di loro ha mai superato.
+Spostare una moneta dai primi blocchi.
+Oppure firmare un messaggio con le chiavi originali.
+Nessuno l'ha fatto.
+Se nessuno reclama le monete, qualcun altro può prenderle?
+Nel 2026, qualcuno ci ha provato. In un tribunale di New York.
+Un attore che si fa chiamare Noah Doe, con due piccole società del Wyoming,
+ha chiesto a un giudice di assegnare loro più di 39.000 vecchi indirizzi Bitcoin.
+In quegli indirizzi: circa 3,7 milioni di monete.
+Comprese, secondo il conteggio di Galaxy Research, quelle legate a Satoshi.
+Il loro argomento era la legge di New York sui beni smarriti.
+Lo stesso tipo di legge che vale per un portafoglio dimenticato in treno.
+Dissero di aver trovato le monete,
+di averle denunciate alla polizia e che nessuno si era fatto avanti.
+Quindi ora le monete dovevano essere loro.
+Nel ricorso, valutavano ogni indirizzo meno di 10 dollari.
+Un avvocato che possiede bitcoin, Ian Cohen, è intervenuto gratuitamente per opporsi.
+Il suo argomento era semplice.
+La semplice inattività, per quanto lunga, non è abbandono.
+A giugno, il giudice ha sospeso il caso.
+E poi la blockchain ha risposto da sola.
+Decine dei cosiddetti indirizzi perduti hanno iniziato a muovere monete.
+A luglio, gli attori ne hanno ritirati discretamente 44.
+I loro proprietari, evidentemente, non avevano mai perso nulla.
+Per quanto risulta dagli atti pubblici, il caso è ancora irrisolto.
+E nessuna moneta ha cambiato proprietario per causa sua.
+Il tribunale non può raggiungere le monete.
+Ma c'è una seconda minaccia.
+E questa non ha bisogno di un giudice.
+Bitcoin è protetto da un tipo di matematica che i computer di oggi non sanno violare.
+Un computer quantistico abbastanza grande, in teoria, un giorno, potrebbe.
+E le monete di Satoshi stanno nel tipo di indirizzo più vecchio.
+Quello che mostra la sua chiave pubblica al mondo intero.
+Oggi nessuno può violarle.
+Ma se quel giorno arriverà,
+il premio più grande della blockchain è lì, in bella vista.
+Così a giugno il fondatore di Binance,
+Changpeng Zhao, ha lanciato un'idea in un podcast.
+Aggiornare Bitcoin perché resista ai computer quantistici.
+Dare a tutti da 6 a 12 mesi per spostare le monete.
+E se le monete di Satoshi ancora non si muovono,
+la comunità potrebbe decidere di congelarle.
+Ha detto che non era una sua decisione.
+Ma l'idea ha diviso il mondo Bitcoin.
+Per alcuni, congelare le monete di chiunque infrange l'unica promessa di Bitcoin.
+Per altri, lasciare 50 miliardi di dollari al primo ladro quantistico è peggio.
+Esiste già una bozza di proposta, chiamata BIP-361,
+che eliminerebbe le vecchie firme dopo una scadenza.
+È una bozza. Non è stato adottato nulla.
+E il 3 dicembre, nove noti sviluppatori Bitcoin hanno fatto delle firme post-quantistiche la loro priorità assoluta.
+Con le prime bozze previste entro la fine di gennaio.
+Se qualcosa di tutto questo verrà adottato dipende da chi fa funzionare Bitcoin.
+Non da loro. E non da Satoshi.
+Il che ci riporta al 5 dicembre.
+Le monete che si sono mosse quella mattina non erano di Satoshi.
+Ma venivano dallo stesso periodo.
+Dal 3 dicembre, più di 130 vecchie ricompense da 50 monete si erano mosse.
+La maggior parte, secondo gli analisti, da un solo miner dei primi tempi.
+Qualcuno di quei primi anni aveva ancora le chiavi.
+17 anni dopo.
+Ed è questo che fa interrogare la gente sul grande mucchio.
+Il 20 dicembre, Adam Back ha scritto di pensare che Satoshi sposterà le monete.
+L'idea che sia morto, o abbia distrutto le chiavi, l'ha definita pura speculazione.
+Il giorno dopo, ha definito speculazione anche la sua stessa previsione.
+Ma ha indicato il 2027,
+quando potrebbe arrivare un tipo di indirizzo più sicuro, come una specie di test.
+Se le monete si muoveranno mai, quello potrebbe essere il momento.
+Se si muovono, il mondo saprà che qualcuno ha ancora le chiavi.
+Se no, la domanda si fa più difficile.
+Congelarle, o lasciarle a chi forzerà per primo la serratura.
+Quindi, alla fine di dicembre.
+Circa 1,1 milioni di bitcoin, legati a Satoshi da uno schema nei blocchi più antichi.
+Intatti dal 2010, secondo gli analisti.
+L'unico uomo che li ha rivendicati è stato dichiarato un impostore da un tribunale.
+Tutte le altre persone indicate hanno negato.
+Una causa che voleva prenderli si è arenata.
+Un piano per congelarli è ancora solo un dibattito.
+E l'unica persona che potrebbe chiarire tutto non dice una parola dal 2011.
+50 miliardi di dollari. In bella vista.
+E nessuno può toccarli.
+Questo è Siphon Files.
+Ogni affermazione di questo video ha la sua fonte nella descrizione.

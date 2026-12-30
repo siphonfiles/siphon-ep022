@@ -1,0 +1,54 @@
+{
+ "bgphoto": "assets/commons/equanimity_seized_yacht.jpg",
+ "bgpre": [
+  0,
+  100,
+  2530,
+  1525
+ ],
+ "bgbright": 0.85,
+ "photo": "assets/commons/najib_razak_2002.jpg",
+ "pre": [
+  420,
+  240,
+  1420,
+  1500
+ ],
+ "pw": 520,
+ "px": 760,
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "side": "left",
+ "dark": [
+  520,
+  200
+ ],
+ "maxw": 560,
+ "y": 20,
+ "vignette": [
+  0.5,
+  0.4,
+  280,
+  230
+ ],
+ "feather": 140,
+ "lines": [
+  [
+   "$4.5 BILLION",
+   "R",
+   130
+  ],
+  [
+   "STOLEN FROM",
+   "W",
+   105
+  ],
+  [
+   "A COUNTRY.",
+   "W",
+   105
+  ]
+ ]
+}

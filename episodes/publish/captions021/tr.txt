@@ -1,0 +1,156 @@
+5 Aralık'ta, Avrupa'da kahvaltı saatinde, dünyayı bir uyarı dolaştı.
+Satoshi'nin coinleri hareket ediyor.
+Aralık 2009'da madenciliği yapılmış 50 bitcoin,
+neredeyse 17 yıldır ilk kez bir cüzdandan çıkmıştı.
+En büyük blockchain takip şirketlerinden biri o cüzdanı Satoshi Nakamoto'ya ait olarak etiketlemişti.
+Bitcoin'in mucidi.
+Birkaç saat içinde etiket kaldırıldı.
+Şirket, coinlerin ilk dönem madencilerinden birine ait olduğunu söyledi.
+Satoshi'ye değil.
+Yanlış alarmdı.
+Ama birkaç saat boyunca bütün piyasa nefesini tuttu.
+Çünkü blockchain'de bir yerde yaklaşık 1,1 milyon bitcoin duruyor.
+Yaklaşık 50 milyar dolar.
+2010'dan beri dokunulmamış. Herkesin görebileceği yerde.
+Ve şimdiye kadar, herkesin erişiminin dışında.
+Bu, hiç hareket etmeyen paranın hikâyesi.
+Ve ona ulaşmaya çalışan herkesin.
+Ocak 2009'da, Satoshi Nakamoto adını kullanan biri ilk Bitcoin bilgisayarını çalıştırdı.
+Ağ, aşağı yukarı her 10 dakikada bir yeni coin üretiyordu.
+Her seferinde 50 tane.
+Ve ilk yıl neredeyse başka kimse ağı çalıştırmıyordu.
+Yani ödüllerin çoğunu tek bir makine topladı.
+Blok blok, gün be gün.
+2013'te Sergio Demian Lerner adlı bir araştırmacı o ilk bloklarda bir örüntü fark etti.
+Baskın bir madencinin bıraktığı bir parmak izi.
+Patoshi örüntüsü olarak bilinmeye başladı.
+Ve yaklaşık 1,1 milyon coine işaret ediyordu.
+Kimse bunların Satoshi'ye ait olduğunu kanıtlayamaz.
+Ama blockchain'i inceleyenlerin neredeyse hepsi öyle olduğuna inanıyor.
+O dönemden yalnızca bir transfer meşhur.
+Ocak 2009'da Satoshi, Hal Finney adlı bir programcıya 10 coin gönderdi.
+Bitcoin tarihindeki ilk kişiden kişiye ödemeydi.
+Bir test.
+Ondan sonra büyük yığın öylece orada kaldı.
+Bugünkü fiyatlarla yaklaşık 50 milyar dolar.
+Bu, onu kontrol eden kişiyi dünyanın en zenginleri arasına sokardı.
+Tek bir coin bile harcanmadan.
+12 Aralık 2010'da Satoshi bir Bitcoin forumunda son kez yazdı.
+Yazılımın yeni bir sürümü hakkında teknik bir not.
+Gitmekle ilgili tek kelime yok.
+Birkaç ay sonra, Nisan 2011'de,
+Mike Hearn adlı bir geliştirici bir e-posta aldı.
+Şöyle diyordu: "Başka işlere geçtim.
+Gavin ve diğerleriyle emin ellerde."
+Sonra sessizlik. 15 yılı aşkın süredir.
+Röportaj yok. Fotoğraf yok.
+İmzalı mesaj yok.
+Büyük yığından tek bir coin bile hareket etmedi.
+Geriye üç ihtimal kalıyor.
+Kişi artık yok. Anahtarlar artık yok.
+Ya da ikisi de hâlâ bir yerde, bekliyor.
+Hangisi olduğunu kimse bilmiyor.
+Ve bu serveti bu kadar tuhaf yapan da tam olarak bu belirsizlik.
+Çünkü sahibini bulamazsanız, insanlar birini sahip ilan etmeye çalışır.
+2014'te Newsweek, Dorian Nakamoto adlı Kaliforniyalı bir mühendisi kapağına taşıdı.
+O, konuyla hiçbir ilgisi olmadığını söyledi.
+Yıllar içinde gazeteciler uzun bir kriptograf ve geliştirici listesi öne sürdü.
+Adı geçen yaşayan herkes bunu reddetti.
+İsimlerden ikisi, Hal Finney ve Len Sassaman,
+hakkındaki teoriler ortaya çıkmadan önce öldü.
+Hiçbir zaman anahtar gösterilmedi.
+Nisan'da bir New York Times araştırması İngiliz kriptograf Adam Back'i işaret etti.
+O bunu reddetti.
+Bu ay viral bir paylaşım başka bir geliştiricinin, David Schwartz'ın adını verdi.
+O da reddetti.
+Paylaşımın atfedildiği yayıncı da paylaşımın sahte olduğunu söyledi.
+Bunu mahkemede kanıtlamaya çalışan tek bir adam oldu.
+Craig Wright adlı Avustralyalı bir bilgisayar bilimci yıllarca Satoshi olduğunu söyledi.
+2024'te Londra'daki Yüksek Mahkeme'den bir yargıç, onun Satoshi olmadığına hükmetti.
+Bitcoin makalesini onun yazmadığına.
+Yargıç, Wright'ın kapsamlı ve tekrar tekrar yalan söylediğini
+ve büyük ölçekte belge sahteciliği yaptığını tespit etti.
+Aynı yılın ilerleyen aylarında, yeni davalarda aynı iddiayı sürdürdü.
+2 yıl ertelenmiş 12 ay hapis cezası aldı.
+Ve hiçbirinin geçemediği basit bir test var.
+İlk bloklardan bir coin taşımak.
+Ya da orijinal anahtarlarla bir mesaj imzalamak.
+Kimse yapmadı.
+Coinleri kimse sahiplenmezse, başkası alabilir mi?
+2026'da biri denedi. New York'taki bir mahkeme salonunda.
+Kendine Noah Doe diyen bir davacı, Wyoming'den iki küçük şirketle birlikte,
+bir yargıçtan kendilerine 39.000'den fazla eski Bitcoin adresi verilmesini istedi.
+Bu adreslerin içinde: yaklaşık 3,7 milyon coin.
+Galaxy Research'ün sayımına göre, Satoshi'yle ilişkilendirilenler de dahil.
+Gerekçeleri, New York'un kayıp eşya yasasıydı.
+Trende unutulan bir cüzdan için geçerli olan türden bir yasa.
+Coinleri bulduklarını,
+polise bildirdiklerini ve kimsenin çıkıp sahip çıkmadığını söylediler.
+Yani artık coinler onların olmalıydı.
+Dilekçelerinde her adrese 10 dolardan az değer biçtiler.
+Kendisi de bitcoin sahibi olan avukat Ian Cohen, buna karşı çıkmak için ücretsiz olarak davaya dahil oldu.
+Argümanı basitti.
+Salt hareketsizlik, ne kadar uzun sürerse sürsün, terk etmek değildir.
+Haziran'da yargıç davayı durdurdu.
+Sonra blockchain kendi cevabını verdi.
+Sözde kayıp adreslerden onlarcası coin taşımaya başladı.
+Temmuz'da davacılar bunlardan 44'ünü sessizce listeden çıkardı.
+Sahiplerinin hiçbir şey kaybetmediği belliydi.
+Kamuya açık belgelere göre dava hâlâ sonuçlanmadı.
+Ve bu yüzden tek bir coin bile el değiştirmedi.
+Mahkeme coinlere ulaşamıyor.
+Ama ikinci bir tehdit var.
+Ve bunun bir yargıca ihtiyacı yok.
+Bitcoin, bugünün bilgisayarlarının kıramadığı bir tür matematikle korunuyor.
+Yeterince büyük bir kuantum bilgisayar, teoride, bir gün kırabilir.
+Ve Satoshi'nin coinleri en eski adres türünde duruyor.
+Açık anahtarını bütün dünyaya gösteren türde.
+Bugün kimse onları kıramaz.
+Ama o gün bir gelirse,
+blockchain'deki en büyük ödül herkesin gözü önünde duruyor.
+Bu yüzden Haziran'da Binance'in kurucusu
+Changpeng Zhao bir podcast'te bir fikir ortaya attı.
+Bitcoin'i kuantum bilgisayarlara dayanacak şekilde güncellemek.
+Herkese coinlerini taşıması için 6 ila 12 ay vermek.
+Ve Satoshi'nin coinleri hâlâ hareket etmezse,
+topluluk onları dondurmaya karar verebilir.
+Bunun kendi kararı olmadığını söyledi.
+Ama fikir Bitcoin dünyasını ikiye böldü.
+Kimilerine göre herhangi birinin coinlerini dondurmak, Bitcoin'in verdiği tek sözü bozar.
+Kimilerine göre 50 milyar doları ilk kuantum hırsızına bırakmak daha kötü.
+BIP-361 adlı bir öneri taslağı zaten var,
+eski imzaları bir son tarihten sonra sona erdirecek.
+Bu bir taslak. Hiçbir şey kabul edilmedi.
+Ve 3 Aralık'ta tanınmış dokuz Bitcoin geliştiricisi kuantum sonrası imzaları en büyük öncelikleri yaptı.
+İlk taslakların Ocak sonuna kadar hazır olması bekleniyor.
+Bunlardan herhangi birinin kabul edilip edilmeyeceği, Bitcoin'i çalıştıran insanlara bağlı.
+Onlara değil. Satoshi'ye de değil.
+Bu da bizi 5 Aralık'a geri getiriyor.
+O sabah hareket eden coinler Satoshi'nin değildi.
+Ama aynı dönemden geliyorlardı.
+3 Aralık'tan beri, 50 coinlik 130'dan fazla eski ödül hareket etmişti.
+Takipçilere göre çoğu tek bir ilk dönem madencisinden.
+O ilk yıllardan biri anahtarlara hâlâ sahipti.
+17 yıl sonra.
+İnsanların büyük yığını merak etmesine yol açan da bu.
+20 Aralık'ta Adam Back, Satoshi'nin coinleri taşıyacağını düşündüğünü yazdı.
+Onun öldüğü ya da anahtarlarını yaktığı fikrine saf spekülasyon dedi.
+Bir gün sonra kendi tahminine de spekülasyon dedi.
+Ama 2027'yi işaret etti,
+daha güvenli bir adres türünün gelebileceği yılı, bir tür test olarak.
+Coinler bir gün hareket edecekse, o an olabilir.
+Hareket ederlerse, dünya birinin anahtarlara hâlâ sahip olduğunu öğrenir.
+Etmezlerse, soru zorlaşır.
+Dondurmak mı, yoksa kilidi ilk kıran kişiye bırakmak mı.
+Yani, Aralık sonu itibarıyla.
+En eski bloklardaki bir örüntüyle Satoshi'ye bağlanan yaklaşık 1,1 milyon bitcoin.
+Takipçilere göre 2010'dan beri dokunulmamış.
+Onları sahiplenen tek adam, bir mahkeme tarafından sahtekâr ilan edildi.
+Adı geçen diğer herkes reddetti.
+Onları almaya çalışan bir dava tıkandı.
+Onları dondurma planı hâlâ sadece bir tartışma.
+Ve her şeyi çözebilecek tek kişi 2011'den beri tek kelime etmedi.
+50 milyar dolar. Herkesin gözü önünde.
+Ve kimse ona dokunamıyor.
+Burası Siphon Files.
+Bu videodaki her iddianın kaynağı açıklamada.

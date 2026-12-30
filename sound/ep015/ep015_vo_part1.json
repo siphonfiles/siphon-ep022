@@ -1,0 +1,142 @@
+[
+ {
+  "id": "t1",
+  "text": "At five past eight in the evening, on the twenty-ninth of October, 2026, five wallets inside the world's biggest crypto exchange started sending money out.",
+  "seed": 1
+ },
+ {
+  "id": "t2",
+  "text": "In four minutes, two hundred and thirty-three million XRP were gone.",
+  "seed": 1
+ },
+ {
+  "id": "t3",
+  "text": "By midnight, the total was about six point three billion dollars. The largest crypto theft ever recorded. More than four times the record before it.",
+  "seed": 1
+ },
+ {
+  "id": "t4",
+  "text": "Binance told its customers they would not lose a cent. And it paid the bill itself.",
+  "seed": 1
+ },
+ {
+  "id": "t5",
+  "text": "But six billion dollars doesn't just vanish. It has to go somewhere.",
+  "seed": 1
+ },
+ {
+  "id": "t6",
+  "text": "Two months later, part of it is still moving. So where did the money go?",
+  "seed": 1
+ },
+ {
+  "id": "t6b",
+  "text": "This is the story of that money, hop by hop. From a fake job interview, to a frozen fortune, to a pile of bitcoin nobody has touched.",
+  "seed": 1
+ },
+ {
+  "id": "a1",
+  "text": "It didn't start with a broken lock. It started with a job offer.",
+  "seed": 1
+ },
+ {
+  "id": "a1b",
+  "text": "Actually, the first warning came months earlier. In June, another Binance engineer, looking for an AI coding tool, downloaded a poisoned installer.",
+  "seed": 1
+ },
+ {
+  "id": "a1c",
+  "text": "Security caught it. They replaced his laptop and changed his passwords. But his team was still in the sights of the same people.",
+  "seed": 1
+ },
+ {
+  "id": "a2",
+  "text": "In September, a Binance engineer was approached on a job platform by someone calling himself a project director.",
+  "seed": 1
+ },
+ {
+  "id": "a3",
+  "text": "There was a video interview with a friendly recruiter. Then a second one, with the CEO of a company that didn't exist.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "At the end, he was given a test. Download this project, and run it. He did. On his work computer.",
+  "seed": 1
+ },
+ {
+  "id": "a5",
+  "text": "The setup script quietly swapped one of his tools for a copy. The copy called home to the attackers.",
+  "seed": 1
+ },
+ {
+  "id": "a5b",
+  "text": "That tool is one developers use every day. Nobody looks at it twice.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "Binance says its security software never saw it.",
+  "seed": 1
+ },
+ {
+  "id": "a7",
+  "text": "That year, Binance says it had stopped fifty-seven attacks it linked to North Korea. This one got through.",
+  "seed": 1
+ },
+ {
+  "id": "a8",
+  "text": "On the twentieth of October, from that one laptop, the attackers used an internal AI tool to take over two more engineers.",
+  "seed": 1
+ },
+ {
+  "id": "a9",
+  "text": "One of them held a token that could launch new software inside the wallet system.",
+  "seed": 1
+ },
+ {
+  "id": "a10",
+  "text": "Nine days later, they used it.",
+  "seed": 1
+ },
+ {
+  "id": "b1",
+  "text": "On the evening of the twenty-ninth, the attackers logged into an engineer's computer, launched their own program, and pointed it at the service that signs Binance's transactions.",
+  "seed": 1
+ },
+ {
+  "id": "b1b",
+  "text": "They had been inside that machine for almost three hours before the first coin moved.",
+  "seed": 1
+ },
+ {
+  "id": "b2",
+  "text": "Then the transfers began. XRP first. Then Solana, Optimism, and eighteen thousand two hundred and seventy bitcoin.",
+  "seed": 1
+ },
+ {
+  "id": "b3",
+  "text": "Binance's alarms went off. Withdrawals were stopped. And the money kept leaving.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "Because the attackers had done something cleverer than stealing a key.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "Using a recent Ethereum feature, they had quietly given their own program the right to act for one of Binance's wallets.",
+  "seed": 1
+ },
+ {
+  "id": "b6",
+  "text": "Think of it as a spare key, cut and hidden on the blockchain itself. Shutting the front door didn't remove it.",
+  "seed": 1
+ },
+ {
+  "id": "b6b",
+  "text": "To set it up, they had signed fifty transactions in a row. Each one looked like routine work.",
+  "seed": 1
+ }
+]

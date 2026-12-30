@@ -1,0 +1,668 @@
+1
+00:00:00,600 --> 00:00:01,336
+August 2014.
+
+2
+00:00:01,336 --> 00:00:04,095
+Two people are planning a new cryptocurrency.
+
+3
+00:00:04,095 --> 00:00:07,284
+One of them writes an email about how it should end.
+
+4
+00:00:07,644 --> 00:00:09,314
+She calls it the exit strategy.
+
+5
+00:00:09,314 --> 00:00:11,522
+And the first option on her list is this.
+
+6
+00:00:11,882 --> 00:00:14,278
+Take the money and run, and blame someone else.
+
+7
+00:00:14,638 --> 00:00:17,811
+Three years later, she got on a flight from Sofia to Athens,
+
+8
+00:00:17,811 --> 00:00:19,344
+and she was never seen again.
+
+9
+00:00:19,704 --> 00:00:23,835
+By then, people around the world had put more than $4 billion into her coin.
+
+10
+00:00:24,195 --> 00:00:29,328
+So far, American prosecutors have about $40 million of it ready to give back.
+
+11
+00:00:29,328 --> 00:00:30,995
+Roughly $1 in every $100.
+
+12
+00:00:31,355 --> 00:00:33,436
+This is the story of where the rest went.
+
+13
+00:00:38,686 --> 00:00:41,850
+The woman who wrote that email was Ruja Ignatova.
+
+14
+00:00:41,850 --> 00:00:43,271
+Doctor Ruja, on stage.
+
+15
+00:00:43,271 --> 00:00:45,144
+The Cryptoqueen, to her fans.
+
+16
+00:00:45,504 --> 00:00:50,536
+She had a doctorate in law, and a company in Sofia, Bulgaria, called OneCoin.
+
+17
+00:00:50,896 --> 00:00:54,518
+Her co-founder was a Swedish British salesman named Sebastian Greenwood.
+
+18
+00:00:54,878 --> 00:00:56,091
+The pitch was simple.
+
+19
+00:00:56,091 --> 00:00:58,113
+Bitcoin had made early buyers rich.
+
+20
+00:00:58,113 --> 00:00:59,846
+OneCoin would be the next one.
+
+21
+00:00:59,846 --> 00:01:01,810
+Some called it the Bitcoin killer.
+
+22
+00:01:02,170 --> 00:01:03,849
+You didn't buy the coin directly.
+
+23
+00:01:03,849 --> 00:01:06,901
+You bought an education package, and the coins came with it.
+
+24
+00:01:07,261 --> 00:01:09,880
+And then you were paid for bringing in the next buyer.
+
+25
+00:01:09,880 --> 00:01:10,995
+And the one after that.
+
+26
+00:01:11,355 --> 00:01:13,098
+On a screen, your coins grew.
+
+27
+00:01:13,098 --> 00:01:15,562
+The price only ever seemed to go one way.
+
+28
+00:01:15,922 --> 00:01:19,793
+But a real cryptocurrency keeps a public record that anyone can check.
+
+29
+00:01:19,793 --> 00:01:21,120
+OneCoin didn't have one.
+
+30
+00:01:21,480 --> 00:01:24,531
+Prosecutors say the price was simply set by the company.
+
+31
+00:01:24,531 --> 00:01:28,345
+In one email, she talked about simulating ups and downs, to look real.
+
+32
+00:01:28,705 --> 00:01:31,538
+Privately, the founders had a name for their product.
+
+33
+00:01:31,538 --> 00:01:32,180
+Trashy coin.
+
+34
+00:01:32,540 --> 00:01:35,054
+In another email, she put it even more plainly.
+
+35
+00:01:35,054 --> 00:01:36,980
+They weren't really mining anything.
+
+36
+00:01:36,980 --> 00:01:38,960
+They were just telling people things.
+
+37
+00:01:39,320 --> 00:01:40,846
+Nobody could trace their money.
+
+38
+00:01:40,846 --> 00:01:43,259
+And nobody could spend a single coin on anything.
+
+39
+00:01:45,759 --> 00:01:47,409
+None of that slowed it down.
+
+40
+00:01:47,409 --> 00:01:49,472
+It ran on people recruiting people.
+
+41
+00:01:49,472 --> 00:01:51,063
+Friends selling to friends.
+
+42
+00:01:51,063 --> 00:01:52,772
+Families selling to families.
+
+43
+00:01:53,132 --> 00:01:54,505
+Then came the big events.
+
+44
+00:01:54,505 --> 00:01:58,788
+Ruja on stage, under the lights, promising a coin that would change the world.
+
+45
+00:01:59,148 --> 00:02:02,507
+In just two years, from late 2014 to late 2016,
+
+46
+00:02:02,507 --> 00:02:05,438
+the company took in more than $4 billion.
+
+47
+00:02:05,798 --> 00:02:10,007
+According to the court filings, nearly $3 billion of that was counted as profit.
+
+48
+00:02:10,367 --> 00:02:13,660
+Greenwood alone took a cut of the sales every month.
+
+49
+00:02:13,660 --> 00:02:15,623
+By the end, about $300 million.
+
+50
+00:02:15,983 --> 00:02:17,405
+In one message to her brother,
+
+51
+00:02:17,405 --> 00:02:19,822
+Greenwood called the people buying the coin idiots.
+
+52
+00:02:20,182 --> 00:02:22,322
+Millions of people. Real money in.
+
+53
+00:02:22,322 --> 00:02:23,833
+Numbers on a screen out.
+
+54
+00:02:24,193 --> 00:02:25,901
+And a promise that, any day now,
+
+55
+00:02:25,901 --> 00:02:30,011
+the coin would be listed on a real exchange, where you could finally sell it.
+
+56
+00:02:30,371 --> 00:02:33,573
+Inside, one of her emails set out the goals for the price.
+
+57
+00:02:33,573 --> 00:02:36,002
+Always close the day high. Build confidence.
+
+58
+00:02:36,362 --> 00:02:37,613
+That day never came.
+
+59
+00:02:37,973 --> 00:02:40,569
+Because you can't list a coin that doesn't really exist.
+
+60
+00:02:40,929 --> 00:02:45,323
+In 2014 she had written to Greenwood that this might not be something to be proud of.
+
+61
+00:02:45,323 --> 00:02:48,166
+Except in private, she added, when they made the money.
+
+62
+00:02:50,666 --> 00:02:54,265
+By 2017, investigators in several countries were closing in.
+
+63
+00:02:54,625 --> 00:02:58,038
+In India, police had already arrested 18 people for selling it.
+
+64
+00:02:58,398 --> 00:03:04,653
+On 12 October, a court in New York quietly charged Ruja Ignatova with fraud and money laundering.
+
+65
+00:03:04,653 --> 00:03:06,201
+The charges were sealed.
+
+66
+00:03:06,561 --> 00:03:08,942
+The FBI believes she may have been tipped off.
+
+67
+00:03:09,302 --> 00:03:11,394
+Thirteen days later, on the 25th,
+
+68
+00:03:11,394 --> 00:03:15,133
+she boarded an ordinary budget flight from Sofia to Athens.
+
+69
+00:03:15,493 --> 00:03:16,150
+She landed.
+
+70
+00:03:16,150 --> 00:03:18,959
+And that is the last confirmed sighting of her.
+
+71
+00:03:19,319 --> 00:03:20,638
+No arrest. No body.
+
+72
+00:03:20,638 --> 00:03:23,207
+No bank transfer anyone could follow.
+
+73
+00:03:23,207 --> 00:03:24,387
+She just stopped.
+
+74
+00:03:24,747 --> 00:03:27,097
+Back in Sofia, her company kept selling.
+
+75
+00:03:27,097 --> 00:03:30,270
+Her younger brother, Konstantin, stepped up to run it.
+
+76
+00:03:30,630 --> 00:03:34,581
+He told investors the coin was real, and that a public launch was coming.
+
+77
+00:03:34,581 --> 00:03:37,017
+Prosecutors later said none of that was true.
+
+78
+00:03:37,377 --> 00:03:39,155
+The coins kept going on sale.
+
+79
+00:03:39,155 --> 00:03:40,687
+The money kept coming in.
+
+80
+00:03:41,047 --> 00:03:44,045
+And the question the rest of this video is about is simple.
+
+81
+00:03:44,045 --> 00:03:45,061
+Where did it all go?
+
+82
+00:03:47,561 --> 00:03:49,389
+Most of it, nobody can point to.
+
+83
+00:03:49,389 --> 00:03:52,646
+But some trails were followed all the way to a courtroom.
+
+84
+00:03:53,006 --> 00:03:55,568
+The biggest runs through a man named Mark Scott.
+
+85
+00:03:55,568 --> 00:03:57,649
+A partner at a large American law firm.
+
+86
+00:03:58,009 --> 00:04:02,575
+In 2016, he set up a set of investment funds in the British Virgin Islands.
+
+87
+00:04:02,575 --> 00:04:04,523
+He called them the Fenero funds.
+
+88
+00:04:04,883 --> 00:04:08,787
+On paper, the money inside came from wealthy European families.
+
+89
+00:04:09,147 --> 00:04:14,598
+In reality, according to the jury, it was about $400 million of OneCoin money.
+
+90
+00:04:14,958 --> 00:04:18,113
+The funds made the money look like a respectable investment.
+
+91
+00:04:18,113 --> 00:04:19,007
+Then it moved on.
+
+92
+00:04:19,367 --> 00:04:21,937
+Scott was paid more than $50 million for it.
+
+93
+00:04:22,297 --> 00:04:24,625
+He bought a yacht. Luxury cars.
+
+94
+00:04:24,625 --> 00:04:25,977
+Houses by the sea.
+
+95
+00:04:26,337 --> 00:04:28,887
+A 57-foot yacht. Homes on Cape Cod.
+
+96
+00:04:28,887 --> 00:04:32,529
+All paid for, prosecutors said, with Ruja's money.
+
+97
+00:04:32,889 --> 00:04:33,811
+A second trail.
+
+98
+00:04:33,811 --> 00:04:36,025
+A businessman named Gilbert Armenta.
+
+99
+00:04:36,025 --> 00:04:37,316
+Her former boyfriend.
+
+100
+00:04:37,676 --> 00:04:41,272
+He admitted laundering about $300 million of OneCoin money.
+
+101
+00:04:41,632 --> 00:04:42,095
+A third.
+
+102
+00:04:42,095 --> 00:04:44,815
+The company's own head of legal and compliance,
+
+103
+00:04:44,815 --> 00:04:46,841
+the person meant to keep it honest.
+
+104
+00:04:47,201 --> 00:04:50,855
+Prosecutors say she arranged the transfer of $110 million.
+
+105
+00:04:51,215 --> 00:04:53,394
+And when Scott was arrested in 2018,
+
+106
+00:04:53,394 --> 00:04:57,026
+prosecutors say she panicked, and started burning documents.
+
+107
+00:04:57,386 --> 00:04:59,025
+And then there were the homes.
+
+108
+00:04:59,025 --> 00:05:02,413
+Two flats in London, registered to the woman who had vanished.
+
+109
+00:05:02,773 --> 00:05:07,274
+Add up the amounts named in these court cases, and you reach about $1 billion.
+
+110
+00:05:07,634 --> 00:05:08,777
+Out of more than four.
+
+111
+00:05:11,277 --> 00:05:13,260
+The people around her were not so lucky.
+
+112
+00:05:13,620 --> 00:05:17,202
+Greenwood was arrested at his home on a Thai island in 2018.
+
+113
+00:05:17,202 --> 00:05:18,276
+He pleaded guilty.
+
+114
+00:05:18,636 --> 00:05:22,577
+In 2023, a judge in New York gave him 20 years in prison,
+
+115
+00:05:22,577 --> 00:05:25,342
+and ordered him to forfeit $300 million.
+
+116
+00:05:25,702 --> 00:05:27,786
+I destroyed my life, he told the court,
+
+117
+00:05:27,786 --> 00:05:30,084
+and caused irreparable harm to many others.
+
+118
+00:05:30,444 --> 00:05:32,861
+Mark Scott was convicted at trial.
+
+119
+00:05:32,861 --> 00:05:34,638
+In 2024, he got 10 years.
+
+120
+00:05:34,998 --> 00:05:37,095
+Prosecutors had asked for 17.
+
+121
+00:05:37,455 --> 00:05:39,414
+Gilbert Armenta. 5 years.
+
+122
+00:05:39,414 --> 00:05:41,451
+The head of compliance. 4.
+
+123
+00:05:41,811 --> 00:05:45,715
+Her brother cooperated with prosecutors, and testified against Scott.
+
+124
+00:05:45,715 --> 00:05:48,600
+He walked free with the time he had already served.
+
+125
+00:05:48,960 --> 00:05:49,808
+And the victims?
+
+126
+00:05:49,808 --> 00:05:53,996
+Prosecutors said most of them would probably never get any of their money back.
+
+127
+00:05:54,356 --> 00:05:59,159
+In April this year, the Justice Department finally opened a claims process.
+
+128
+00:05:59,159 --> 00:06:03,193
+About $40 million, for people who bought between 2014 and 2019.
+
+129
+00:06:03,553 --> 00:06:07,122
+In Germany, prosecutors sold the two London flats.
+
+130
+00:06:07,122 --> 00:06:10,048
+About €10 million, set aside for victims.
+
+131
+00:06:10,408 --> 00:06:13,515
+$50 million, give or take. Against $4 billion.
+
+132
+00:06:16,015 --> 00:06:18,791
+Which leaves the one person who knows where the rest is.
+
+133
+00:06:19,151 --> 00:06:23,680
+In 2022, the FBI put Ruja Ignatova on its Ten Most Wanted list.
+
+134
+00:06:23,680 --> 00:06:26,700
+Only the 11th woman in the list's history.
+
+135
+00:06:27,060 --> 00:06:30,734
+Europol had already added her to Europe's most wanted list that spring.
+
+136
+00:06:31,094 --> 00:06:35,494
+Two years later, the American government raised the reward to $5 million.
+
+137
+00:06:35,854 --> 00:06:39,034
+The FBI says she may be travelling on a German passport.
+
+138
+00:06:39,034 --> 00:06:41,248
+To the Emirates, to Russia, to Germany,
+
+139
+00:06:41,248 --> 00:06:43,633
+to Greece, or somewhere in Eastern Europe.
+
+140
+00:06:43,993 --> 00:06:45,887
+Germany has filed its own charges.
+
+141
+00:06:45,887 --> 00:06:46,778
+So has Bulgaria.
+
+142
+00:06:46,778 --> 00:06:49,842
+Both cases are waiting for a defendant who isn't there.
+
+143
+00:06:50,202 --> 00:06:51,659
+There's a darker theory.
+
+144
+00:06:51,659 --> 00:06:57,793
+In 2023, a Bulgarian investigative outlet published police documents claiming she was killed in 2018.
+
+145
+00:06:58,153 --> 00:06:59,879
+But the documents were unsigned.
+
+146
+00:06:59,879 --> 00:07:01,606
+The source was reportedly drunk.
+
+147
+00:07:01,606 --> 00:07:03,710
+And no authority has ever confirmed it.
+
+148
+00:07:04,070 --> 00:07:07,637
+As of this video, the FBI still lists her as wanted.
+
+149
+00:07:07,637 --> 00:07:10,244
+Alive, as far as the law is concerned.
+
+150
+00:07:10,604 --> 00:07:13,377
+Maybe she's living somewhere under a new name.
+
+151
+00:07:13,377 --> 00:07:15,366
+Maybe she's gone. Nobody can say.
+
+152
+00:07:15,726 --> 00:07:19,140
+And wherever she is, the missing billions are somewhere too.
+
+153
+00:07:22,240 --> 00:07:24,276
+So, as of the end of December.
+
+154
+00:07:24,276 --> 00:07:25,905
+More than $4 billion in.
+
+155
+00:07:26,265 --> 00:07:28,364
+Roughly $1 billion traced in court.
+
+156
+00:07:28,364 --> 00:07:31,062
+About $50 million on its way back to victims.
+
+157
+00:07:31,422 --> 00:07:32,819
+Her partner, the lawyer,
+
+158
+00:07:32,819 --> 00:07:36,137
+the ex-boyfriend and the compliance chief, all sentenced.
+
+159
+00:07:36,137 --> 00:07:37,185
+Her brother, free.
+
+160
+00:07:37,185 --> 00:07:39,921
+And the founder, missing for more than 9 years.
+
+161
+00:07:40,281 --> 00:07:41,675
+And an email from 2014,
+
+162
+00:07:41,675 --> 00:07:45,312
+which laid out the plan before the first coin was ever sold.
+
+163
+00:07:45,672 --> 00:07:48,070
+Take the money. Run. Blame someone else.
+
+164
+00:07:48,430 --> 00:07:51,932
+Nine years on, only one part of that plan is certain.
+
+165
+00:07:51,932 --> 00:07:52,461
+She ran.
+
+166
+00:07:52,821 --> 00:07:53,954
+This is Siphon Files.
+
+167
+00:07:53,954 --> 00:07:56,974
+Every claim in this video is sourced in the description.
+

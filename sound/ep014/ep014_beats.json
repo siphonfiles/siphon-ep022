@@ -1,0 +1,530 @@
+[
+ {
+  "id": "t1",
+  "kind": "vo",
+  "text": "On the eighth of November, 2022, the head of one of the world's biggest crypto exchanges sent his staff a short message.",
+  "src": "S8"
+ },
+ {
+  "id": "t2",
+  "kind": "vo",
+  "text": "In the last seventy-two hours, he wrote, customers had pulled out roughly six billion dollars.",
+  "src": "S8"
+ },
+ {
+  "id": "t3",
+  "kind": "vo",
+  "text": "The rest of them never got the chance. Withdrawals stopped. Three days later, FTX was bankrupt.",
+  "src": "S8, S2"
+ },
+ {
+  "id": "t4",
+  "kind": "vo",
+  "text": "Customers of its main exchange were short about eight point seven billion dollars.",
+  "src": "S3"
+ },
+ {
+  "id": "t5",
+  "kind": "vo",
+  "text": "Here's the strange part. Today, most of those customers have been paid back more than a hundred per cent.",
+  "src": "S12"
+ },
+ {
+  "id": "t5b",
+  "kind": "vo",
+  "text": "And yet many of them will tell you they lost most of what they had.",
+  "src": "S17"
+ },
+ {
+  "id": "t6",
+  "kind": "vo",
+  "text": "So where did the eight billion actually go? And where did the money that came back come from?",
+  "src": null
+ },
+ {
+  "id": "c0",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "WHERE DID FTX'S $8 BILLION GO?"
+ },
+ {
+  "id": "c1",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "1 \u00b7 THE BACK DOOR"
+ },
+ {
+  "id": "a1",
+  "kind": "vo",
+  "text": "FTX was run by Sam Bankman-Fried. He also owned a trading firm called Alameda Research.",
+  "src": "S4"
+ },
+ {
+  "id": "a2",
+  "kind": "vo",
+  "text": "In public, he said the two were kept apart. Alameda was a customer like any other.",
+  "src": "S4, S5"
+ },
+ {
+  "id": "a3",
+  "kind": "vo",
+  "text": "In the code, it wasn't. His co-founder, Gary Wang, later testified that in 2019, Bankman-Fried asked for a special setting.",
+  "src": "S5"
+ },
+ {
+  "id": "a4",
+  "kind": "vo",
+  "text": "It was called allow negative. It meant Alameda could keep withdrawing, even when its balance was below zero.",
+  "src": "S5"
+ },
+ {
+  "id": "a5",
+  "kind": "vo",
+  "text": "Other big traders had credit lines in the millions. Alameda's, Wang testified, was raised step by step to about sixty-five billion dollars.",
+  "src": "S5"
+ },
+ {
+  "id": "a6",
+  "kind": "vo",
+  "text": "And the money behind that credit line belonged to FTX's customers.",
+  "src": "S4"
+ },
+ {
+  "id": "a7",
+  "kind": "vo",
+  "text": "Customer cash often didn't even land at FTX. For years, deposits were sent to bank accounts controlled by Alameda.",
+  "src": "S3"
+ },
+ {
+  "id": "a7b",
+  "kind": "vo",
+  "text": "One of those accounts belonged to a company called North Dimension. By the end of 2021, it had taken in at least a billion dollars of customer deposits.",
+  "src": "S3"
+ },
+ {
+  "id": "a8",
+  "kind": "vo",
+  "text": "Picture it simply. You send a thousand dollars to buy bitcoin. Your screen shows the money, and the coin.",
+  "src": null
+ },
+ {
+  "id": "a9",
+  "kind": "vo",
+  "text": "But the money itself is already somewhere else. Working for a trading firm you never chose.",
+  "src": "S3, S6"
+ },
+ {
+  "id": "a10",
+  "kind": "vo",
+  "text": "As long as only a few customers ask for their money at the same time, nobody sees the hole.",
+  "src": null
+ },
+ {
+  "id": "c2",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "2 \u00b7 WHERE IT WENT"
+ },
+ {
+  "id": "b1",
+  "kind": "vo",
+  "text": "So what did Alameda do with it? At the trial, the people closest to Bankman-Fried laid it out.",
+  "src": "S6, S7"
+ },
+ {
+  "id": "b2",
+  "kind": "vo",
+  "text": "In 2021, he wanted the rival exchange Binance off his list of shareholders. The price was about two point one billion dollars.",
+  "src": "S6"
+ },
+ {
+  "id": "b3",
+  "kind": "vo",
+  "text": "Caroline Ellison, who ran Alameda, testified that money borrowed from FTX helped pay for it.",
+  "src": "S6"
+ },
+ {
+  "id": "b4",
+  "kind": "vo",
+  "text": "Then came the venture bets. In January 2022, he announced a two billion dollar fund, FTX Ventures.",
+  "src": "S6"
+ },
+ {
+  "id": "b5",
+  "kind": "vo",
+  "text": "According to Ellison, that money came from Alameda too.",
+  "src": "S6"
+ },
+ {
+  "id": "b6",
+  "kind": "vo",
+  "text": "Some of those bets were wild. One was five hundred million dollars in a young artificial intelligence company called Anthropic.",
+  "src": "S13"
+ },
+ {
+  "id": "b7",
+  "kind": "vo",
+  "text": "Another was a stake in the trading app Robinhood. Five hundred and forty-six million dollars, borrowed from Alameda.",
+  "src": "S14"
+ },
+ {
+  "id": "b8",
+  "kind": "vo",
+  "text": "Then there was the money that went straight to the people at the top.",
+  "src": "S2"
+ },
+ {
+  "id": "b9",
+  "kind": "vo",
+  "text": "According to the bankruptcy filings, Alameda lent Bankman-Fried one billion dollars personally.",
+  "src": "S2"
+ },
+ {
+  "id": "b10",
+  "kind": "vo",
+  "text": "Another two point three billion went to a company he controlled. Five hundred and forty-three million to his engineering chief, Nishad Singh.",
+  "src": "S2"
+ },
+ {
+  "id": "b11",
+  "kind": "vo",
+  "text": "In the Bahamas, where FTX was based, the group spent more than two hundred and forty million dollars on property. One penthouse alone cost thirty million.",
+  "src": "S3"
+ },
+ {
+  "id": "b12",
+  "kind": "vo",
+  "text": "And more than a hundred million went into American political donations, routed through so-called loans. Investigators found no sign they were ever repaid.",
+  "src": "S3"
+ },
+ {
+  "id": "b13",
+  "kind": "vo",
+  "text": "Then endorsement deals, and even a sports stadium. Nishad Singh testified that customer money went into all of it.",
+  "src": "S7"
+ },
+ {
+  "id": "c3",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "3 \u00b7 THE HOLE"
+ },
+ {
+  "id": "d1",
+  "kind": "vo",
+  "text": "Then, in the spring of 2022, the crypto market crashed.",
+  "src": "S6"
+ },
+ {
+  "id": "d2",
+  "kind": "vo",
+  "text": "Lenders who had given Alameda billions wanted it back. All at once.",
+  "src": "S6"
+ },
+ {
+  "id": "d2b",
+  "kind": "vo",
+  "text": "Crypto lenders like Genesis were calling in their loans.",
+  "src": "S6"
+ },
+ {
+  "id": "d3",
+  "kind": "vo",
+  "text": "Ellison testified that the only way to repay them was with FTX customers' money. And that Bankman-Fried told her to do it.",
+  "src": "S6"
+ },
+ {
+  "id": "d4",
+  "kind": "vo",
+  "text": "By that June, she said, Alameda owed FTX customers around nine point nine billion dollars.",
+  "src": "S6"
+ },
+ {
+  "id": "d5",
+  "kind": "vo",
+  "text": "When one lender asked for a balance sheet, she prepared seven different versions. The one they sent made the hole far harder to see.",
+  "src": "S6"
+ },
+ {
+  "id": "d6",
+  "kind": "vo",
+  "text": "According to the estate's investigators, by August 2022 the executives knew that more than eight billion dollars of customer cash was missing.",
+  "src": "S3"
+ },
+ {
+  "id": "d6b",
+  "kind": "vo",
+  "text": "In Alameda's records, part of the hole sat in an account labelled as belonging to a Korean friend. The investigators called it a sham. It showed eight point nine billion dollars.",
+  "src": "S3"
+ },
+ {
+  "id": "d7",
+  "kind": "vo",
+  "text": "They kept going. For three more months.",
+  "src": "S3"
+ },
+ {
+  "id": "d8",
+  "kind": "vo",
+  "text": "On the second of November, a news site published Alameda's balance sheet. Billions of it were in FTX's own token.",
+  "src": "S9"
+ },
+ {
+  "id": "d9",
+  "kind": "vo",
+  "text": "Four days later, Binance said it would sell all of its tokens. Customers ran for the door.",
+  "src": "S9"
+ },
+ {
+  "id": "d9b",
+  "kind": "vo",
+  "text": "On the eighth, Binance agreed to buy FTX. The next day, it walked away.",
+  "src": "S19"
+ },
+ {
+  "id": "d10",
+  "kind": "vo",
+  "text": "Six billion dollars left in three days. Then the door closed.",
+  "src": "S8"
+ },
+ {
+  "id": "d11",
+  "kind": "vo",
+  "text": "On the eleventh of November, FTX filed for bankruptcy. Bankman-Fried resigned.",
+  "src": "S2"
+ },
+ {
+  "id": "d12",
+  "kind": "vo",
+  "text": "The man brought in to clean up was John Ray, who had once done the same job at Enron. He said he had never seen such a complete failure of corporate controls.",
+  "src": "S2"
+ },
+ {
+  "id": "d12b",
+  "kind": "vo",
+  "text": "In December, Bankman-Fried was arrested in the Bahamas, and flown to New York to face charges.",
+  "src": "S1"
+ },
+ {
+  "id": "d13",
+  "kind": "vo",
+  "text": "A year later, a jury in New York convicted Bankman-Fried on all seven counts.",
+  "src": "S1"
+ },
+ {
+  "id": "d14",
+  "kind": "vo",
+  "text": "The judge gave him twenty-five years. And ordered him to forfeit eleven billion dollars.",
+  "src": "S1"
+ },
+ {
+  "id": "c4",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "4 \u00b7 THE RETURN"
+ },
+ {
+  "id": "e1",
+  "kind": "vo",
+  "text": "So now the second question. If eight billion dollars was gone, how did customers get more than a hundred per cent back?",
+  "src": null
+ },
+ {
+  "id": "e2",
+  "kind": "vo",
+  "text": "Because most of it wasn't burned. It had been spent on things. And many of those things could be sold.",
+  "src": "S10"
+ },
+ {
+  "id": "e3",
+  "kind": "vo",
+  "text": "Ray's team went after every stake, every token, every property, and anyone who had been paid with customer money.",
+  "src": "S10"
+ },
+ {
+  "id": "e4",
+  "kind": "vo",
+  "text": "The Anthropic shares were the most famous. Bought for five hundred million. Sold by the estate in 2024 for about one point three billion.",
+  "src": "S13"
+ },
+ {
+  "id": "e4b",
+  "kind": "vo",
+  "text": "If the estate had kept them, they would be worth many times that today. But a bankruptcy pays debts. It doesn't hold on to bets.",
+  "src": "S13"
+ },
+ {
+  "id": "e5",
+  "kind": "vo",
+  "text": "The Robinhood shares were seized by the Justice Department.",
+  "src": "S14"
+ },
+ {
+  "id": "e6",
+  "kind": "vo",
+  "text": "In 2024, the estate said it expected to have between fourteen point five and sixteen point three billion dollars to hand out. More than it owed.",
+  "src": "S10"
+ },
+ {
+  "id": "e6b",
+  "kind": "vo",
+  "text": "Most of it came from selling what Alameda and FTX Ventures had bought, and from lawsuits.",
+  "src": "S10"
+ },
+ {
+  "id": "e7",
+  "kind": "vo",
+  "text": "Payments started in February 2025. Then came the big round in May, and three more after it.",
+  "src": "S12"
+ },
+ {
+  "id": "e8",
+  "kind": "vo",
+  "text": "As of the end of 2026, five rounds have paid out close to eleven billion dollars.",
+  "src": "S12"
+ },
+ {
+  "id": "e9",
+  "kind": "vo",
+  "text": "On paper, customers of the main exchange are now at a hundred and five per cent. Smaller accounts, at a hundred and twenty.",
+  "src": "S12"
+ },
+ {
+  "id": "e10",
+  "kind": "vo",
+  "text": "But there's a catch. Customers weren't paid back in crypto. They were paid in dollars.",
+  "src": "S11"
+ },
+ {
+  "id": "e11",
+  "kind": "vo",
+  "text": "And the court valued every coin at its price on the day FTX went bankrupt. That was close to the bottom of the market.",
+  "src": "S11"
+ },
+ {
+  "id": "e12",
+  "kind": "vo",
+  "text": "One bitcoin was counted as sixteen thousand, eight hundred and seventy-one dollars.",
+  "src": "S11"
+ },
+ {
+  "id": "e13",
+  "kind": "vo",
+  "text": "So a customer who had one bitcoin got back about seventeen thousand seven hundred dollars. Or about twenty thousand, on a small account.",
+  "src": "S17"
+ },
+ {
+  "id": "e14",
+  "kind": "vo",
+  "text": "As we make this video, a bitcoin is worth around fifty thousand. More than twice that.",
+  "src": "S17"
+ },
+ {
+  "id": "e15",
+  "kind": "vo",
+  "text": "The paper says over a hundred per cent. For someone who held bitcoin, it's less than half.",
+  "src": "S17"
+ },
+ {
+  "id": "c5",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "5 \u00b7 THE LAST DOOR"
+ },
+ {
+  "id": "f1",
+  "kind": "vo",
+  "text": "Bankman-Fried has always argued that there was enough money all along. That FTX was short of cash, not broke.",
+  "src": "S15"
+ },
+ {
+  "id": "f2",
+  "kind": "vo",
+  "text": "The repayments, his lawyers say, prove it.",
+  "src": "S15"
+ },
+ {
+  "id": "f3",
+  "kind": "vo",
+  "text": "The courts disagree. The appeals court said customers were defrauded the moment their money was taken without their consent. Whether it came back later doesn't change that.",
+  "src": "S15"
+ },
+ {
+  "id": "f4",
+  "kind": "vo",
+  "text": "In June 2026, it upheld his conviction. He has now asked the Supreme Court to hear his case.",
+  "src": "S15"
+ },
+ {
+  "id": "f4b",
+  "kind": "vo",
+  "text": "He has also asked for a presidential pardon. The White House has said there are no plans for one.",
+  "src": "S18"
+ },
+ {
+  "id": "f5",
+  "kind": "vo",
+  "text": "The justices are due to discuss it in private on the eighth of January, 2027.",
+  "src": "S15"
+ },
+ {
+  "id": "f6",
+  "kind": "vo",
+  "text": "The others have mostly moved on. Gary Wang and Nishad Singh cooperated, and were spared prison.",
+  "src": "S16"
+ },
+ {
+  "id": "f6b",
+  "kind": "vo",
+  "text": "Ryan Salame, who ran FTX's business in the Bahamas and did not cooperate, got seven and a half years.",
+  "src": "S16"
+ },
+ {
+  "id": "f7",
+  "kind": "vo",
+  "text": "Caroline Ellison served about fourteen months, and walked free in January 2026.",
+  "src": "S16"
+ },
+ {
+  "id": "f8",
+  "kind": "vo",
+  "text": "And the payments aren't finished. The trust says more are still to come.",
+  "src": "S12"
+ },
+ {
+  "id": "c6",
+  "kind": "card",
+  "dur": 3.2,
+  "text": "STATUS AS OF 29 DECEMBER 2026\n~$10.9B paid in 5 rounds \u00b7 Supreme Court conference: 8 Jan 2027"
+ },
+ {
+  "id": "f9",
+  "kind": "vo",
+  "text": "So where did the eight billion go?",
+  "src": null
+ },
+ {
+  "id": "f10",
+  "kind": "vo",
+  "text": "Into a trading firm, a buyout, a fund, a stock, a penthouse, and a stack of loans to the people at the top.",
+  "src": "S2, S3, S6"
+ },
+ {
+  "id": "f11",
+  "kind": "vo",
+  "text": "Much of it was found, and sold. But for the customers, it came back as something smaller than what they lost.",
+  "src": "S12, S17"
+ },
+ {
+  "id": "f12",
+  "kind": "vo",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "src": null
+ },
+ {
+  "id": "c7",
+  "kind": "card",
+  "dur": 3.0,
+  "text": "SOURCES IN THE DESCRIPTION"
+ }
+]

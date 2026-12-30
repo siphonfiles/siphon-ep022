@@ -1,0 +1,635 @@
+{
+ "beats": [
+  {
+   "id": "t1",
+   "kind": "vo",
+   "start": 0.6,
+   "end": 10.091,
+   "text": "At five past eight in the evening, on the twenty-ninth of October, 2026, five wallets inside the world's biggest crypto exchange started sending money out."
+  },
+  {
+   "id": "t2",
+   "kind": "vo",
+   "start": 10.451,
+   "end": 14.431,
+   "text": "In four minutes, two hundred and thirty-three million XRP were gone."
+  },
+  {
+   "id": "t3",
+   "kind": "vo",
+   "start": 14.791,
+   "end": 23.184,
+   "text": "By midnight, the total was about six point three billion dollars. The largest crypto theft ever recorded. More than four times the record before it."
+  },
+  {
+   "id": "t4",
+   "kind": "vo",
+   "start": 23.544,
+   "end": 28.291,
+   "text": "Binance told its customers they would not lose a cent. And it paid the bill itself."
+  },
+  {
+   "id": "t5",
+   "kind": "vo",
+   "start": 28.651,
+   "end": 32.313,
+   "text": "But six billion dollars doesn't just vanish. It has to go somewhere."
+  },
+  {
+   "id": "t6",
+   "kind": "vo",
+   "start": 32.673,
+   "end": 36.597,
+   "text": "Two months later, part of it is still moving. So where did the money go?"
+  },
+  {
+   "id": "t6b",
+   "kind": "vo",
+   "start": 36.957,
+   "end": 44.552,
+   "text": "This is the story of that money, hop by hop. From a fake job interview, to a frozen fortune, to a pile of bitcoin nobody has touched."
+  },
+  {
+   "id": "c0",
+   "kind": "card",
+   "start": 44.902,
+   "end": 47.302,
+   "text": "WHERE DID THE $6.3 BILLION GO?"
+  },
+  {
+   "id": "c1",
+   "kind": "card",
+   "start": 47.652,
+   "end": 49.452,
+   "text": "1 \u00b7 THE JOB INTERVIEW"
+  },
+  {
+   "id": "a1",
+   "kind": "vo",
+   "start": 49.802,
+   "end": 53.161,
+   "text": "It didn't start with a broken lock. It started with a job offer."
+  },
+  {
+   "id": "a1b",
+   "kind": "vo",
+   "start": 53.521,
+   "end": 61.85,
+   "text": "Actually, the first warning came months earlier. In June, another Binance engineer, looking for an AI coding tool, downloaded a poisoned installer."
+  },
+  {
+   "id": "a1c",
+   "kind": "vo",
+   "start": 62.21,
+   "end": 68.744,
+   "text": "Security caught it. They replaced his laptop and changed his passwords. But his team was still in the sights of the same people."
+  },
+  {
+   "id": "a2",
+   "kind": "vo",
+   "start": 69.104,
+   "end": 74.939,
+   "text": "In September, a Binance engineer was approached on a job platform by someone calling himself a project director."
+  },
+  {
+   "id": "a3",
+   "kind": "vo",
+   "start": 75.299,
+   "end": 81.59,
+   "text": "There was a video interview with a friendly recruiter. Then a second one, with the CEO of a company that didn't exist."
+  },
+  {
+   "id": "a4",
+   "kind": "vo",
+   "start": 81.95,
+   "end": 87.848,
+   "text": "At the end, he was given a test. Download this project, and run it. He did. On his work computer."
+  },
+  {
+   "id": "a5",
+   "kind": "vo",
+   "start": 88.208,
+   "end": 93.464,
+   "text": "The setup script quietly swapped one of his tools for a copy. The copy called home to the attackers."
+  },
+  {
+   "id": "a5b",
+   "kind": "vo",
+   "start": 93.824,
+   "end": 97.682,
+   "text": "That tool is one developers use every day. Nobody looks at it twice."
+  },
+  {
+   "id": "a6",
+   "kind": "vo",
+   "start": 98.042,
+   "end": 100.763,
+   "text": "Binance says its security software never saw it."
+  },
+  {
+   "id": "a7",
+   "kind": "vo",
+   "start": 101.123,
+   "end": 106.808,
+   "text": "That year, Binance says it had stopped fifty-seven attacks it linked to North Korea. This one got through."
+  },
+  {
+   "id": "a8",
+   "kind": "vo",
+   "start": 107.168,
+   "end": 114.172,
+   "text": "On the twentieth of October, from that one laptop, the attackers used an internal AI tool to take over two more engineers."
+  },
+  {
+   "id": "a9",
+   "kind": "vo",
+   "start": 114.532,
+   "end": 118.394,
+   "text": "One of them held a token that could launch new software inside the wallet system."
+  },
+  {
+   "id": "a10",
+   "kind": "vo",
+   "start": 118.754,
+   "end": 120.293,
+   "text": "Nine days later, they used it."
+  },
+  {
+   "id": "c2",
+   "kind": "card",
+   "start": 120.643,
+   "end": 122.443,
+   "text": "2 \u00b7 FOUR HOURS"
+  },
+  {
+   "id": "b1",
+   "kind": "vo",
+   "start": 122.793,
+   "end": 131.739,
+   "text": "On the evening of the twenty-ninth, the attackers logged into an engineer's computer, launched their own program, and pointed it at the service that signs Binance's transactions."
+  },
+  {
+   "id": "b1b",
+   "kind": "vo",
+   "start": 132.099,
+   "end": 136.501,
+   "text": "They had been inside that machine for almost three hours before the first coin moved."
+  },
+  {
+   "id": "b2",
+   "kind": "vo",
+   "start": 136.861,
+   "end": 144.354,
+   "text": "Then the transfers began. XRP first. Then Solana, Optimism, and eighteen thousand two hundred and seventy bitcoin."
+  },
+  {
+   "id": "b3",
+   "kind": "vo",
+   "start": 144.714,
+   "end": 148.931,
+   "text": "Binance's alarms went off. Withdrawals were stopped. And the money kept leaving."
+  },
+  {
+   "id": "b4",
+   "kind": "vo",
+   "start": 149.291,
+   "end": 152.504,
+   "text": "Because the attackers had done something cleverer than stealing a key."
+  },
+  {
+   "id": "b5",
+   "kind": "vo",
+   "start": 152.864,
+   "end": 159.112,
+   "text": "Using a recent Ethereum feature, they had quietly given their own program the right to act for one of Binance's wallets."
+  },
+  {
+   "id": "b6",
+   "kind": "vo",
+   "start": 159.472,
+   "end": 165.322,
+   "text": "Think of it as a spare key, cut and hidden on the blockchain itself. Shutting the front door didn't remove it."
+  },
+  {
+   "id": "b6b",
+   "kind": "vo",
+   "start": 165.682,
+   "end": 170.93,
+   "text": "To set it up, they had signed fifty transactions in a row. Each one looked like routine work."
+  },
+  {
+   "id": "b7",
+   "kind": "vo",
+   "start": 171.29,
+   "end": 178.947,
+   "text": "And no single person at Binance could cancel it. The wallet needed several parties to sign. So Binance had to build a way out, on the spot."
+  },
+  {
+   "id": "b8",
+   "kind": "vo",
+   "start": 179.307,
+   "end": 184.911,
+   "text": "The last stolen transfer cleared at four minutes to midnight. Two thousand nine hundred and sixty-two ether."
+  },
+  {
+   "id": "b9",
+   "kind": "vo",
+   "start": 185.271,
+   "end": 190.078,
+   "text": "At ten past midnight, the spare key was finally destroyed. Four hours after it began."
+  },
+  {
+   "id": "c3",
+   "kind": "card",
+   "start": 190.428,
+   "end": 192.228,
+   "text": "3 \u00b7 THE RACE"
+  },
+  {
+   "id": "r1",
+   "kind": "vo",
+   "start": 192.578,
+   "end": 199.121,
+   "text": "Now the race began. More than half of what was taken wasn't bitcoin or ether. It was stablecoins. Digital dollars."
+  },
+  {
+   "id": "r2",
+   "kind": "vo",
+   "start": 199.481,
+   "end": 203.907,
+   "text": "And digital dollars have a weakness. The companies that issue them can freeze them."
+  },
+  {
+   "id": "r3",
+   "kind": "vo",
+   "start": 204.267,
+   "end": 209.017,
+   "text": "Tether froze its coins thirty-seven minutes after they landed. More than one and a half billion."
+  },
+  {
+   "id": "r4",
+   "kind": "vo",
+   "start": 209.377,
+   "end": 215.682,
+   "text": "Circle froze all eight hundred and twenty-three million of its USDC before a single coin moved."
+  },
+  {
+   "id": "r5",
+   "kind": "vo",
+   "start": 216.042,
+   "end": 224.158,
+   "text": "But in those first minutes, the attackers had already swapped about seven hundred and eighty-six million dollars of stablecoins into things nobody can freeze."
+  },
+  {
+   "id": "r6",
+   "kind": "vo",
+   "start": 224.518,
+   "end": 229.703,
+   "text": "Altogether, two point eight five billion dollars was frozen or caught. Almost half."
+  },
+  {
+   "id": "r6b",
+   "kind": "vo",
+   "start": 230.063,
+   "end": 237.837,
+   "text": "Binance's co-founder, Yi He, posted the line the market needed. User funds are safe. Binance will cover all hacking losses."
+  },
+  {
+   "id": "r6c",
+   "kind": "vo",
+   "start": 238.197,
+   "end": 244.121,
+   "text": "Within two days, Binance said it had put back ninety-eight per cent of the missing coins, out of its own pocket."
+  },
+  {
+   "id": "r7",
+   "kind": "vo",
+   "start": 244.481,
+   "end": 250.425,
+   "text": "Two days later, the FBI named the thieves. North Korea, it said. A unit it calls TraderTraitor."
+  },
+  {
+   "id": "r8",
+   "kind": "vo",
+   "start": 250.785,
+   "end": 256.426,
+   "text": "It published more than six hundred wallet addresses, and asked every crypto company in the world to block them."
+  },
+  {
+   "id": "r9",
+   "kind": "vo",
+   "start": 256.786,
+   "end": 258.474,
+   "text": "The other half was already on the run."
+  },
+  {
+   "id": "c4",
+   "kind": "card",
+   "start": 258.824,
+   "end": 260.624,
+   "text": "4 \u00b7 THE LAUNDRY"
+  },
+  {
+   "id": "d1",
+   "kind": "vo",
+   "start": 260.974,
+   "end": 268.151,
+   "text": "Six hours after the theft, a single wallet on the Tron network began paying out tiny amounts. To hundreds of brand-new addresses."
+  },
+  {
+   "id": "d2",
+   "kind": "vo",
+   "start": 268.511,
+   "end": 272.327,
+   "text": "Then thousands. About seven thousand seven hundred in the end."
+  },
+  {
+   "id": "d3",
+   "kind": "vo",
+   "start": 272.687,
+   "end": 276.567,
+   "text": "At its peak, it sent a transaction every three seconds. For two days."
+  },
+  {
+   "id": "d4",
+   "kind": "vo",
+   "start": 276.927,
+   "end": 282.465,
+   "text": "From there, the money crossed into other blockchains through bridges. Six of them, in two and a half hours."
+  },
+  {
+   "id": "d4b",
+   "kind": "vo",
+   "start": 282.825,
+   "end": 290.87,
+   "text": "A bridge locks coins on one blockchain and hands out matching coins on another. For anyone following the trail, the money suddenly changes language."
+  },
+  {
+   "id": "d5",
+   "kind": "vo",
+   "start": 291.23,
+   "end": 296.075,
+   "text": "The XRP went out through a swap service called THORChain, until THORChain kept halting it."
+  },
+  {
+   "id": "d6",
+   "kind": "vo",
+   "start": 296.435,
+   "end": 301.678,
+   "text": "The Solana was sold, bridged, and turned into bitcoin. Some ether went into Tornado Cash."
+  },
+  {
+   "id": "d6b",
+   "kind": "vo",
+   "start": 302.038,
+   "end": 308.346,
+   "text": "A privacy service called Privacy Cash took in nearly seven million dollars, and then shut its doors to new deposits."
+  },
+  {
+   "id": "d7",
+   "kind": "vo",
+   "start": 308.706,
+   "end": 310.992,
+   "text": "Then, for a while, it went quiet."
+  },
+  {
+   "id": "d8",
+   "kind": "vo",
+   "start": 311.352,
+   "end": 319.207,
+   "text": "On the seventeenth of November, it woke up. In four mornings, almost half a million ether moved. About eight hundred and sixty million dollars."
+  },
+  {
+   "id": "d9",
+   "kind": "vo",
+   "start": 319.567,
+   "end": 324.035,
+   "text": "Always in batches of twelve thousand. Always in the same early window."
+  },
+  {
+   "id": "d10",
+   "kind": "vo",
+   "start": 324.395,
+   "end": 328.364,
+   "text": "The ether was swapped into bitcoin. And the bitcoin went into coinjoins."
+  },
+  {
+   "id": "d10b",
+   "kind": "vo",
+   "start": 328.724,
+   "end": 333.378,
+   "text": "Why bitcoin? Because unlike a digital dollar, there is no company that can freeze it."
+  },
+  {
+   "id": "d11",
+   "kind": "vo",
+   "start": 333.738,
+   "end": 341.586,
+   "text": "A coinjoin is a big shared transaction. Hundreds of people put coins in, and take coins out. Afterwards, nobody can say whose coin is whose."
+  },
+  {
+   "id": "d12",
+   "kind": "vo",
+   "start": 341.946,
+   "end": 349.111,
+   "text": "By mid-December, at least fourteen thousand three hundred bitcoin from this theft had gone through them. About eight hundred and thirty million dollars."
+  },
+  {
+   "id": "d13",
+   "kind": "vo",
+   "start": 349.471,
+   "end": 357.405,
+   "text": "The blockchain analysts at Elliptic counted more than twenty-seven thousand wallets, on sixteen blockchains, and about ninety thousand transactions."
+  },
+  {
+   "id": "d14",
+   "kind": "vo",
+   "start": 357.765,
+   "end": 361.4,
+   "text": "On Tron, every dollar was moved about nine times."
+  },
+  {
+   "id": "d15",
+   "kind": "vo",
+   "start": 361.76,
+   "end": 368.901,
+   "text": "And about sixteen million dollars landed in wallets that also held money from another exchange theft this year. The Bitget hack."
+  },
+  {
+   "id": "c5",
+   "kind": "card",
+   "start": 369.251,
+   "end": 371.051,
+   "text": "5 \u00b7 WHAT'S LEFT"
+  },
+  {
+   "id": "e1",
+   "kind": "vo",
+   "start": 371.401,
+   "end": 373.252,
+   "text": "In December, the selling sped up."
+  },
+  {
+   "id": "e2",
+   "kind": "vo",
+   "start": 373.612,
+   "end": 381.748,
+   "text": "One wallet sold seventeen thousand ether in a day. Then twelve thousand. Then twenty-six thousand. Thirty-eight million dollars in twenty-four hours."
+  },
+  {
+   "id": "e3",
+   "kind": "vo",
+   "start": 382.108,
+   "end": 388.243,
+   "text": "Every batch took the same road. Ether into dollars. Dollars into bitcoin. Bitcoin into a coinjoin."
+  },
+  {
+   "id": "e4",
+   "kind": "vo",
+   "start": 388.603,
+   "end": 393.402,
+   "text": "On the fifteenth of December, that wallet still held more than a hundred and fifty thousand ether."
+  },
+  {
+   "id": "e5",
+   "kind": "vo",
+   "start": 393.762,
+   "end": 395.37,
+   "text": "And then there's the strangest part."
+  },
+  {
+   "id": "e6",
+   "kind": "vo",
+   "start": 395.73,
+   "end": 403.95,
+   "text": "The eighteen thousand two hundred and seventy bitcoin taken on the first night, worth around one and a half billion dollars that day, have not moved. Not once."
+  },
+  {
+   "id": "e7",
+   "kind": "vo",
+   "start": 404.31,
+   "end": 407.585,
+   "text": "They sit in nineteen addresses that the whole world is watching."
+  },
+  {
+   "id": "e7b",
+   "kind": "vo",
+   "start": 407.945,
+   "end": 411.64,
+   "text": "If they move, every exchange working from the FBI's list will see it."
+  },
+  {
+   "id": "e8",
+   "kind": "vo",
+   "start": 412.0,
+   "end": 417.647,
+   "text": "As far as anyone can see on the blockchain, none of the money has been confirmed as cashed out. Not yet."
+  },
+  {
+   "id": "e9",
+   "kind": "vo",
+   "start": 418.007,
+   "end": 421.824,
+   "text": "Chainalysis expects the cashing out to run well into 2027."
+  },
+  {
+   "id": "e9b",
+   "kind": "vo",
+   "start": 422.184,
+   "end": 431.637,
+   "text": "In 2025, stolen stablecoins sat in wallets linked to North Korea for more than a day before moving. This year, Chainalysis says, the average was twenty-nine minutes."
+  },
+  {
+   "id": "e10",
+   "kind": "vo",
+   "start": 431.997,
+   "end": 439.146,
+   "text": "Their count for the whole year: more than ten billion dollars stolen in crypto. About two thirds of it in this one night."
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "start": 439.506,
+   "end": 442.883,
+   "text": "And North Korea, they say, is behind roughly eight billion of it."
+  },
+  {
+   "id": "e12",
+   "kind": "vo",
+   "start": 443.243,
+   "end": 448.674,
+   "text": "Binance's customers were made whole. By the twenty-sixth of November, every withdrawal was open again."
+  },
+  {
+   "id": "e13",
+   "kind": "vo",
+   "start": 449.034,
+   "end": 452.761,
+   "text": "The bill was paid by Binance itself, out of its own reserves."
+  },
+  {
+   "id": "c6",
+   "kind": "card",
+   "start": 453.111,
+   "end": 456.311,
+   "text": "STATUS AS OF 30 DECEMBER 2026\n$2.85B frozen \u00b7 18,270 BTC unmoved \u00b7 no cash-out confirmed"
+  },
+  {
+   "id": "f1",
+   "kind": "vo",
+   "start": 456.661,
+   "end": 459.099,
+   "text": "So where did the six point three billion go?"
+  },
+  {
+   "id": "f2",
+   "kind": "vo",
+   "start": 459.459,
+   "end": 461.64,
+   "text": "Almost half was frozen within hours."
+  },
+  {
+   "id": "f3",
+   "kind": "vo",
+   "start": 462.0,
+   "end": 464.376,
+   "text": "A pile of bitcoin is sitting still, waiting."
+  },
+  {
+   "id": "f4",
+   "kind": "vo",
+   "start": 464.736,
+   "end": 470.554,
+   "text": "And the rest went through thousands of wallets, a few bridges, and a mixer that never asks whose money it is."
+  },
+  {
+   "id": "f4b",
+   "kind": "vo",
+   "start": 470.914,
+   "end": 477.62,
+   "text": "None of it needed a miracle. No blockchain was broken. What broke was one person's trust in a stranger who offered him a job."
+  },
+  {
+   "id": "f5",
+   "kind": "vo",
+   "start": 477.98,
+   "end": 481.615,
+   "text": "It all began with a job interview, and a test run on the wrong computer."
+  },
+  {
+   "id": "f6",
+   "kind": "vo",
+   "start": 481.975,
+   "end": 486.127,
+   "text": "This is Siphon Files. Every claim in this video is sourced in the description."
+  },
+  {
+   "id": "c7",
+   "kind": "card",
+   "start": 486.477,
+   "end": 489.477,
+   "text": "SOURCES IN THE DESCRIPTION"
+  }
+ ],
+ "total": 492.827
+}

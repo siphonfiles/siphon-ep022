@@ -1,0 +1,623 @@
+1
+00:00:00,600 --> 00:00:05,141
+Ngày 5 tháng 12, vào giờ ăn sáng ở châu Âu, một cảnh báo lan khắp thế giới.
+
+2
+00:00:05,141 --> 00:00:06,798
+Coin của Satoshi đang di chuyển.
+
+3
+00:00:07,158 --> 00:00:09,558
+50 bitcoin, được đào vào tháng 12 năm 2009,
+
+4
+00:00:09,558 --> 00:00:13,397
+đã rời một ví lần đầu tiên sau gần 17 năm.
+
+5
+00:00:13,757 --> 00:00:18,407
+Một trong những công ty theo dõi blockchain lớn nhất đã gắn nhãn ví đó là của Satoshi Nakamoto.
+
+6
+00:00:18,407 --> 00:00:19,620
+Người phát minh ra Bitcoin.
+
+7
+00:00:19,980 --> 00:00:21,924
+Chỉ trong vài giờ, nhãn đã bị gỡ.
+
+8
+00:00:21,924 --> 00:00:24,929
+Công ty nói số coin đó thuộc về một thợ đào thời kỳ đầu.
+
+9
+00:00:24,929 --> 00:00:25,813
+Không phải Satoshi.
+
+10
+00:00:26,173 --> 00:00:27,304
+Đó là một báo động giả.
+
+11
+00:00:27,304 --> 00:00:30,211
+Nhưng trong vài giờ, cả thị trường nín thở.
+
+12
+00:00:30,571 --> 00:00:34,971
+Bởi vì ở đâu đó trên blockchain có khoảng 1,1 triệu bitcoin.
+
+13
+00:00:34,971 --> 00:00:36,238
+Khoảng 50 tỷ đô la.
+
+14
+00:00:36,598 --> 00:00:39,621
+Nằm yên từ năm 2010. Ai cũng thấy được.
+
+15
+00:00:39,621 --> 00:00:42,493
+Và đến nay, chưa ai chạm tới được.
+
+16
+00:00:42,853 --> 00:00:45,004
+Đây là câu chuyện về số tiền chưa bao giờ dịch chuyển.
+
+17
+00:00:45,004 --> 00:00:46,617
+Và về tất cả những người đang cố chạm tới nó.
+
+18
+00:00:51,867 --> 00:00:58,041
+Tháng 1 năm 2009, một người dùng tên Satoshi Nakamoto bật chiếc máy tính Bitcoin đầu tiên.
+
+19
+00:00:58,401 --> 00:01:01,734
+Khoảng mỗi 10 phút, mạng lưới tạo ra coin mới.
+
+20
+00:01:01,734 --> 00:01:02,537
+50 coin mỗi lần.
+
+21
+00:01:02,537 --> 00:01:06,055
+Và trong năm đầu tiên, gần như không ai khác chạy nó.
+
+22
+00:01:06,415 --> 00:01:09,046
+Nên một chiếc máy duy nhất nhận phần lớn phần thưởng.
+
+23
+00:01:09,046 --> 00:01:10,975
+Khối này nối khối kia, ngày này qua ngày khác.
+
+24
+00:01:11,335 --> 00:01:16,904
+Năm 2013, nhà nghiên cứu Sergio Demian Lerner nhận ra một khuôn mẫu trong những khối đầu tiên đó.
+
+25
+00:01:16,904 --> 00:01:19,441
+Một dấu vân tay do một thợ đào áp đảo để lại.
+
+26
+00:01:19,801 --> 00:01:22,194
+Nó được gọi là khuôn mẫu Patoshi.
+
+27
+00:01:22,194 --> 00:01:24,832
+Và nó chỉ tới khoảng 1,1 triệu coin.
+
+28
+00:01:25,192 --> 00:01:27,225
+Không ai chứng minh được chúng thuộc về Satoshi.
+
+29
+00:01:27,225 --> 00:01:30,479
+Nhưng gần như mọi người nghiên cứu blockchain đều tin là vậy.
+
+30
+00:01:30,839 --> 00:01:33,700
+Chỉ có một giao dịch từ thời đó là nổi tiếng.
+
+31
+00:01:33,700 --> 00:01:38,673
+Tháng 1 năm 2009, Satoshi gửi 10 coin cho một lập trình viên tên Hal Finney.
+
+32
+00:01:39,033 --> 00:01:43,081
+Đó là khoản thanh toán giữa hai người đầu tiên trong lịch sử Bitcoin.
+
+33
+00:01:43,081 --> 00:01:43,531
+Một phép thử.
+
+34
+00:01:43,891 --> 00:01:46,518
+Sau đó, đống coin lớn cứ nằm yên ở đó.
+
+35
+00:01:46,518 --> 00:01:49,014
+Theo giá hiện nay, khoảng 50 tỷ đô la.
+
+36
+00:01:49,374 --> 00:01:53,095
+Đủ để đưa người nắm giữ nó vào hàng giàu nhất hành tinh.
+
+37
+00:01:53,095 --> 00:01:55,198
+Mà chưa từng tiêu một đồng coin nào.
+
+38
+00:01:57,698 --> 00:02:02,970
+Ngày 12 tháng 12 năm 2010, Satoshi viết trên một diễn đàn Bitcoin lần cuối cùng.
+
+39
+00:02:03,330 --> 00:02:06,022
+Một ghi chú kỹ thuật về phiên bản mới của phần mềm.
+
+40
+00:02:06,022 --> 00:02:07,140
+Không một lời nào về việc rời đi.
+
+41
+00:02:07,500 --> 00:02:09,575
+Vài tháng sau, vào tháng 4 năm 2011,
+
+42
+00:02:09,575 --> 00:02:12,505
+một lập trình viên tên Mike Hearn nhận được một email.
+
+43
+00:02:12,865 --> 00:02:15,090
+Trong đó viết: "Tôi đã chuyển sang việc khác.
+
+44
+00:02:15,090 --> 00:02:17,543
+Mọi thứ đã nằm trong tay tốt, với Gavin và mọi người."
+
+45
+00:02:17,903 --> 00:02:20,977
+Rồi im lặng. Hơn 15 năm.
+
+46
+00:02:21,337 --> 00:02:23,204
+Không phỏng vấn. Không ảnh.
+
+47
+00:02:23,204 --> 00:02:24,324
+Không tin nhắn có chữ ký.
+
+48
+00:02:24,324 --> 00:02:26,627
+Không một coin nào từ đống lớn dịch chuyển.
+
+49
+00:02:26,987 --> 00:02:28,748
+Vậy là còn ba khả năng.
+
+50
+00:02:28,748 --> 00:02:30,776
+Người đó không còn. Chìa khóa không còn.
+
+51
+00:02:30,776 --> 00:02:32,751
+Hoặc cả hai vẫn ở ngoài kia, đang chờ.
+
+52
+00:02:33,111 --> 00:02:34,202
+Không ai biết là khả năng nào.
+
+53
+00:02:34,202 --> 00:02:37,991
+Và chính sự không chắc chắn ấy khiến khối tài sản này kỳ lạ đến vậy.
+
+54
+00:02:40,491 --> 00:02:43,648
+Bởi nếu không tìm được chủ, người ta sẽ cố chỉ ra một người.
+
+55
+00:02:44,008 --> 00:02:48,976
+Năm 2014, Newsweek đưa một kỹ sư ở California tên Dorian Nakamoto lên trang bìa.
+
+56
+00:02:48,976 --> 00:02:51,245
+Ông nói mình không liên quan gì.
+
+57
+00:02:51,605 --> 00:02:56,106
+Qua nhiều năm, các nhà báo đã nêu tên một danh sách dài các nhà mật mã học và lập trình viên.
+
+58
+00:02:56,106 --> 00:02:58,249
+Mọi người còn sống bị nêu tên đều đã phủ nhận.
+
+59
+00:02:58,609 --> 00:03:01,062
+Hai trong số đó, Hal Finney và Len Sassaman,
+
+60
+00:03:01,062 --> 00:03:03,462
+đã qua đời trước khi các giả thuyết về họ xuất hiện.
+
+61
+00:03:03,462 --> 00:03:04,742
+Chưa từng có chìa khóa nào được đưa ra.
+
+62
+00:03:05,102 --> 00:03:09,823
+Tháng 4, một cuộc điều tra của New York Times chỉ vào một nhà mật mã học người Anh, Adam Back.
+
+63
+00:03:09,823 --> 00:03:10,528
+Ông phủ nhận.
+
+64
+00:03:10,888 --> 00:03:14,463
+Tháng này, một bài đăng lan truyền nêu tên một lập trình viên khác, David Schwartz.
+
+65
+00:03:14,463 --> 00:03:15,397
+Ông cũng phủ nhận.
+
+66
+00:03:15,397 --> 00:03:18,642
+Và streamer được cho là tác giả bài đăng nói nó là giả.
+
+67
+00:03:19,002 --> 00:03:21,628
+Chỉ có một người từng cố chứng minh điều đó trước tòa.
+
+68
+00:03:21,988 --> 00:03:26,571
+Một nhà khoa học máy tính người Úc tên Craig Wright nhiều năm khẳng định mình là Satoshi.
+
+69
+00:03:26,931 --> 00:03:30,520
+Năm 2024, một thẩm phán Tòa Thượng thẩm ở London phán quyết rằng ông không phải.
+
+70
+00:03:30,520 --> 00:03:33,032
+Rằng ông không viết bài báo về Bitcoin.
+
+71
+00:03:33,392 --> 00:03:36,716
+Thẩm phán kết luận Wright đã nói dối nhiều và lặp đi lặp lại
+
+72
+00:03:36,716 --> 00:03:38,690
+và làm giả tài liệu trên quy mô lớn.
+
+73
+00:03:39,050 --> 00:03:42,205
+Cuối năm đó, ông vẫn tiếp tục đưa ra tuyên bố ấy trong các vụ kiện mới.
+
+74
+00:03:42,205 --> 00:03:45,633
+Ông bị tuyên 12 tháng tù, cho hưởng án treo 2 năm.
+
+75
+00:03:45,993 --> 00:03:49,198
+Và có một phép thử đơn giản mà chưa ai trong số họ vượt qua.
+
+76
+00:03:49,198 --> 00:03:51,121
+Chuyển một coin từ những khối đầu tiên.
+
+77
+00:03:51,121 --> 00:03:53,418
+Hoặc ký một tin nhắn bằng chìa khóa gốc.
+
+78
+00:03:53,778 --> 00:03:54,730
+Chưa ai làm được.
+
+79
+00:03:57,230 --> 00:04:00,231
+Nếu không ai nhận số coin, liệu người khác có thể lấy chúng?
+
+80
+00:04:00,591 --> 00:04:04,287
+Năm 2026, có người đã thử. Tại một phòng xử án ở New York.
+
+81
+00:04:04,647 --> 00:04:08,954
+Một nguyên đơn tự xưng là Noah Doe, cùng hai công ty nhỏ ở Wyoming,
+
+82
+00:04:08,954 --> 00:04:12,695
+đề nghị thẩm phán giao cho họ hơn 39.000 địa chỉ Bitcoin cũ.
+
+83
+00:04:13,055 --> 00:04:16,375
+Bên trong các địa chỉ đó: khoảng 3,7 triệu coin.
+
+84
+00:04:16,375 --> 00:04:20,940
+Bao gồm, theo con số của Galaxy Research, số coin gắn với Satoshi.
+
+85
+00:04:21,300 --> 00:04:24,022
+Lập luận của họ là luật của New York về tài sản bị thất lạc.
+
+86
+00:04:24,022 --> 00:04:27,118
+Cùng loại luật áp dụng cho chiếc ví bỏ quên trên tàu.
+
+87
+00:04:27,478 --> 00:04:29,169
+Họ nói đã tìm thấy số coin,
+
+88
+00:04:29,169 --> 00:04:31,922
+đã báo cảnh sát, và không ai đến nhận.
+
+89
+00:04:31,922 --> 00:04:33,564
+Nên giờ số coin phải thuộc về họ.
+
+90
+00:04:33,924 --> 00:04:36,860
+Trong đơn kiện, họ định giá mỗi địa chỉ dưới 10 đô la.
+
+91
+00:04:37,220 --> 00:04:42,262
+Một luật sư có bitcoin, Ian Cohen, tham gia không lấy tiền để phản đối.
+
+92
+00:04:42,622 --> 00:04:43,888
+Lập luận của ông rất đơn giản.
+
+93
+00:04:43,888 --> 00:04:47,263
+Chỉ không hoạt động, dù lâu đến đâu, không có nghĩa là từ bỏ.
+
+94
+00:04:47,623 --> 00:04:49,773
+Tháng 6, thẩm phán tạm dừng vụ án.
+
+95
+00:04:50,133 --> 00:04:52,261
+Rồi blockchain tự trả lời.
+
+96
+00:04:52,261 --> 00:04:55,164
+Hàng chục địa chỉ được gọi là thất lạc bắt đầu chuyển coin.
+
+97
+00:04:55,524 --> 00:04:58,597
+Tháng 7, các nguyên đơn lặng lẽ rút 44 địa chỉ trong số đó.
+
+98
+00:04:58,597 --> 00:05:01,308
+Chủ của chúng rõ ràng chưa bao giờ mất gì.
+
+99
+00:05:01,668 --> 00:05:05,130
+Theo hồ sơ công khai, vụ án vẫn chưa được giải quyết.
+
+100
+00:05:05,130 --> 00:05:07,958
+Và không một coin nào đổi chủ vì nó.
+
+101
+00:05:10,458 --> 00:05:12,160
+Tòa án không chạm tới được số coin.
+
+102
+00:05:12,160 --> 00:05:13,650
+Nhưng còn một mối đe dọa thứ hai.
+
+103
+00:05:13,650 --> 00:05:15,459
+Và mối đe dọa này không cần thẩm phán.
+
+104
+00:05:15,819 --> 00:05:20,034
+Bitcoin được bảo vệ bằng một loại toán học mà máy tính ngày nay không phá được.
+
+105
+00:05:20,394 --> 00:05:24,105
+Một máy tính lượng tử đủ lớn, về lý thuyết, một ngày nào đó, có thể.
+
+106
+00:05:24,465 --> 00:05:27,355
+Và coin của Satoshi nằm trong loại địa chỉ cũ nhất.
+
+107
+00:05:27,355 --> 00:05:30,244
+Loại để lộ khóa công khai cho cả thế giới.
+
+108
+00:05:30,604 --> 00:05:32,126
+Hôm nay không ai phá được chúng.
+
+109
+00:05:32,126 --> 00:05:33,594
+Nhưng nếu ngày đó đến,
+
+110
+00:05:33,594 --> 00:05:36,964
+giải thưởng lớn nhất trên blockchain đang nằm ngay trước mắt.
+
+111
+00:05:37,324 --> 00:05:39,539
+Vì vậy vào tháng 6, nhà sáng lập Binance,
+
+112
+00:05:39,539 --> 00:05:42,386
+Changpeng Zhao, đưa ra một ý tưởng trên một podcast.
+
+113
+00:05:42,746 --> 00:05:45,308
+Nâng cấp Bitcoin để chống lại máy tính lượng tử.
+
+114
+00:05:45,308 --> 00:05:48,161
+Cho mọi người từ 6 đến 12 tháng để chuyển coin.
+
+115
+00:05:48,161 --> 00:05:50,490
+Và nếu coin của Satoshi vẫn không dịch chuyển,
+
+116
+00:05:50,490 --> 00:05:52,935
+cộng đồng có thể quyết định đóng băng chúng.
+
+117
+00:05:53,295 --> 00:05:55,113
+Ông nói đó không phải quyết định của ông.
+
+118
+00:05:55,113 --> 00:05:57,215
+Nhưng ý tưởng đó chia rẽ thế giới Bitcoin.
+
+119
+00:05:57,575 --> 00:06:01,835
+Với một số người, đóng băng coin của bất kỳ ai là phá vỡ lời hứa duy nhất của Bitcoin.
+
+120
+00:06:01,835 --> 00:06:05,915
+Với những người khác, để 50 tỷ đô la cho tên trộm lượng tử đầu tiên còn tệ hơn.
+
+121
+00:06:06,275 --> 00:06:09,400
+Đã có một bản dự thảo đề xuất, gọi là BIP-361,
+
+122
+00:06:09,400 --> 00:06:12,587
+sẽ chấm dứt các chữ ký cũ sau một thời hạn.
+
+123
+00:06:12,587 --> 00:06:15,024
+Đó chỉ là dự thảo. Chưa có gì được thông qua.
+
+124
+00:06:15,384 --> 00:06:21,492
+Và ngày 3 tháng 12, chín lập trình viên Bitcoin nổi tiếng đã đặt chữ ký hậu lượng tử làm ưu tiên hàng đầu.
+
+125
+00:06:21,492 --> 00:06:24,127
+Với các bản dự thảo đầu tiên dự kiến vào cuối tháng 1.
+
+126
+00:06:24,487 --> 00:06:28,405
+Việc có thông qua điều nào hay không là do những người vận hành Bitcoin.
+
+127
+00:06:28,405 --> 00:06:30,334
+Không phải họ. Và không phải Satoshi.
+
+128
+00:06:32,834 --> 00:06:35,013
+Điều đó đưa chúng ta trở lại ngày 5 tháng 12.
+
+129
+00:06:35,373 --> 00:06:38,170
+Số coin dịch chuyển sáng hôm đó không phải của Satoshi.
+
+130
+00:06:38,170 --> 00:06:39,858
+Nhưng chúng đến từ cùng một thời kỳ.
+
+131
+00:06:40,218 --> 00:06:44,508
+Từ ngày 3 tháng 12, hơn 130 phần thưởng 50 coin thời kỳ đầu đã dịch chuyển.
+
+132
+00:06:44,508 --> 00:06:48,128
+Phần lớn, theo các bên theo dõi, từ một thợ đào thời kỳ đầu.
+
+133
+00:06:48,488 --> 00:06:51,747
+Một người từ những năm đầu tiên ấy vẫn còn giữ chìa khóa.
+
+134
+00:06:51,747 --> 00:06:52,725
+17 năm sau.
+
+135
+00:06:53,085 --> 00:06:55,937
+Và đó là điều khiến người ta thắc mắc về đống coin lớn.
+
+136
+00:06:56,297 --> 00:07:00,745
+Ngày 20 tháng 12, Adam Back viết rằng ông nghĩ Satoshi sẽ chuyển số coin.
+
+137
+00:07:00,745 --> 00:07:05,016
+Ý kiến cho rằng Satoshi đã chết hoặc đã hủy chìa khóa, ông gọi là suy đoán thuần túy.
+
+138
+00:07:05,376 --> 00:07:08,582
+Một ngày sau, ông gọi chính dự đoán của mình cũng là suy đoán.
+
+139
+00:07:08,942 --> 00:07:10,499
+Nhưng ông chỉ tới năm 2027,
+
+140
+00:07:10,499 --> 00:07:14,426
+khi một loại địa chỉ an toàn hơn có thể ra đời, như một kiểu phép thử.
+
+141
+00:07:14,786 --> 00:07:17,776
+Nếu số coin đó có ngày dịch chuyển, đó có thể là thời điểm.
+
+142
+00:07:18,136 --> 00:07:21,502
+Nếu chúng dịch chuyển, thế giới biết rằng ai đó vẫn giữ chìa khóa.
+
+143
+00:07:21,862 --> 00:07:23,848
+Nếu không, câu hỏi càng khó hơn.
+
+144
+00:07:23,848 --> 00:07:26,828
+Đóng băng chúng, hay để lại cho kẻ đầu tiên phá được ổ khóa.
+
+145
+00:07:29,928 --> 00:07:31,743
+Vậy, tính đến cuối tháng 12.
+
+146
+00:07:31,743 --> 00:07:36,523
+Khoảng 1,1 triệu bitcoin, gắn với Satoshi qua một khuôn mẫu trong những khối cổ nhất.
+
+147
+00:07:36,883 --> 00:07:39,872
+Nằm yên từ năm 2010, theo các bên theo dõi.
+
+148
+00:07:40,232 --> 00:07:43,179
+Người duy nhất từng nhận chúng đã bị tòa án xác định là kẻ gian lận.
+
+149
+00:07:43,179 --> 00:07:45,308
+Mọi người khác bị nêu tên đều đã phủ nhận.
+
+150
+00:07:45,668 --> 00:07:48,114
+Một vụ kiện tìm cách lấy chúng đã bị đình trệ.
+
+151
+00:07:48,114 --> 00:07:50,506
+Kế hoạch đóng băng chúng vẫn chỉ là một cuộc tranh luận.
+
+152
+00:07:50,866 --> 00:07:54,868
+Và người duy nhất có thể làm rõ tất cả chưa nói một lời nào từ năm 2011.
+
+153
+00:07:55,228 --> 00:07:57,362
+50 tỷ đô la. Ngay trước mắt.
+
+154
+00:07:57,362 --> 00:07:59,192
+Và không ai chạm vào được.
+
+155
+00:07:59,552 --> 00:08:00,685
+Đây là Siphon Files.
+
+156
+00:08:00,685 --> 00:08:03,705
+Mọi khẳng định trong video này đều có nguồn trong phần mô tả.

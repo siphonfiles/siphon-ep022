@@ -1,0 +1,22 @@
+# Ep. 020 — 1MDB: Where Did the $4.5 Billion Go? — fișa de fapte (v0, 30 dec 2026)
+
+Data-limită a informației: **30 dec 2026**. Reguli: Jho Low = „charged / alleged” (nejudecat, neagă), Najib = „convicted” (apel în curs), Leissner/Ng/Goldman = condamnați / au pledat vinovat. Fără unghi politic. Fără fețe reale.
+
+| # | Fapt | Sursa |
+|---|---|---|
+| S1 | Plângerile de confiscare civilă (iulie 2016): trei faze. **Good Star (2009–2011):** sub pretextul unui joint-venture 1MDB–PetroSaudi, >$1 mld. trimis într-un cont elvețian Good Star Limited, care aparținea de fapt lui Jho Low; >$400M au ajuns în SUA. **Aabar-BVI (2012):** o parte mare din banii a două emisiuni de obligațiuni, ~**$1,367 mld.** (peste 40% din încasări), mutată către o firmă din Insulele Virgine numită ca să pară filiala Aabar din Abu Dhabi, fără legătură reală. **Tanore (2013):** **$681M** din emisiunea din 2013 au ajuns în contul „Malaysian Official 1” | DOJ, complaints CV 16-5362 etc.; justice.gov/media/1385611/dl; Reuters, 21 iul 2016 |
+| S2 | Din 2009 până în 2015, >**$4,5 mld.** din 1MDB deturnate (DOJ); Goldman a ajutat 1MDB să strângă **$6,5 mld.** din obligațiuni | DOJ (OPA, iun 2024; USAO CDCA); procurori citați de NBC/AP |
+| S3 | Banii au plătit, potrivit DOJ: case în Beverly Hills, New York, Londra; drepturile filmului „The Wolf of Wall Street”; artă (Van Gogh, Monet, Picasso, Basquiat), bijuterii cu diamante, un iaht, cazinouri. Confiscări cerute >$1,7 mld.; cea mai mare acțiune din istoria Kleptocracy Asset Recovery Initiative | DOJ OPA (iun 2024; 2020, $96M; 2021, $85M) |
+| S4 | 2019: acord cu Low și familia pentru >**$700M** în active (SUA, UK, Elveția), fără recunoaștere de vinovăție | DOJ OPA, 30 oct 2019 |
+| S5 | Iahtul **Equanimity**: Low l-ar fi plătit ~**$250M** (2014); confiscat lângă Bali în 2018; vândut în apr. 2019 lui Genting Malaysia cu **$126M** (jumătate) | Reuters/AP/Bernama, 3 apr 2019 |
+| S6 | Goldman Sachs: >**$2,9 mld.** în SUA (oct. 2020), unitatea din Malaezia a pledat vinovat; $2,5 mld. plătite Malaeziei + garanție de $1,4 mld. din active; ~$600M comisioane; >$1,6 mld. mită către oficiali din Malaezia și Abu Dhabi | DOJ; Banking Dive; Axios |
+| S7 | Roger Ng: condamnat de juriu (apr. 2022), **10 ani** (mar. 2023). Tim Leissner: a pledat vinovat (2018), martor al acuzării, **2 ani** (mai 2025); procurorii: ~$73,4M câștigați | DOJ EDNY; Reuters; NBC |
+| S8 | Najib Razak: 2020, SRC International (~$10M), 12 ani, înjumătățiți în 2024. **26 dec 2025:** condamnat pe 4 capete de abuz de putere și 21 de spălare de bani (~RM2,3 mld. ajunși în conturile lui), **15 ani**, amendă **RM11,4 mld.** (~$2,8 mld.); pedeapsa începe după cea actuală (2028). Apărarea: a fost indus în eroare de Jho Low, credea că banii sunt donații saudite | Bernama, AP/PBS, Reuters, Al Jazeera, 26 dec 2025 |
+| S9 | Instanța (dec 2025): Jho Low acționa ca „proxy, conduit and agent” al lui Najib, îi administra conturile de la AmBank (hotărârea judecătorului Sequerah) | Bernama 26 dec 2025 |
+| S10 | Ministerul Finanțelor (sep–oct 2026): obligații totale **RM51,4 mld.**, plătite **RM42,5 mld.** (din apr. 2017), rămase **RM8,9 mld.** până în **2039**; recuperate **RM31,3 mld.**; povara netă **RM20,1 mld.** dacă nu se mai recuperează nimic | MOF / Anwar, Bernama, The Star, 19–28 oct 2026 |
+| S11 | 19 oct 2026: Curtea de Apel dă 1MDB o nouă judecată pentru hotărârea în lipsă de **$3,78 mld.** contra lui Jho Low și tatălui său (2022) | Bernama, The Star, 19 oct 2026 |
+| S12 | Nov. 2025: Înalta Curte obligă sora lui Low și un asociat să plătească ~**$2,8 mld.** (în lipsă) | The Star, The Vibes, 25–26 nov 2025 |
+| S13 | Jho Low: inculpat în SUA (EDNY, 2018) și în Malaezia, **nejudecat**, neagă orice vină, locul unde se află nu e cunoscut public. Iul. 2026: WSJ/Sarawak Report au relatat o vizită secretă în Malaezia; guvernul a negat | DOJ EDNY 18-CR-538; NST, The Vibes, 9 iul 2026 |
+| S14 | DOJ, iun. 2024: ~**$1,4 mld.** returnați sau ajutați să fie returnați Malaeziei | DOJ OPA, 13 iun 2024 |
+
+Unghiul: urmărim banii pe cele trei conturi (Good Star → Aabar-BVI → Tanore), apoi pe obiecte (iaht, film, artă, case), apoi ce s-a întors (RM31,3 mld.) și cine plătește restul (contribuabilii, până în 2039). Omul de care să-ți pese: contribuabilul malaezian care plătește dobânda. Prima imagine: o obligațiune emisă pentru drumuri și centrale; ultima: aceeași hârtie, cu scadența 2039.

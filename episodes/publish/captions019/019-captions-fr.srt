@@ -1,0 +1,667 @@
+1
+00:00:00,600 --> 00:00:01,336
+Août 2014.
+
+2
+00:00:01,336 --> 00:00:04,095
+Deux personnes préparent une nouvelle cryptomonnaie.
+
+3
+00:00:04,095 --> 00:00:07,284
+L'une d'elles écrit un e-mail sur la façon dont tout devrait finir.
+
+4
+00:00:07,644 --> 00:00:09,314
+Elle appelle ça la stratégie de sortie.
+
+5
+00:00:09,314 --> 00:00:11,522
+Et la première option de sa liste, c'est celle-ci.
+
+6
+00:00:11,882 --> 00:00:14,278
+Prendre l'argent et filer, et mettre la faute sur quelqu'un d'autre.
+
+7
+00:00:14,638 --> 00:00:17,811
+Trois ans plus tard, elle a pris un vol de Sofia pour Athènes,
+
+8
+00:00:17,811 --> 00:00:19,344
+et on ne l'a plus jamais revue.
+
+9
+00:00:19,704 --> 00:00:23,835
+À ce moment-là, des gens du monde entier avaient mis plus de $4 milliards dans sa monnaie.
+
+10
+00:00:24,195 --> 00:00:29,328
+Pour l'instant, les procureurs américains en ont environ $40 millions prêts à être rendus.
+
+11
+00:00:29,328 --> 00:00:30,995
+À peu près $1 sur $100.
+
+12
+00:00:31,355 --> 00:00:33,436
+Voici l'histoire de l'endroit où est passé le reste.
+
+13
+00:00:38,686 --> 00:00:41,850
+La femme qui a écrit cet e-mail, c'était Ruja Ignatova.
+
+14
+00:00:41,850 --> 00:00:43,271
+Docteur Ruja, sur scène.
+
+15
+00:00:43,271 --> 00:00:45,144
+La Cryptoqueen, pour ses fans.
+
+16
+00:00:45,504 --> 00:00:50,536
+Elle avait un doctorat en droit et une société à Sofia, en Bulgarie, appelée OneCoin.
+
+17
+00:00:50,896 --> 00:00:54,518
+Son cofondateur était un vendeur suédo-britannique nommé Sebastian Greenwood.
+
+18
+00:00:54,878 --> 00:00:56,091
+L'argument était simple.
+
+19
+00:00:56,091 --> 00:00:58,113
+Bitcoin avait enrichi les premiers acheteurs.
+
+20
+00:00:58,113 --> 00:00:59,846
+OneCoin serait le prochain.
+
+21
+00:00:59,846 --> 00:01:01,810
+Certains l'appelaient le tueur de Bitcoin.
+
+22
+00:01:02,170 --> 00:01:03,849
+On n'achetait pas la monnaie directement.
+
+23
+00:01:03,849 --> 00:01:06,901
+On achetait un pack de formation, et les jetons venaient avec.
+
+24
+00:01:07,261 --> 00:01:09,880
+Puis on était payé pour amener l'acheteur suivant.
+
+25
+00:01:09,880 --> 00:01:10,995
+Et celui d'après.
+
+26
+00:01:11,355 --> 00:01:13,098
+Sur un écran, vos jetons grossissaient.
+
+27
+00:01:13,098 --> 00:01:15,562
+Le prix ne semblait aller que dans un sens.
+
+28
+00:01:15,922 --> 00:01:19,793
+Mais une vraie cryptomonnaie tient un registre public que n'importe qui peut vérifier.
+
+29
+00:01:19,793 --> 00:01:21,120
+OneCoin n'en avait pas.
+
+30
+00:01:21,480 --> 00:01:24,531
+Selon les procureurs, le prix était tout simplement fixé par l'entreprise.
+
+31
+00:01:24,531 --> 00:01:28,345
+Dans un e-mail, elle parlait de simuler des hausses et des baisses, pour faire vrai.
+
+32
+00:01:28,705 --> 00:01:31,538
+En privé, les fondateurs avaient un nom pour leur produit.
+
+33
+00:01:31,538 --> 00:01:32,180
+Trashy coin.
+
+34
+00:01:32,540 --> 00:01:35,054
+Dans un autre e-mail, elle l'a dit encore plus franchement.
+
+35
+00:01:35,054 --> 00:01:36,980
+Ils ne minaient en réalité rien du tout.
+
+36
+00:01:36,980 --> 00:01:38,960
+Ils racontaient juste des choses aux gens.
+
+37
+00:01:39,320 --> 00:01:40,846
+Personne ne pouvait suivre son argent.
+
+38
+00:01:40,846 --> 00:01:43,259
+Et personne ne pouvait dépenser le moindre jeton pour quoi que ce soit.
+
+39
+00:01:45,759 --> 00:01:47,409
+Rien de tout cela ne l'a ralenti.
+
+40
+00:01:47,409 --> 00:01:49,472
+Le système reposait sur des gens qui recrutaient des gens.
+
+41
+00:01:49,472 --> 00:01:51,063
+Des amis qui vendaient à des amis.
+
+42
+00:01:51,063 --> 00:01:52,772
+Des familles qui vendaient à des familles.
+
+43
+00:01:53,132 --> 00:01:54,505
+Puis sont venus les grands événements.
+
+44
+00:01:54,505 --> 00:01:58,788
+Ruja sur scène, sous les projecteurs, promettant une monnaie qui changerait le monde.
+
+45
+00:01:59,148 --> 00:02:02,507
+En deux ans seulement, de fin 2014 à fin 2016,
+
+46
+00:02:02,507 --> 00:02:05,438
+l'entreprise a encaissé plus de $4 milliards.
+
+47
+00:02:05,798 --> 00:02:10,007
+D'après les documents judiciaires, près de $3 milliards ont été comptés comme bénéfice.
+
+48
+00:02:10,367 --> 00:02:13,660
+Greenwood touchait à lui seul une part des ventes chaque mois.
+
+49
+00:02:13,660 --> 00:02:15,623
+Au final, environ $300 millions.
+
+50
+00:02:15,983 --> 00:02:17,405
+Dans un message au frère de Ruja,
+
+51
+00:02:17,405 --> 00:02:19,822
+Greenwood a traité d'idiots les gens qui achetaient la monnaie.
+
+52
+00:02:20,182 --> 00:02:22,322
+Des millions de personnes. De l'argent réel qui entre.
+
+53
+00:02:22,322 --> 00:02:23,833
+Des chiffres sur un écran qui sortent.
+
+54
+00:02:24,193 --> 00:02:25,901
+Et la promesse que, d'un jour à l'autre,
+
+55
+00:02:25,901 --> 00:02:30,011
+la monnaie serait cotée sur une vraie plateforme, où l'on pourrait enfin la vendre.
+
+56
+00:02:30,371 --> 00:02:33,573
+En interne, un de ses e-mails fixait les objectifs pour le prix.
+
+57
+00:02:33,573 --> 00:02:36,002
+Toujours clôturer la journée en hausse. Créer la confiance.
+
+58
+00:02:36,362 --> 00:02:37,613
+Ce jour n'est jamais venu.
+
+59
+00:02:37,973 --> 00:02:40,569
+Parce qu'on ne peut pas coter une monnaie qui n'existe pas vraiment.
+
+60
+00:02:40,929 --> 00:02:45,323
+En 2014, elle avait écrit à Greenwood que ce n'était peut-être pas quelque chose dont être fiers.
+
+61
+00:02:45,323 --> 00:02:48,166
+Sauf en privé, avait-elle ajouté, quand ils gagneraient l'argent.
+
+62
+00:02:50,666 --> 00:02:54,265
+En 2017, des enquêteurs de plusieurs pays se rapprochaient.
+
+63
+00:02:54,625 --> 00:02:58,038
+En Inde, la police avait déjà arrêté 18 personnes qui la vendaient.
+
+64
+00:02:58,398 --> 00:03:04,653
+Le 12 octobre, un tribunal de New York a discrètement inculpé Ruja Ignatova pour fraude et blanchiment.
+
+65
+00:03:04,653 --> 00:03:06,201
+L'acte d'accusation était sous scellés.
+
+66
+00:03:06,561 --> 00:03:08,942
+Le FBI pense qu'elle a peut-être été prévenue.
+
+67
+00:03:09,302 --> 00:03:11,394
+Treize jours plus tard, le 25,
+
+68
+00:03:11,394 --> 00:03:15,133
+elle a pris un banal vol low-cost de Sofia pour Athènes.
+
+69
+00:03:15,493 --> 00:03:16,150
+Elle a atterri.
+
+70
+00:03:16,150 --> 00:03:18,959
+Et c'est la dernière fois qu'on l'a vue de façon confirmée.
+
+71
+00:03:19,319 --> 00:03:20,638
+Pas d'arrestation. Pas de corps.
+
+72
+00:03:20,638 --> 00:03:23,207
+Aucun virement que quelqu'un aurait pu suivre.
+
+73
+00:03:23,207 --> 00:03:24,387
+Elle s'est simplement arrêtée.
+
+74
+00:03:24,747 --> 00:03:27,097
+À Sofia, son entreprise a continué de vendre.
+
+75
+00:03:27,097 --> 00:03:30,270
+Son frère cadet, Konstantin, a pris la relève.
+
+76
+00:03:30,630 --> 00:03:34,581
+Il a dit aux investisseurs que la monnaie était réelle et qu'un lancement public arrivait.
+
+77
+00:03:34,581 --> 00:03:37,017
+Les procureurs ont dit plus tard que rien de tout cela n'était vrai.
+
+78
+00:03:37,377 --> 00:03:39,155
+Les jetons ont continué d'être vendus.
+
+79
+00:03:39,155 --> 00:03:40,687
+L'argent a continué d'entrer.
+
+80
+00:03:41,047 --> 00:03:44,045
+Et la question dont parle la suite de cette vidéo est simple.
+
+81
+00:03:44,045 --> 00:03:45,061
+Où est passé tout cet argent ?
+
+82
+00:03:47,561 --> 00:03:49,389
+La plus grande partie, personne ne sait la montrer.
+
+83
+00:03:49,389 --> 00:03:52,646
+Mais certaines pistes ont été suivies jusqu'à une salle d'audience.
+
+84
+00:03:53,006 --> 00:03:55,568
+La plus grosse passe par un homme nommé Mark Scott.
+
+85
+00:03:55,568 --> 00:03:57,649
+Associé dans un grand cabinet d'avocats américain.
+
+86
+00:03:58,009 --> 00:04:02,575
+En 2016, il a créé des fonds d'investissement aux îles Vierges britanniques.
+
+87
+00:04:02,575 --> 00:04:04,523
+Il les a appelés les fonds Fenero.
+
+88
+00:04:04,883 --> 00:04:08,787
+Sur le papier, l'argent venait de riches familles européennes.
+
+89
+00:04:09,147 --> 00:04:14,598
+En réalité, selon le jury, c'étaient environ $400 millions d'argent de OneCoin.
+
+90
+00:04:14,958 --> 00:04:18,113
+Les fonds donnaient à l'argent l'air d'un placement respectable.
+
+91
+00:04:18,113 --> 00:04:19,007
+Puis il repartait ailleurs.
+
+92
+00:04:19,367 --> 00:04:21,937
+Scott a été payé plus de $50 millions pour ça.
+
+93
+00:04:22,297 --> 00:04:24,625
+Il s'est acheté un yacht. Des voitures de luxe.
+
+94
+00:04:24,625 --> 00:04:25,977
+Des maisons au bord de la mer.
+
+95
+00:04:26,337 --> 00:04:28,887
+Un yacht de 57 pieds. Des maisons à Cape Cod.
+
+96
+00:04:28,887 --> 00:04:32,529
+Le tout payé, selon les procureurs, avec l'argent de Ruja.
+
+97
+00:04:32,889 --> 00:04:33,811
+Une deuxième piste.
+
+98
+00:04:33,811 --> 00:04:36,025
+Un homme d'affaires nommé Gilbert Armenta.
+
+99
+00:04:36,025 --> 00:04:37,316
+Son ancien compagnon.
+
+100
+00:04:37,676 --> 00:04:41,272
+Il a reconnu avoir blanchi environ $300 millions d'argent de OneCoin.
+
+101
+00:04:41,632 --> 00:04:42,095
+Une troisième.
+
+102
+00:04:42,095 --> 00:04:44,815
+La propre responsable juridique et conformité de l'entreprise,
+
+103
+00:04:44,815 --> 00:04:46,841
+la personne censée la garder honnête.
+
+104
+00:04:47,201 --> 00:04:50,855
+Les procureurs affirment qu'elle a organisé le transfert de $110 millions.
+
+105
+00:04:51,215 --> 00:04:53,394
+Et quand Scott a été arrêté en 2018,
+
+106
+00:04:53,394 --> 00:04:57,026
+selon les procureurs, elle a paniqué et s'est mise à brûler des documents.
+
+107
+00:04:57,386 --> 00:04:59,025
+Et puis il y avait les logements.
+
+108
+00:04:59,025 --> 00:05:02,413
+Deux appartements à Londres, au nom de la femme qui avait disparu.
+
+109
+00:05:02,773 --> 00:05:07,274
+Additionnez les montants cités dans ces affaires, et vous arrivez à environ $1 milliard.
+
+110
+00:05:07,634 --> 00:05:08,777
+Sur plus de quatre.
+
+111
+00:05:11,277 --> 00:05:13,260
+Les gens autour d'elle n'ont pas eu cette chance.
+
+112
+00:05:13,620 --> 00:05:17,202
+Greenwood a été arrêté chez lui, sur une île thaïlandaise, en 2018.
+
+113
+00:05:17,202 --> 00:05:18,276
+Il a plaidé coupable.
+
+114
+00:05:18,636 --> 00:05:22,577
+En 2023, un juge de New York l'a condamné à 20 ans de prison,
+
+115
+00:05:22,577 --> 00:05:25,342
+et lui a ordonné de restituer $300 millions.
+
+116
+00:05:25,702 --> 00:05:27,786
+J'ai détruit ma vie, a-t-il dit au tribunal,
+
+117
+00:05:27,786 --> 00:05:30,084
+et causé un tort irréparable à beaucoup d'autres.
+
+118
+00:05:30,444 --> 00:05:32,861
+Mark Scott a été condamné à l'issue de son procès.
+
+119
+00:05:32,861 --> 00:05:34,638
+En 2024, il a pris 10 ans.
+
+120
+00:05:34,998 --> 00:05:37,095
+Les procureurs en avaient demandé 17.
+
+121
+00:05:37,455 --> 00:05:39,414
+Gilbert Armenta. 5 ans.
+
+122
+00:05:39,414 --> 00:05:41,451
+La responsable de la conformité. 4.
+
+123
+00:05:41,811 --> 00:05:45,715
+Son frère a coopéré avec les procureurs et a témoigné contre Scott.
+
+124
+00:05:45,715 --> 00:05:48,600
+Il est ressorti libre, avec la peine déjà purgée.
+
+125
+00:05:48,960 --> 00:05:49,808
+Et les victimes ?
+
+126
+00:05:49,808 --> 00:05:53,996
+Selon les procureurs, la plupart ne récupéreraient probablement jamais rien.
+
+127
+00:05:54,356 --> 00:05:59,159
+En avril dernier, le ministère de la Justice a enfin ouvert une procédure d'indemnisation.
+
+128
+00:05:59,159 --> 00:06:03,193
+Environ $40 millions, pour ceux qui ont acheté entre 2014 et 2019.
+
+129
+00:06:03,553 --> 00:06:07,122
+En Allemagne, les procureurs ont vendu les deux appartements de Londres.
+
+130
+00:06:07,122 --> 00:06:10,048
+Environ €10 millions, mis de côté pour les victimes.
+
+131
+00:06:10,408 --> 00:06:13,515
+$50 millions, à peu près. Face à $4 milliards.
+
+132
+00:06:16,015 --> 00:06:18,791
+Il reste la seule personne qui sait où se trouve le reste.
+
+133
+00:06:19,151 --> 00:06:23,680
+En 2022, le FBI a placé Ruja Ignatova sur sa liste des dix fugitifs les plus recherchés.
+
+134
+00:06:23,680 --> 00:06:26,700
+Seulement la 11e femme dans l'histoire de cette liste.
+
+135
+00:06:27,060 --> 00:06:30,734
+Europol l'avait déjà ajoutée à la liste des personnes les plus recherchées d'Europe ce printemps-là.
+
+136
+00:06:31,094 --> 00:06:35,494
+Deux ans plus tard, le gouvernement américain a porté la récompense à $5 millions.
+
+137
+00:06:35,854 --> 00:06:39,034
+Le FBI dit qu'elle pourrait voyager avec un passeport allemand.
+
+138
+00:06:39,034 --> 00:06:41,248
+Vers les Émirats, la Russie, l'Allemagne,
+
+139
+00:06:41,248 --> 00:06:43,633
+la Grèce ou quelque part en Europe de l'Est.
+
+140
+00:06:43,993 --> 00:06:45,887
+L'Allemagne a engagé ses propres poursuites.
+
+141
+00:06:45,887 --> 00:06:46,778
+La Bulgarie aussi.
+
+142
+00:06:46,778 --> 00:06:49,842
+Les deux affaires attendent une accusée qui n'est pas là.
+
+143
+00:06:50,202 --> 00:06:51,659
+Il existe une théorie plus sombre.
+
+144
+00:06:51,659 --> 00:06:57,793
+En 2023, un média d'investigation bulgare a publié des documents de police affirmant qu'elle a été tuée en 2018.
+
+145
+00:06:58,153 --> 00:06:59,879
+Mais les documents n'étaient pas signés.
+
+146
+00:06:59,879 --> 00:07:01,606
+La source aurait été ivre.
+
+147
+00:07:01,606 --> 00:07:03,710
+Et aucune autorité ne l'a jamais confirmé.
+
+148
+00:07:04,070 --> 00:07:07,637
+À la date de cette vidéo, le FBI la recherche toujours.
+
+149
+00:07:07,637 --> 00:07:10,244
+Vivante, aux yeux de la loi.
+
+150
+00:07:10,604 --> 00:07:13,377
+Peut-être vit-elle quelque part sous un nouveau nom.
+
+151
+00:07:13,377 --> 00:07:15,366
+Peut-être n'est-elle plus là. Personne ne peut le dire.
+
+152
+00:07:15,726 --> 00:07:19,140
+Et où qu'elle soit, les milliards disparus sont quelque part eux aussi.
+
+153
+00:07:22,240 --> 00:07:24,276
+Donc, fin décembre.
+
+154
+00:07:24,276 --> 00:07:25,905
+Plus de $4 milliards entrés.
+
+155
+00:07:26,265 --> 00:07:28,364
+Environ $1 milliard retracé devant les tribunaux.
+
+156
+00:07:28,364 --> 00:07:31,062
+Environ $50 millions en route vers les victimes.
+
+157
+00:07:31,422 --> 00:07:32,819
+Son associé, l'avocat,
+
+158
+00:07:32,819 --> 00:07:36,137
+l'ex-compagnon et la responsable de la conformité, tous condamnés.
+
+159
+00:07:36,137 --> 00:07:37,185
+Son frère, libre.
+
+160
+00:07:37,185 --> 00:07:39,921
+Et la fondatrice, disparue depuis plus de 9 ans.
+
+161
+00:07:40,281 --> 00:07:41,675
+Et un e-mail de 2014,
+
+162
+00:07:41,675 --> 00:07:45,312
+qui décrivait le plan avant même que le premier jeton soit vendu.
+
+163
+00:07:45,672 --> 00:07:48,070
+Prendre l'argent. Filer. Mettre la faute sur quelqu'un d'autre.
+
+164
+00:07:48,430 --> 00:07:51,932
+Neuf ans plus tard, une seule partie de ce plan est certaine.
+
+165
+00:07:51,932 --> 00:07:52,461
+Elle a filé.
+
+166
+00:07:52,821 --> 00:07:53,954
+Ici Siphon Files.
+
+167
+00:07:53,954 --> 00:07:56,974
+Chaque affirmation de cette vidéo est sourcée dans la description.

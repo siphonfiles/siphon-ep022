@@ -1,0 +1,422 @@
+[
+ {
+  "id": "t1",
+  "text": "At six in the morning, on the Saturday after Christmas, a fire alarm went off inside a savings bank in the German city of Gelsenkirchen.",
+  "seed": 1
+ },
+ {
+  "id": "t2",
+  "text": "Police and twenty firefighters arrived. No smoke. No smell of fire. No damage.",
+  "seed": 1
+ },
+ {
+  "id": "t3",
+  "text": "The vault was behind a locked roll shutter. Nobody got past it. They called it a false alarm, and they left.",
+  "seed": 1
+ },
+ {
+  "id": "t4",
+  "text": "Four and a half hours later, according to the bank's own system, the first safe deposit box was broken open.",
+  "seed": 1
+ },
+ {
+  "id": "t5",
+  "text": "By the time anyone looked inside, almost every box in the vault was empty. More than three thousand of them.",
+  "seed": 1
+ },
+ {
+  "id": "t6",
+  "text": "Police now put the loss at more than a hundred and fifty million euros.",
+  "seed": 1
+ },
+ {
+  "id": "t6b",
+  "text": "That was a year ago. Nobody has been arrested. Nobody has been named. So who were they, and where did the money go?",
+  "seed": 1
+ },
+ {
+  "id": "a1",
+  "text": "The branch sits in Buer, a district in the north of Gelsenkirchen. Next door, a multi-storey car park.",
+  "seed": 1
+ },
+ {
+  "id": "a2",
+  "text": "Christmas Eve, 2025, fell on a Wednesday. The bank closed for the holidays, and then for the weekend.",
+  "seed": 1
+ },
+ {
+  "id": "a3",
+  "text": "For a few days, almost nobody had a reason to go near the basement.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "Inside that basement were three thousand two hundred and fifty safe deposit boxes.",
+  "seed": 1
+ },
+ {
+  "id": "a5",
+  "text": "People kept cash there. Gold. Jewellery. Family things. Some kept their whole savings.",
+  "seed": 1
+ },
+ {
+  "id": "a5b",
+  "text": "Almost no one tells the bank what is inside a box. That is the point of a box. Only the owner knows.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "One retired customer had kept the money from selling a flat in there. Almost four hundred thousand euros, according to the lawyer.",
+  "seed": 1
+ },
+ {
+  "id": "a7",
+  "text": "Under the standard insurance, each box was covered for ten thousand three hundred euros.",
+  "seed": 1
+ },
+ {
+  "id": "a8",
+  "text": "Remember that number.",
+  "seed": 1
+ },
+ {
+  "id": "a8b",
+  "text": "Because what happened next turned on two things. What was really in those boxes. And whether anyone could prove it.",
+  "seed": 1
+ },
+ {
+  "id": "b1",
+  "text": "The thieves didn't come through the front door. They came from the car park.",
+  "seed": 1
+ },
+ {
+  "id": "b2",
+  "text": "An emergency exit between the garage and the bank had been tampered with, investigators believe, so it no longer closed properly.",
+  "seed": 1
+ },
+ {
+  "id": "b3",
+  "text": "From there, they got past several security systems, down to an archive room in the basement.",
+  "seed": 1
+ },
+ {
+  "id": "b3b",
+  "text": "Officials think they may have come close to being caught, shortly before they reached the vault. They weren't.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "They blocked the lock of the archive door with silicone.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "And on the other side of the archive wall was the vault.",
+  "seed": 1
+ },
+ {
+  "id": "b6",
+  "text": "With a heavy industrial drill, they bored a hole about forty centimetres wide, straight through the concrete.",
+  "seed": 1
+ },
+ {
+  "id": "b7",
+  "text": "Then they crawled through.",
+  "seed": 1
+ },
+ {
+  "id": "b8",
+  "text": "At some point, a fire alarm was triggered. Possibly by the thieves themselves.",
+  "seed": 1
+ },
+ {
+  "id": "b9",
+  "text": "That was the alarm on Saturday morning. The one everyone heard, and nobody followed into the vault.",
+  "seed": 1
+ },
+ {
+  "id": "b10",
+  "text": "North Rhine-Westphalia's interior minister later explained why. Police had no right to search the bank without a warrant. It was a matter for the fire brigade.",
+  "seed": 1
+ },
+ {
+  "id": "b10b",
+  "text": "Officers looked around, saw nothing wrong, and went back to their day. That, he said, was not unusual.",
+  "seed": 1
+ },
+ {
+  "id": "k1",
+  "text": "According to the bank's computer, the first box was opened at ten forty-five on Saturday morning.",
+  "seed": 1
+ },
+ {
+  "id": "k2",
+  "text": "The last one it recorded, at two forty-four in the afternoon.",
+  "seed": 1
+ },
+ {
+  "id": "k3",
+  "text": "Whether they really opened almost every box in four hours, or the system simply stopped counting, is still not clear.",
+  "seed": 1
+ },
+ {
+  "id": "k3b",
+  "text": "Either way, by Sunday, the work was done.",
+  "seed": 1
+ },
+ {
+  "id": "k4",
+  "text": "That night, witnesses saw several men in the car park stairwell, carrying big bags.",
+  "seed": 1
+ },
+ {
+  "id": "k5",
+  "text": "And they did not take everything.",
+  "seed": 1
+ },
+ {
+  "id": "k6",
+  "text": "They left Rolex watches behind. Watches with serial numbers can be traced.",
+  "seed": 1
+ },
+ {
+  "id": "k7",
+  "text": "They left silver bars. Too heavy. They even left bundles of cash.",
+  "seed": 1
+ },
+ {
+  "id": "k8",
+  "text": "What they wanted was what disappears easily. Money that can't be traced. Gold that can be melted.",
+  "seed": 1
+ },
+ {
+  "id": "k9",
+  "text": "Before leaving, they sprayed ammonia and chlorine, and emptied fire extinguishers across the room.",
+  "seed": 1
+ },
+ {
+  "id": "k10",
+  "text": "And they left false clues. Tufts of hair, reportedly, laid down to mislead.",
+  "seed": 1
+ },
+ {
+  "id": "k11",
+  "text": "On Monday, at two minutes to four in the morning, another fire alarm went off.",
+  "seed": 1
+ },
+ {
+  "id": "k12",
+  "text": "This time, firefighters got into the vault. More than half a million items lay scattered across the floor.",
+  "seed": 1
+ },
+ {
+  "id": "k12b",
+  "text": "Papers, photographs, coins, letters. Many of them soaked by water and chemicals.",
+  "seed": 1
+ },
+ {
+  "id": "d1",
+  "text": "That day, about two hundred customers were standing outside the bank, asking what was left of their boxes.",
+  "seed": 1
+ },
+ {
+  "id": "d2",
+  "text": "The police chief called it one of the biggest criminal cases in the history of the state.",
+  "seed": 1
+ },
+ {
+  "id": "d2b",
+  "text": "Its first estimate of the loss was anywhere between ten and ninety million euros. Within months, that number had climbed.",
+  "seed": 1
+ },
+ {
+  "id": "d3",
+  "text": "At its peak, nearly three hundred officers worked on it. Twelve, thirteen hours a day. Seven days a week.",
+  "seed": 1
+ },
+ {
+  "id": "d3b",
+  "text": "In January alone, a hundred and twenty more investigators were added to the team.",
+  "seed": 1
+ },
+ {
+  "id": "d4",
+  "text": "They had cameras. Masked men. One wearing bright green gloves.",
+  "seed": 1
+ },
+ {
+  "id": "d5",
+  "text": "A black Audi R S 6, and a white Mercedes van. Both on fake plates.",
+  "seed": 1
+ },
+ {
+  "id": "d6",
+  "text": "One of those plates came from a car stolen in Hanover, more than two hundred kilometres away.",
+  "seed": 1
+ },
+ {
+  "id": "d7",
+  "text": "Investigators collected about three hundred usable traces. Fingerprints. Shoe prints. Hair.",
+  "seed": 1
+ },
+ {
+  "id": "d8",
+  "text": "They sorted and catalogued some fifty thousand recovered items, one by one, so customers could claim back what was theirs.",
+  "seed": 1
+ },
+ {
+  "id": "d8b",
+  "text": "Customers had to come in by appointment, look at photographs, and point. That ring. That box. That envelope.",
+  "seed": 1
+ },
+ {
+  "id": "d9",
+  "text": "In December, the case went on German television's most famous manhunt show.",
+  "seed": 1
+ },
+ {
+  "id": "d10",
+  "text": "Police showed new photos of the Audi. Its sport rims. Its red seat belts.",
+  "seed": 1
+ },
+ {
+  "id": "d11",
+  "text": "Viewers called in to say these were special options, configured by hand. Somebody had ordered that exact car.",
+  "seed": 1
+ },
+ {
+  "id": "d11b",
+  "text": "A car like that isn't picked from a showroom. It's built to order, option by option.",
+  "seed": 1
+ },
+ {
+  "id": "d12",
+  "text": "Police are still asking: who configured it?",
+  "seed": 1
+ },
+ {
+  "id": "d12b",
+  "text": "The state's interior minister had already listed the questions in public. How did they know where the vault was? Why did nobody hear the drill? Was the security simply too weak?",
+  "seed": 1
+ },
+ {
+  "id": "e1",
+  "text": "So where did the money go? So far, nobody outside the gang knows.",
+  "seed": 1
+ },
+ {
+  "id": "e2",
+  "text": "A criminologist told the German news agency the chances are low without a breakthrough. Gold is probably melted down. Cash is almost impossible to follow.",
+  "seed": 1
+ },
+ {
+  "id": "e3",
+  "text": "Which leaves a second question. Who pays for it?",
+  "seed": 1
+ },
+ {
+  "id": "e4",
+  "text": "The bank says it was a victim too, and that its vault was secured to the recognised state of the art.",
+  "seed": 1
+ },
+ {
+  "id": "e5",
+  "text": "It has handed back the contents of almost a thousand boxes, and paid out the ten thousand three hundred euros in more than seven hundred cases.",
+  "seed": 1
+ },
+ {
+  "id": "e6",
+  "text": "But for people who kept far more than that, it's not even close.",
+  "seed": 1
+ },
+ {
+  "id": "e6b",
+  "text": "One claim in court is about forty-nine thousand euros. Another, about four hundred thousand. The insurance pays ten thousand three hundred.",
+  "seed": 1
+ },
+ {
+  "id": "e7",
+  "text": "Dozens of customers have sued. Thirty-three cases are waiting at the court in Essen. Their lawyer says up to a hundred more are coming.",
+  "seed": 1
+ },
+ {
+  "id": "e8",
+  "text": "Then, a few days before the anniversary, came a report.",
+  "seed": 1
+ },
+ {
+  "id": "e9",
+  "text": "Eighty-three pages, written for the Gelsenkirchen police by experts linked to the insurance industry.",
+  "seed": 1
+ },
+ {
+  "id": "e9b",
+  "text": "It was commissioned by the police themselves, to answer one question. Was this vault protected the way a vault should be?",
+  "seed": 1
+ },
+ {
+  "id": "e10",
+  "text": "According to Der Spiegel, which has seen it, the vault had no separate electronic intrusion alarm. Its outer walls weren't monitored.",
+  "seed": 1
+ },
+ {
+  "id": "e11",
+  "text": "There were no vibration sensors that would have sounded while the drill was still in the wall.",
+  "seed": 1
+ },
+ {
+  "id": "e12",
+  "text": "And the surveillance had not changed, the report says, since January nineteen ninety-eight.",
+  "seed": 1
+ },
+ {
+  "id": "e13",
+  "text": "The bank says it hasn't seen the report. It firmly rejects the claim that its systems weren't updated.",
+  "seed": 1
+ },
+ {
+  "id": "e14",
+  "text": "The court cases are paused until a court-appointed expert gives a separate opinion.",
+  "seed": 1
+ },
+ {
+  "id": "e14b",
+  "text": "Almost a year after the break-in, about thirty bank staff are still working on the aftermath. The bank calls it a process with no end date.",
+  "seed": 1
+ },
+ {
+  "id": "f1",
+  "text": "So, one year later. More than three thousand boxes opened. A loss police put at over a hundred and fifty million euros.",
+  "seed": 1
+ },
+ {
+  "id": "f2",
+  "text": "Three hundred traces. One Audi. A pair of green gloves.",
+  "seed": 1
+ },
+ {
+  "id": "f3",
+  "text": "No arrests. And no public trace of the loot.",
+  "seed": 1
+ },
+ {
+  "id": "f3b",
+  "text": "Hundreds of families who still don't know if they'll see their savings again.",
+  "seed": 1
+ },
+ {
+  "id": "f4",
+  "text": "The investigator in charge of the evidence says he's almost certain they hold traces of the thieves, and that one day there will be an arrest. He won't say when.",
+  "seed": 1
+ },
+ {
+  "id": "f5",
+  "text": "Until then, it all comes back to one Saturday morning. An alarm that rang, a shutter nobody opened, and a vault that was already being emptied.",
+  "seed": 1
+ },
+ {
+  "id": "f6",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "seed": 1
+ }
+]

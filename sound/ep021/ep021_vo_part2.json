@@ -1,0 +1,142 @@
+[
+ {
+  "id": "k3",
+  "text": "Over the years, journalists have named a long list of cryptographers and developers. Every living person named has denied it.",
+  "seed": 1
+ },
+ {
+  "id": "k4",
+  "text": "Two of the names, Hal Finney and Len Sassaman, died before the theories about them appeared. No keys were ever shown.",
+  "seed": 1
+ },
+ {
+  "id": "k5",
+  "text": "In April, a New York Times investigation pointed at a British cryptographer, Adam Back. He denied it.",
+  "seed": 1
+ },
+ {
+  "id": "k6",
+  "text": "This month, a viral post named another developer, David Schwartz. He denied it too. And the streamer it was credited to said the post was fake.",
+  "seed": 1
+ },
+ {
+  "id": "k7",
+  "text": "Only one man ever tried to prove it in court.",
+  "seed": 1
+ },
+ {
+  "id": "k8",
+  "text": "An Australian computer scientist called Craig Wright said for years that he was Satoshi.",
+  "seed": 1
+ },
+ {
+  "id": "k9",
+  "text": "In twenty twenty-four, a High Court judge in London ruled that he was not. That he had not written the Bitcoin paper.",
+  "seed": 1
+ },
+ {
+  "id": "k10",
+  "text": "The judge found that Wright had lied extensively and repeatedly, and forged documents on a grand scale.",
+  "seed": 1
+ },
+ {
+  "id": "k11",
+  "text": "Later that year, he kept making the claim in new lawsuits. He was given a twelve-month prison sentence, suspended for two years.",
+  "seed": 1
+ },
+ {
+  "id": "k12",
+  "text": "And there's a simple test that none of them has ever passed. Move one coin from the early blocks. Or sign one message with the original keys.",
+  "seed": 1
+ },
+ {
+  "id": "k13",
+  "text": "No one has.",
+  "seed": 1
+ },
+ {
+  "id": "d1",
+  "text": "If nobody claims the coins, can somebody else take them?",
+  "seed": 1
+ },
+ {
+  "id": "d2",
+  "text": "In twenty twenty-six, someone tried. In a New York courtroom.",
+  "seed": 1
+ },
+ {
+  "id": "d3",
+  "text": "A plaintiff calling himself Noah Doe, with two small companies from Wyoming, asked a judge to give them more than thirty-nine thousand old Bitcoin addresses.",
+  "seed": 1
+ },
+ {
+  "id": "d4",
+  "text": "Inside those addresses: about three point seven million coins. Including, by Galaxy Research's count, the ones linked to Satoshi.",
+  "seed": 1
+ },
+ {
+  "id": "d5",
+  "text": "Their argument was New York's law on lost property. The same kind of law that covers a wallet left on a train.",
+  "seed": 1
+ },
+ {
+  "id": "d6",
+  "text": "They said they had found the coins, reported them to the police, and nobody had come forward. So now the coins should be theirs.",
+  "seed": 1
+ },
+ {
+  "id": "d7",
+  "text": "In their filing, they valued each address at under ten dollars.",
+  "seed": 1
+ },
+ {
+  "id": "d8",
+  "text": "A lawyer who owns bitcoin, Ian Cohen, stepped in, unpaid, to argue against it.",
+  "seed": 1
+ },
+ {
+  "id": "d9",
+  "text": "His point was simple. Mere inactivity, no matter how long, is not abandonment.",
+  "seed": 1
+ },
+ {
+  "id": "d10",
+  "text": "In June, the judge paused the case.",
+  "seed": 1
+ },
+ {
+  "id": "d11",
+  "text": "And then the blockchain answered for itself. Dozens of the so-called lost addresses started moving coins.",
+  "seed": 1
+ },
+ {
+  "id": "d12",
+  "text": "In July, the plaintiffs quietly dropped forty-four of them. Their owners had clearly never lost anything.",
+  "seed": 1
+ },
+ {
+  "id": "d13",
+  "text": "As far as public filings show, the case is still unresolved. And not one coin has changed hands because of it.",
+  "seed": 1
+ },
+ {
+  "id": "e1",
+  "text": "The court can't reach the coins. But there's a second threat. And this one doesn't need a judge.",
+  "seed": 1
+ },
+ {
+  "id": "e2",
+  "text": "Bitcoin is protected by a kind of maths that today's computers can't break.",
+  "seed": 1
+ },
+ {
+  "id": "e3",
+  "text": "A big enough quantum computer, in theory, one day, could.",
+  "seed": 1
+ },
+ {
+  "id": "e4",
+  "text": "And Satoshi's coins sit in the oldest kind of address. The kind that shows its public key to the whole world.",
+  "seed": 1
+ }
+]

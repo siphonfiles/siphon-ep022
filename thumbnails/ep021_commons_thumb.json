@@ -1,0 +1,33 @@
+{
+ "photo": "assets/commons/cz_websummit_2022.jpg",
+ "flip": true,
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "side": "left",
+ "dark": [
+  760,
+  420
+ ],
+ "maxw": 640,
+ "y": 70,
+ "bright": 1.05,
+ "lines": [
+  [
+   "SATOSHI'S",
+   "W",
+   120
+  ],
+  [
+   "$50 BILLION",
+   "Y",
+   150
+  ],
+  [
+   "FREEZE IT?",
+   "R",
+   140
+  ]
+ ]
+}

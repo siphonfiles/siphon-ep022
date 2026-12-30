@@ -1,0 +1,667 @@
+1
+00:00:00,600 --> 00:00:01,336
+Ağustos 2014.
+
+2
+00:00:01,336 --> 00:00:04,095
+İki kişi yeni bir kripto para planlıyor.
+
+3
+00:00:04,095 --> 00:00:07,284
+Biri, işin nasıl bitmesi gerektiğine dair bir e-posta yazıyor.
+
+4
+00:00:07,644 --> 00:00:09,314
+Kadın buna çıkış stratejisi diyor.
+
+5
+00:00:09,314 --> 00:00:11,522
+Ve listesindeki ilk seçenek şu.
+
+6
+00:00:11,882 --> 00:00:14,278
+Parayı al ve kaç, suçu da başkasına at.
+
+7
+00:00:14,638 --> 00:00:17,811
+Üç yıl sonra Sofya'dan Atina'ya giden bir uçağa bindi,
+
+8
+00:00:17,811 --> 00:00:19,344
+ve bir daha hiç görülmedi.
+
+9
+00:00:19,704 --> 00:00:23,835
+O zamana kadar dünyanın dört bir yanından insanlar onun parasına $4 milyardan fazla yatırmıştı.
+
+10
+00:00:24,195 --> 00:00:29,328
+Şimdiye kadar ABD'li savcıların iade etmeye hazır yaklaşık $40 milyonu var.
+
+11
+00:00:29,328 --> 00:00:30,995
+Kabaca her $100'da $1.
+
+12
+00:00:31,355 --> 00:00:33,436
+Bu, geri kalanın nereye gittiğinin hikâyesi.
+
+13
+00:00:38,686 --> 00:00:41,850
+O e-postayı yazan kadın Ruja Ignatova'ydı.
+
+14
+00:00:41,850 --> 00:00:43,271
+Sahnede Doktor Ruja.
+
+15
+00:00:43,271 --> 00:00:45,144
+Hayranlarına göre Cryptoqueen.
+
+16
+00:00:45,504 --> 00:00:50,536
+Hukuk doktorası ve Bulgaristan'ın Sofya kentinde OneCoin adında bir şirketi vardı.
+
+17
+00:00:50,896 --> 00:00:54,518
+Ortak kurucusu Sebastian Greenwood adında İsveçli-İngiliz bir satıcıydı.
+
+18
+00:00:54,878 --> 00:00:56,091
+Teklif basitti.
+
+19
+00:00:56,091 --> 00:00:58,113
+Bitcoin ilk alıcıları zengin etmişti.
+
+20
+00:00:58,113 --> 00:00:59,846
+Sıradaki OneCoin olacaktı.
+
+21
+00:00:59,846 --> 00:01:01,810
+Bazıları ona Bitcoin katili diyordu.
+
+22
+00:01:02,170 --> 00:01:03,849
+Parayı doğrudan satın almıyordunuz.
+
+23
+00:01:03,849 --> 00:01:06,901
+Bir eğitim paketi alıyordunuz, paralar da onunla birlikte geliyordu.
+
+24
+00:01:07,261 --> 00:01:09,880
+Sonra bir sonraki alıcıyı getirdiğiniz için para alıyordunuz.
+
+25
+00:01:09,880 --> 00:01:10,995
+Ve ondan sonrakini.
+
+26
+00:01:11,355 --> 00:01:13,098
+Ekranda paralarınız büyüyordu.
+
+27
+00:01:13,098 --> 00:01:15,562
+Fiyat hep tek bir yöne gidiyor gibiydi.
+
+28
+00:01:15,922 --> 00:01:19,793
+Ama gerçek bir kripto para, herkesin kontrol edebileceği açık bir kayıt tutar.
+
+29
+00:01:19,793 --> 00:01:21,120
+OneCoin'in böyle bir kaydı yoktu.
+
+30
+00:01:21,480 --> 00:01:24,531
+Savcılara göre fiyatı düpedüz şirket belirliyordu.
+
+31
+00:01:24,531 --> 00:01:28,345
+Bir e-postada, gerçek görünsün diye inişler ve çıkışlar taklit etmekten söz ediyordu.
+
+32
+00:01:28,705 --> 00:01:31,538
+Kurucuların, aralarında ürünleri için bir adı vardı.
+
+33
+00:01:31,538 --> 00:01:32,180
+Trashy coin.
+
+34
+00:01:32,540 --> 00:01:35,054
+Başka bir e-postada bunu daha da açık söyledi.
+
+35
+00:01:35,054 --> 00:01:36,980
+Aslında hiçbir şey madencilikle üretmiyorlardı.
+
+36
+00:01:36,980 --> 00:01:38,960
+İnsanlara sadece bir şeyler anlatıyorlardı.
+
+37
+00:01:39,320 --> 00:01:40,846
+Kimse parasını takip edemiyordu.
+
+38
+00:01:40,846 --> 00:01:43,259
+Ve kimse tek bir parayı bile hiçbir şeye harcayamıyordu.
+
+39
+00:01:45,759 --> 00:01:47,409
+Bunların hiçbiri onu yavaşlatmadı.
+
+40
+00:01:47,409 --> 00:01:49,472
+Sistem, insanların insanları kaydetmesiyle işliyordu.
+
+41
+00:01:49,472 --> 00:01:51,063
+Arkadaşlar arkadaşlara satıyordu.
+
+42
+00:01:51,063 --> 00:01:52,772
+Aileler ailelere satıyordu.
+
+43
+00:01:53,132 --> 00:01:54,505
+Sonra büyük etkinlikler geldi.
+
+44
+00:01:54,505 --> 00:01:58,788
+Ruja sahnede, ışıklar altında, dünyayı değiştirecek bir para vaat ediyordu.
+
+45
+00:01:59,148 --> 00:02:02,507
+Sadece iki yılda, 2014 sonundan 2016 sonuna kadar,
+
+46
+00:02:02,507 --> 00:02:05,438
+şirket $4 milyardan fazla para topladı.
+
+47
+00:02:05,798 --> 00:02:10,007
+Mahkeme belgelerine göre bunun yaklaşık $3 milyarı kâr olarak sayıldı.
+
+48
+00:02:10,367 --> 00:02:13,660
+Yalnızca Greenwood her ay satışlardan pay alıyordu.
+
+49
+00:02:13,660 --> 00:02:15,623
+Sonunda yaklaşık $300 milyon.
+
+50
+00:02:15,983 --> 00:02:17,405
+Kadının erkek kardeşine yazdığı bir mesajda
+
+51
+00:02:17,405 --> 00:02:19,822
+Greenwood parayı alanlara aptal dedi.
+
+52
+00:02:20,182 --> 00:02:22,322
+Milyonlarca insan. Gerçek para giriyor.
+
+53
+00:02:22,322 --> 00:02:23,833
+Ekranda rakamlar çıkıyor.
+
+54
+00:02:24,193 --> 00:02:25,901
+Ve her an
+
+55
+00:02:25,901 --> 00:02:30,011
+paranın gerçek bir borsada listeleneceği, sonunda satabileceğiniz vaadi.
+
+56
+00:02:30,371 --> 00:02:33,573
+İçeride, e-postalarından biri fiyat için hedefler koyuyordu.
+
+57
+00:02:33,573 --> 00:02:36,002
+Günü hep yüksekten kapat. Güven oluştur.
+
+58
+00:02:36,362 --> 00:02:37,613
+O gün hiç gelmedi.
+
+59
+00:02:37,973 --> 00:02:40,569
+Çünkü gerçekte var olmayan bir parayı listeleyemezsiniz.
+
+60
+00:02:40,929 --> 00:02:45,323
+2014'te Greenwood'a bunun gurur duyulacak bir şey olmayabileceğini yazmıştı.
+
+61
+00:02:45,323 --> 00:02:48,166
+Ancak aralarında, diye eklemişti, parayı kazandıklarında.
+
+62
+00:02:50,666 --> 00:02:54,265
+2017'ye gelindiğinde birkaç ülkedeki soruşturmacılar yaklaşıyordu.
+
+63
+00:02:54,625 --> 00:02:58,038
+Hindistan'da polis, onu sattıkları için 18 kişiyi çoktan tutuklamıştı.
+
+64
+00:02:58,398 --> 00:03:04,653
+12 Ekim'de New York'taki bir mahkeme, Ruja Ignatova'yı sessizce dolandırıcılık ve kara para aklamakla suçladı.
+
+65
+00:03:04,653 --> 00:03:06,201
+Suçlamalar gizliydi.
+
+66
+00:03:06,561 --> 00:03:08,942
+FBI, kendisine önceden haber verilmiş olabileceğini düşünüyor.
+
+67
+00:03:09,302 --> 00:03:11,394
+On üç gün sonra, ayın 25'inde,
+
+68
+00:03:11,394 --> 00:03:15,133
+Sofya'dan Atina'ya sıradan bir ucuz uçuşa bindi.
+
+69
+00:03:15,493 --> 00:03:16,150
+İndi.
+
+70
+00:03:16,150 --> 00:03:18,959
+Ve bu, onunla ilgili son doğrulanmış görülme.
+
+71
+00:03:19,319 --> 00:03:20,638
+Tutuklama yok. Ceset yok.
+
+72
+00:03:20,638 --> 00:03:23,207
+Kimsenin izleyebildiği bir banka havalesi yok.
+
+73
+00:03:23,207 --> 00:03:24,387
+Öylece durdu.
+
+74
+00:03:24,747 --> 00:03:27,097
+Sofya'da şirketi satış yapmaya devam etti.
+
+75
+00:03:27,097 --> 00:03:30,270
+Küçük erkek kardeşi Konstantin yönetimi devraldı.
+
+76
+00:03:30,630 --> 00:03:34,581
+Yatırımcılara paranın gerçek olduğunu ve halka açık bir lansmanın yaklaştığını söyledi.
+
+77
+00:03:34,581 --> 00:03:37,017
+Savcılar daha sonra bunların hiçbirinin doğru olmadığını söyledi.
+
+78
+00:03:37,377 --> 00:03:39,155
+Paralar satılmaya devam etti.
+
+79
+00:03:39,155 --> 00:03:40,687
+Para gelmeye devam etti.
+
+80
+00:03:41,047 --> 00:03:44,045
+Ve bu videonun geri kalanının sorusu basit.
+
+81
+00:03:44,045 --> 00:03:45,061
+Hepsi nereye gitti?
+
+82
+00:03:47,561 --> 00:03:49,389
+Çoğunu kimse gösteremiyor.
+
+83
+00:03:49,389 --> 00:03:52,646
+Ama bazı izler bir mahkeme salonuna kadar takip edildi.
+
+84
+00:03:53,006 --> 00:03:55,568
+En büyüğü Mark Scott adında bir adamdan geçiyor.
+
+85
+00:03:55,568 --> 00:03:57,649
+Büyük bir Amerikan hukuk firmasında ortak.
+
+86
+00:03:58,009 --> 00:04:02,575
+2016'da Britanya Virjin Adaları'nda yatırım fonları kurdu.
+
+87
+00:04:02,575 --> 00:04:04,523
+Onlara Fenero fonları adını verdi.
+
+88
+00:04:04,883 --> 00:04:08,787
+Kâğıt üzerinde içindeki para zengin Avrupalı ailelerden geliyordu.
+
+89
+00:04:09,147 --> 00:04:14,598
+Gerçekte, jüriye göre bu, yaklaşık $400 milyon OneCoin parasıydı.
+
+90
+00:04:14,958 --> 00:04:18,113
+Fonlar parayı saygın bir yatırım gibi gösteriyordu.
+
+91
+00:04:18,113 --> 00:04:19,007
+Sonra para yoluna devam etti.
+
+92
+00:04:19,367 --> 00:04:21,937
+Scott bunun için $50 milyondan fazla aldı.
+
+93
+00:04:22,297 --> 00:04:24,625
+Bir yat aldı. Lüks arabalar.
+
+94
+00:04:24,625 --> 00:04:25,977
+Deniz kenarında evler.
+
+95
+00:04:26,337 --> 00:04:28,887
+57 fitlik bir yat. Cape Cod'da evler.
+
+96
+00:04:28,887 --> 00:04:32,529
+Hepsi, savcılara göre, Ruja'nın parasıyla ödendi.
+
+97
+00:04:32,889 --> 00:04:33,811
+İkinci bir iz.
+
+98
+00:04:33,811 --> 00:04:36,025
+Gilbert Armenta adında bir iş insanı.
+
+99
+00:04:36,025 --> 00:04:37,316
+Eski sevgilisi.
+
+100
+00:04:37,676 --> 00:04:41,272
+Yaklaşık $300 milyon OneCoin parasını akladığını kabul etti.
+
+101
+00:04:41,632 --> 00:04:42,095
+Üçüncüsü.
+
+102
+00:04:42,095 --> 00:04:44,815
+Şirketin kendi hukuk ve uyum sorumlusu,
+
+103
+00:04:44,815 --> 00:04:46,841
+şirketi dürüst tutması gereken kişi.
+
+104
+00:04:47,201 --> 00:04:50,855
+Savcılara göre $110 milyonluk transferi o ayarladı.
+
+105
+00:04:51,215 --> 00:04:53,394
+Ve Scott 2018'de tutuklandığında,
+
+106
+00:04:53,394 --> 00:04:57,026
+savcılara göre paniğe kapılıp belgeleri yakmaya başladı.
+
+107
+00:04:57,386 --> 00:04:59,025
+Bir de evler vardı.
+
+108
+00:04:59,025 --> 00:05:02,413
+Londra'da, ortadan kaybolan kadının adına kayıtlı iki daire.
+
+109
+00:05:02,773 --> 00:05:07,274
+Bu davalarda adı geçen tutarları toplayın, yaklaşık $1 milyara ulaşırsınız.
+
+110
+00:05:07,634 --> 00:05:08,777
+Dört milyardan fazlasının içinden.
+
+111
+00:05:11,277 --> 00:05:13,260
+Çevresindeki insanlar o kadar şanslı değildi.
+
+112
+00:05:13,620 --> 00:05:17,202
+Greenwood 2018'de bir Tayland adasındaki evinde tutuklandı.
+
+113
+00:05:17,202 --> 00:05:18,276
+Suçunu kabul etti.
+
+114
+00:05:18,636 --> 00:05:22,577
+2023'te New York'ta bir yargıç ona 20 yıl hapis verdi,
+
+115
+00:05:22,577 --> 00:05:25,342
+ve $300 milyona el konulmasına hükmetti.
+
+116
+00:05:25,702 --> 00:05:27,786
+Hayatımı mahvettim, dedi mahkemede,
+
+117
+00:05:27,786 --> 00:05:30,084
+ve birçok insana telafisi imkânsız zarar verdim.
+
+118
+00:05:30,444 --> 00:05:32,861
+Mark Scott yargılamada mahkûm edildi.
+
+119
+00:05:32,861 --> 00:05:34,638
+2024'te 10 yıl aldı.
+
+120
+00:05:34,998 --> 00:05:37,095
+Savcılar 17 yıl istemişti.
+
+121
+00:05:37,455 --> 00:05:39,414
+Gilbert Armenta. 5 yıl.
+
+122
+00:05:39,414 --> 00:05:41,451
+Uyum sorumlusu. 4.
+
+123
+00:05:41,811 --> 00:05:45,715
+Kardeşi savcılarla işbirliği yaptı ve Scott aleyhine tanıklık etti.
+
+124
+00:05:45,715 --> 00:05:48,600
+Zaten yattığı süreyle serbest kaldı.
+
+125
+00:05:48,960 --> 00:05:49,808
+Peki ya mağdurlar?
+
+126
+00:05:49,808 --> 00:05:53,996
+Savcılara göre çoğu muhtemelen paralarının hiçbirini geri alamayacaktı.
+
+127
+00:05:54,356 --> 00:05:59,159
+Bu yıl nisanda Adalet Bakanlığı nihayet bir tazminat süreci başlattı.
+
+128
+00:05:59,159 --> 00:06:03,193
+2014 ile 2019 arasında satın alanlar için yaklaşık $40 milyon.
+
+129
+00:06:03,553 --> 00:06:07,122
+Almanya'da savcılar Londra'daki iki daireyi sattı.
+
+130
+00:06:07,122 --> 00:06:10,048
+Mağdurlar için ayrılan yaklaşık €10 milyon.
+
+131
+00:06:10,408 --> 00:06:13,515
+Aşağı yukarı $50 milyon. $4 milyara karşı.
+
+132
+00:06:16,015 --> 00:06:18,791
+Geriye, gerisinin nerede olduğunu bilen tek kişi kalıyor.
+
+133
+00:06:19,151 --> 00:06:23,680
+2022'de FBI, Ruja Ignatova'yı en çok arananlar on kişilik listesine aldı.
+
+134
+00:06:23,680 --> 00:06:26,700
+Listenin tarihindeki yalnızca 11. kadın.
+
+135
+00:06:27,060 --> 00:06:30,734
+Europol onu o bahar zaten Avrupa'nın en çok arananlar listesine eklemişti.
+
+136
+00:06:31,094 --> 00:06:35,494
+İki yıl sonra ABD hükümeti ödülü $5 milyona çıkardı.
+
+137
+00:06:35,854 --> 00:06:39,034
+FBI, Alman pasaportuyla seyahat ediyor olabileceğini söylüyor.
+
+138
+00:06:39,034 --> 00:06:41,248
+Emirlikler'e, Rusya'ya, Almanya'ya,
+
+139
+00:06:41,248 --> 00:06:43,633
+Yunanistan'a ya da Doğu Avrupa'da bir yere.
+
+140
+00:06:43,993 --> 00:06:45,887
+Almanya kendi suçlamalarını yaptı.
+
+141
+00:06:45,887 --> 00:06:46,778
+Bulgaristan da öyle.
+
+142
+00:06:46,778 --> 00:06:49,842
+İki dava da orada olmayan bir sanığı bekliyor.
+
+143
+00:06:50,202 --> 00:06:51,659
+Daha karanlık bir teori var.
+
+144
+00:06:51,659 --> 00:06:57,793
+2023'te Bulgar bir araştırmacı gazetecilik kuruluşu, 2018'de öldürüldüğünü öne süren polis belgeleri yayımladı.
+
+145
+00:06:58,153 --> 00:06:59,879
+Ama belgeler imzasızdı.
+
+146
+00:06:59,879 --> 00:07:01,606
+Kaynağın sarhoş olduğu bildiriliyor.
+
+147
+00:07:01,606 --> 00:07:03,710
+Ve hiçbir makam bunu doğrulamadı.
+
+148
+00:07:04,070 --> 00:07:07,637
+Bu videonun tarihi itibarıyla FBI onu hâlâ arıyor.
+
+149
+00:07:07,637 --> 00:07:10,244
+Hukuk açısından hayatta.
+
+150
+00:07:10,604 --> 00:07:13,377
+Belki bir yerde yeni bir adla yaşıyor.
+
+151
+00:07:13,377 --> 00:07:15,366
+Belki de artık yok. Kimse bilemiyor.
+
+152
+00:07:15,726 --> 00:07:19,140
+Ve nerede olursa olsun, kayıp milyarlar da bir yerlerde.
+
+153
+00:07:22,240 --> 00:07:24,276
+Yani aralık sonu itibarıyla.
+
+154
+00:07:24,276 --> 00:07:25,905
+$4 milyardan fazla girdi.
+
+155
+00:07:26,265 --> 00:07:28,364
+Yaklaşık $1 milyarın izi mahkemede sürüldü.
+
+156
+00:07:28,364 --> 00:07:31,062
+Yaklaşık $50 milyon mağdurlara geri dönüyor.
+
+157
+00:07:31,422 --> 00:07:32,819
+Ortağı, avukat,
+
+158
+00:07:32,819 --> 00:07:36,137
+eski sevgili ve uyum sorumlusu, hepsi mahkûm oldu.
+
+159
+00:07:36,137 --> 00:07:37,185
+Kardeşi, serbest.
+
+160
+00:07:37,185 --> 00:07:39,921
+Ve kurucu, 9 yılı aşkın süredir kayıp.
+
+161
+00:07:40,281 --> 00:07:41,675
+Ve 2014'ten bir e-posta,
+
+162
+00:07:41,675 --> 00:07:45,312
+ilk para satılmadan önce planı ortaya koyan.
+
+163
+00:07:45,672 --> 00:07:48,070
+Parayı al. Kaç. Suçu başkasına at.
+
+164
+00:07:48,430 --> 00:07:51,932
+Dokuz yıl sonra, bu planın yalnızca bir kısmı kesin.
+
+165
+00:07:51,932 --> 00:07:52,461
+Kaçtı.
+
+166
+00:07:52,821 --> 00:07:53,954
+Burası Siphon Files.
+
+167
+00:07:53,954 --> 00:07:56,974
+Bu videodaki her iddianın kaynağı açıklamada.

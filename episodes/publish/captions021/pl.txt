@@ -1,0 +1,156 @@
+5 grudnia, w porze śniadania w Europie, przez świat przeszedł alarm.
+Monety Satoshiego się ruszają.
+50 bitcoinów, wydobytych w grudniu 2009 roku,
+opuściło portfel po raz pierwszy od prawie 17 lat.
+Jedna z największych firm śledzących blockchain oznaczyła ten portfel jako należący do Satoshiego Nakamoto.
+Twórcy Bitcoina.
+W ciągu kilku godzin etykieta zniknęła.
+Firma stwierdziła, że monety należały do jednego z pierwszych górników.
+Nie do Satoshiego.
+To był fałszywy alarm.
+Ale przez kilka godzin cały rynek wstrzymał oddech.
+Bo gdzieś na blockchainie leży około 1,1 miliona bitcoinów.
+Około 50 miliardów dolarów.
+Nietknięte od 2010 roku. Widoczne dla każdego.
+I jak dotąd poza zasięgiem wszystkich.
+To historia pieniędzy, które nigdy się nie ruszyły.
+I wszystkich, którzy próbują się do nich dostać.
+W styczniu 2009 roku ktoś posługujący się nazwiskiem Satoshi Nakamoto uruchomił pierwszy komputer Bitcoina.
+Mniej więcej co 10 minut sieć tworzyła nowe monety.
+Po 50 naraz.
+A w pierwszym roku prawie nikt inny jej nie uruchamiał.
+Więc jedna maszyna zebrała większość nagród.
+Blok po bloku, dzień po dniu.
+W 2013 roku badacz Sergio Demian Lerner zauważył wzór w tych wczesnych blokach.
+Odcisk palca zostawiony przez jednego dominującego górnika.
+Nazwano go wzorem Patoshi.
+I wskazywał na około 1,1 miliona monet.
+Nikt nie może udowodnić, że należą do Satoshiego.
+Ale prawie każdy, kto bada blockchain, w to wierzy.
+Tylko jeden przelew z tamtych czasów jest słynny.
+W styczniu 2009 roku Satoshi wysłał 10 monet programiście Halowi Finneyowi.
+To była pierwsza płatność między dwiema osobami w historii Bitcoina.
+Test.
+Potem wielki stos po prostu tam leżał.
+Po dzisiejszych cenach to około 50 miliardów dolarów.
+To umieściłoby tego, kto go kontroluje, wśród najbogatszych ludzi na Ziemi.
+Bez wydania choćby jednej monety.
+12 grudnia 2010 roku Satoshi po raz ostatni napisał na forum Bitcoina.
+Techniczna notka o nowej wersji programu.
+Nic o odejściu.
+Kilka miesięcy później, w kwietniu 2011 roku,
+programista Mike Hearn dostał e-mail.
+Było w nim: „Zająłem się innymi sprawami.
+Projekt jest w dobrych rękach, u Gavina i wszystkich innych”.
+A potem cisza. Od ponad 15 lat.
+Żadnych wywiadów. Żadnych zdjęć.
+Żadnej podpisanej wiadomości.
+Ani jedna moneta z wielkiego stosu się nie ruszyła.
+Zostają więc trzy możliwości.
+Tej osoby już nie ma. Kluczy już nie ma.
+Albo jedno i drugie wciąż gdzieś jest i czeka.
+Nikt nie wie, która.
+I właśnie ta niepewność sprawia, że ta fortuna jest tak dziwna.
+Bo jeśli nie da się znaleźć właściciela, ludzie spróbują go wskazać.
+W 2014 roku Newsweek umieścił na okładce kalifornijskiego inżyniera Doriana Nakamoto.
+Powiedział, że nie ma z tym nic wspólnego.
+Przez lata dziennikarze wskazali długą listę kryptografów i programistów.
+Każda wskazana żyjąca osoba zaprzeczyła.
+Dwie z tych osób, Hal Finney i Len Sassaman,
+zmarły, zanim pojawiły się teorie na ich temat.
+Nigdy nie pokazano żadnych kluczy.
+W kwietniu śledztwo New York Timesa wskazało brytyjskiego kryptografa, Adama Backa.
+Zaprzeczył.
+W tym miesiącu wiralowy wpis wskazał innego programistę, Davida Schwartza.
+On również zaprzeczył.
+A streamer, któremu przypisano wpis, stwierdził, że był fałszywy.
+Tylko jeden człowiek próbował to udowodnić w sądzie.
+Australijski informatyk Craig Wright latami twierdził, że jest Satoshim.
+W 2024 roku sędzia Sądu Najwyższego w Londynie orzekł, że nim nie jest.
+Że nie napisał dokumentu Bitcoina.
+Sędzia stwierdził, że Wright kłamał obszernie i wielokrotnie
+oraz fałszował dokumenty na wielką skalę.
+Później tego roku dalej twierdził to samo w nowych pozwach.
+Dostał 12 miesięcy więzienia w zawieszeniu na 2 lata.
+I jest prosty test, którego żaden z nich nigdy nie przeszedł.
+Przenieść jedną monetę z wczesnych bloków.
+Albo podpisać jedną wiadomość oryginalnymi kluczami.
+Nikt tego nie zrobił.
+Jeśli nikt nie upomina się o monety, czy może je przejąć ktoś inny?
+W 2026 roku ktoś spróbował. W sądzie w Nowym Jorku.
+Powód przedstawiający się jako Noah Doe, z dwiema małymi firmami z Wyoming,
+poprosił sędziego o przyznanie im ponad 39 000 starych adresów Bitcoina.
+W tych adresach: około 3,7 miliona monet.
+W tym, według wyliczeń Galaxy Research, te powiązane z Satoshim.
+Ich argumentem było nowojorskie prawo o rzeczach zgubionych.
+Ten sam rodzaj prawa, który dotyczy portfela zostawionego w pociągu.
+Twierdzili, że znaleźli monety,
+zgłosili je policji i nikt się nie zgłosił.
+Więc teraz monety powinny należeć do nich.
+W pozwie wycenili każdy adres na mniej niż 10 dolarów.
+Prawnik, który sam ma bitcoiny, Ian Cohen, włączył się bez wynagrodzenia, by się temu sprzeciwić.
+Jego argument był prosty.
+Sama bezczynność, choćby najdłuższa, nie jest porzuceniem.
+W czerwcu sędzia zawiesił sprawę.
+A potem blockchain odpowiedział sam.
+Dziesiątki rzekomo zgubionych adresów zaczęły przesuwać monety.
+W lipcu powodowie po cichu wycofali 44 z nich.
+Ich właściciele najwyraźniej nigdy niczego nie zgubili.
+Według dokumentów publicznych sprawa wciąż nie jest rozstrzygnięta.
+I ani jedna moneta nie zmieniła z jej powodu właściciela.
+Sąd nie może sięgnąć po monety.
+Ale jest drugie zagrożenie.
+I to nie potrzebuje sędziego.
+Bitcoina chroni rodzaj matematyki, której dzisiejsze komputery nie potrafią złamać.
+Wystarczająco duży komputer kwantowy mógłby, teoretycznie, pewnego dnia.
+A monety Satoshiego leżą w najstarszym typie adresu.
+Takim, który pokazuje swój klucz publiczny całemu światu.
+Dziś nikt nie potrafi ich złamać.
+Ale jeśli ten dzień kiedyś nadejdzie,
+największa nagroda na blockchainie leży na widoku.
+Więc w czerwcu założyciel Binance,
+Changpeng Zhao, rzucił pomysł w podcaście.
+Zaktualizować Bitcoina, by oparł się komputerom kwantowym.
+Dać wszystkim od 6 do 12 miesięcy na przeniesienie monet.
+A jeśli monety Satoshiego nadal się nie ruszą,
+społeczność mogłaby postanowić je zamrozić.
+Powiedział, że to nie jego decyzja.
+Ale pomysł podzielił świat Bitcoina.
+Dla jednych zamrożenie czyichkolwiek monet łamie jedyną obietnicę Bitcoina.
+Dla innych gorsze jest zostawienie 50 miliardów dolarów pierwszemu kwantowemu złodziejowi.
+Istnieje już projekt propozycji o nazwie BIP-361,
+który wygasiłby stare podpisy po upływie terminu.
+To projekt. Nic nie zostało przyjęte.
+A 3 grudnia dziewięciu znanych programistów Bitcoina uznało podpisy postkwantowe za swój główny priorytet.
+Pierwsze projekty mają powstać do końca stycznia.
+To, czy cokolwiek z tego zostanie przyjęte, zależy od ludzi, którzy prowadzą Bitcoina.
+Nie od nich. I nie od Satoshiego.
+Co sprowadza nas z powrotem do 5 grudnia.
+Monety, które ruszyły się tamtego ranka, nie należały do Satoshiego.
+Ale pochodziły z tych samych czasów.
+Od 3 grudnia ruszyło się ponad 130 wczesnych nagród po 50 monet.
+Większość z nich, według analityków, od jednego wczesnego górnika.
+Ktoś z tych pierwszych lat wciąż miał klucze.
+17 lat później.
+I to właśnie każe ludziom zastanawiać się nad wielkim stosem.
+20 grudnia Adam Back napisał, że jego zdaniem Satoshi przeniesie monety.
+Pomysł, że nie żyje albo zniszczył klucze, nazwał czystą spekulacją.
+Dzień później swoją własną prognozę też nazwał spekulacją.
+Ale wskazał na 2027 rok,
+gdy może pojawić się bezpieczniejszy typ adresu, jako rodzaj testu.
+Jeśli monety kiedykolwiek mają się ruszyć, to może być ten moment.
+Jeśli się ruszą, świat dowie się, że ktoś wciąż ma klucze.
+Jeśli nie, pytanie stanie się trudniejsze.
+Zamrozić je czy zostawić temu, kto pierwszy złamie zamek.
+Zatem, stan na koniec grudnia.
+Około 1,1 miliona bitcoinów, powiązanych z Satoshim wzorem w najstarszych blokach.
+Nietknięte od 2010 roku, według analityków.
+Jedynego człowieka, który się o nie upomniał, sąd uznał za oszusta.
+Każda inna wskazana osoba zaprzeczyła.
+Pozew, który próbował je przejąć, utknął.
+Plan ich zamrożenia to wciąż tylko debata.
+A jedyna osoba, która mogłaby wszystko rozstrzygnąć, nie odezwała się od 2011 roku.
+50 miliardów dolarów. Na widoku.
+I nikt nie może ich tknąć.
+To jest Siphon Files.
+Każde twierdzenie w tym filmie ma źródło w opisie.

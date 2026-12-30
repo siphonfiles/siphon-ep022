@@ -1,0 +1,548 @@
+[
+ {
+  "id": "t1",
+  "kind": "vo",
+  "text": "On the fifth of December, at breakfast time in Europe, an alert went round the world. Satoshi's coins are moving.",
+  "src": "S1, S2"
+ },
+ {
+  "id": "t2",
+  "kind": "vo",
+  "text": "Fifty bitcoin, mined in December two thousand and nine, had left a wallet for the first time in almost seventeen years.",
+  "src": "S1"
+ },
+ {
+  "id": "t3",
+  "kind": "vo",
+  "text": "One of the biggest blockchain tracking firms had that wallet labelled as Satoshi Nakamoto's. The inventor of Bitcoin.",
+  "src": "S1"
+ },
+ {
+  "id": "t4",
+  "kind": "vo",
+  "text": "Within hours, the label was gone. The firm said the coins belonged to an early miner. Not to Satoshi.",
+  "src": "S1"
+ },
+ {
+  "id": "t5",
+  "kind": "vo",
+  "text": "It was a false alarm. But for a few hours, the whole market held its breath.",
+  "src": "S1, S2"
+ },
+ {
+  "id": "t6",
+  "kind": "vo",
+  "text": "Because somewhere on the blockchain sit about one point one million bitcoin. Around fifty billion dollars.",
+  "src": "S4"
+ },
+ {
+  "id": "t7",
+  "kind": "vo",
+  "text": "Untouched since twenty ten. Visible to anyone. And, so far, out of reach of everyone.",
+  "src": "S1, S4"
+ },
+ {
+  "id": "t8",
+  "kind": "vo",
+  "text": "This is the story of the money that never moved. And of everyone trying to get to it.",
+  "src": null
+ },
+ {
+  "id": "c0",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "SATOSHI'S $50 BILLION: WHY NOBODY CAN TOUCH IT"
+ },
+ {
+  "id": "c1",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "1 \u00b7 THE COINS"
+ },
+ {
+  "id": "a1",
+  "kind": "vo",
+  "text": "In January two thousand and nine, someone using the name Satoshi Nakamoto switched on the first Bitcoin computer.",
+  "src": "S4"
+ },
+ {
+  "id": "a2",
+  "kind": "vo",
+  "text": "Every ten minutes or so, the network created new coins. Fifty at a time. And in the first year, almost nobody else was running it.",
+  "src": "S4"
+ },
+ {
+  "id": "a3",
+  "kind": "vo",
+  "text": "So one machine collected most of the rewards. Block after block, day after day.",
+  "src": "S4"
+ },
+ {
+  "id": "a4",
+  "kind": "vo",
+  "text": "In twenty thirteen, a researcher called Sergio Demian Lerner noticed a pattern in those early blocks. A fingerprint left by one dominant miner.",
+  "src": "S4"
+ },
+ {
+  "id": "a5",
+  "kind": "vo",
+  "text": "It became known as the Patoshi pattern. And it pointed to around one point one million coins.",
+  "src": "S4"
+ },
+ {
+  "id": "a6",
+  "kind": "vo",
+  "text": "Nobody can prove they belong to Satoshi. But almost everyone who studies the blockchain believes they do.",
+  "src": "S4"
+ },
+ {
+  "id": "a7",
+  "kind": "vo",
+  "text": "Only one transfer from that era is famous. In January two thousand and nine, Satoshi sent ten coins to a programmer called Hal Finney.",
+  "src": "S5"
+ },
+ {
+  "id": "a8",
+  "kind": "vo",
+  "text": "It was the first person-to-person payment in Bitcoin's history. A test.",
+  "src": "S5"
+ },
+ {
+  "id": "a9",
+  "kind": "vo",
+  "text": "After that, the big pile just sat there. At today's prices, around fifty billion dollars.",
+  "src": "S4"
+ },
+ {
+  "id": "a10",
+  "kind": "vo",
+  "text": "That would put whoever controls it among the richest people on Earth. Without a single coin ever being spent.",
+  "src": "S4"
+ },
+ {
+  "id": "c2",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "2 \u00b7 THE MAN WHO LEFT"
+ },
+ {
+  "id": "b1",
+  "kind": "vo",
+  "text": "On the twelfth of December, twenty ten, Satoshi posted on a Bitcoin forum for the last time.",
+  "src": "S2"
+ },
+ {
+  "id": "b2",
+  "kind": "vo",
+  "text": "A technical note about a new version of the software. Nothing about leaving.",
+  "src": "S2"
+ },
+ {
+  "id": "b3",
+  "kind": "vo",
+  "text": "A few months later, in April twenty eleven, a developer called Mike Hearn received an email.",
+  "src": "S3"
+ },
+ {
+  "id": "b4",
+  "kind": "vo",
+  "text": "It said: I've moved on to other things. It's in good hands with Gavin and everyone.",
+  "src": "S3"
+ },
+ {
+  "id": "b5",
+  "kind": "vo",
+  "text": "And then, silence. For more than fifteen years.",
+  "src": "S3"
+ },
+ {
+  "id": "b6",
+  "kind": "vo",
+  "text": "No interviews. No photographs. No signed message. Not one coin from the big pile moved.",
+  "src": "S1, S4"
+ },
+ {
+  "id": "b7",
+  "kind": "vo",
+  "text": "Which leaves three possibilities. The person is gone. The keys are gone. Or both are still out there, waiting.",
+  "src": "S6"
+ },
+ {
+  "id": "b8",
+  "kind": "vo",
+  "text": "Nobody knows which. And that uncertainty is exactly what makes the fortune so strange.",
+  "src": "S6"
+ },
+ {
+  "id": "c3",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "3 \u00b7 THE NAMES"
+ },
+ {
+  "id": "k1",
+  "kind": "vo",
+  "text": "Because if you can't find the owner, people will try to name one.",
+  "src": "S12"
+ },
+ {
+  "id": "k2",
+  "kind": "vo",
+  "text": "In twenty fourteen, Newsweek put a Californian engineer called Dorian Nakamoto on its cover. He said he had nothing to do with it.",
+  "src": "S11"
+ },
+ {
+  "id": "k3",
+  "kind": "vo",
+  "text": "Over the years, journalists have named a long list of cryptographers and developers. Every living person named has denied it.",
+  "src": "S12"
+ },
+ {
+  "id": "k4",
+  "kind": "vo",
+  "text": "Two of the names, Hal Finney and Len Sassaman, died before the theories about them appeared. No keys were ever shown.",
+  "src": "S12"
+ },
+ {
+  "id": "k5",
+  "kind": "vo",
+  "text": "In April, a New York Times investigation pointed at a British cryptographer, Adam Back. He denied it.",
+  "src": "S6"
+ },
+ {
+  "id": "k6",
+  "kind": "vo",
+  "text": "This month, a viral post named another developer, David Schwartz. He denied it too. And the streamer it was credited to said the post was fake.",
+  "src": "S12"
+ },
+ {
+  "id": "k7",
+  "kind": "vo",
+  "text": "Only one man ever tried to prove it in court.",
+  "src": "S10"
+ },
+ {
+  "id": "k8",
+  "kind": "vo",
+  "text": "An Australian computer scientist called Craig Wright said for years that he was Satoshi.",
+  "src": "S10"
+ },
+ {
+  "id": "k9",
+  "kind": "vo",
+  "text": "In twenty twenty-four, a High Court judge in London ruled that he was not. That he had not written the Bitcoin paper.",
+  "src": "S10"
+ },
+ {
+  "id": "k10",
+  "kind": "vo",
+  "text": "The judge found that Wright had lied extensively and repeatedly, and forged documents on a grand scale.",
+  "src": "S10"
+ },
+ {
+  "id": "k11",
+  "kind": "vo",
+  "text": "Later that year, he kept making the claim in new lawsuits. He was given a twelve-month prison sentence, suspended for two years.",
+  "src": "S10"
+ },
+ {
+  "id": "k12",
+  "kind": "vo",
+  "text": "And there's a simple test that none of them has ever passed. Move one coin from the early blocks. Or sign one message with the original keys.",
+  "src": "S12"
+ },
+ {
+  "id": "k13",
+  "kind": "vo",
+  "text": "No one has.",
+  "src": "S12"
+ },
+ {
+  "id": "c4",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "4 \u00b7 THE COURT"
+ },
+ {
+  "id": "d1",
+  "kind": "vo",
+  "text": "If nobody claims the coins, can somebody else take them?",
+  "src": "S7"
+ },
+ {
+  "id": "d2",
+  "kind": "vo",
+  "text": "In twenty twenty-six, someone tried. In a New York courtroom.",
+  "src": "S7"
+ },
+ {
+  "id": "d3",
+  "kind": "vo",
+  "text": "A plaintiff calling himself Noah Doe, with two small companies from Wyoming, asked a judge to give them more than thirty-nine thousand old Bitcoin addresses.",
+  "src": "S7"
+ },
+ {
+  "id": "d4",
+  "kind": "vo",
+  "text": "Inside those addresses: about three point seven million coins. Including, by Galaxy Research's count, the ones linked to Satoshi.",
+  "src": "S7"
+ },
+ {
+  "id": "d5",
+  "kind": "vo",
+  "text": "Their argument was New York's law on lost property. The same kind of law that covers a wallet left on a train.",
+  "src": "S7"
+ },
+ {
+  "id": "d6",
+  "kind": "vo",
+  "text": "They said they had found the coins, reported them to the police, and nobody had come forward. So now the coins should be theirs.",
+  "src": "S7"
+ },
+ {
+  "id": "d7",
+  "kind": "vo",
+  "text": "In their filing, they valued each address at under ten dollars.",
+  "src": "S7"
+ },
+ {
+  "id": "d8",
+  "kind": "vo",
+  "text": "A lawyer who owns bitcoin, Ian Cohen, stepped in, unpaid, to argue against it.",
+  "src": "S7"
+ },
+ {
+  "id": "d9",
+  "kind": "vo",
+  "text": "His point was simple. Mere inactivity, no matter how long, is not abandonment.",
+  "src": "S7"
+ },
+ {
+  "id": "d10",
+  "kind": "vo",
+  "text": "In June, the judge paused the case.",
+  "src": "S7"
+ },
+ {
+  "id": "d11",
+  "kind": "vo",
+  "text": "And then the blockchain answered for itself. Dozens of the so-called lost addresses started moving coins.",
+  "src": "S7"
+ },
+ {
+  "id": "d12",
+  "kind": "vo",
+  "text": "In July, the plaintiffs quietly dropped forty-four of them. Their owners had clearly never lost anything.",
+  "src": "S7"
+ },
+ {
+  "id": "d13",
+  "kind": "vo",
+  "text": "As far as public filings show, the case is still unresolved. And not one coin has changed hands because of it.",
+  "src": "S7"
+ },
+ {
+  "id": "c5",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "5 \u00b7 THE CODE"
+ },
+ {
+  "id": "e1",
+  "kind": "vo",
+  "text": "The court can't reach the coins. But there's a second threat. And this one doesn't need a judge.",
+  "src": "S13"
+ },
+ {
+  "id": "e2",
+  "kind": "vo",
+  "text": "Bitcoin is protected by a kind of maths that today's computers can't break.",
+  "src": "S13"
+ },
+ {
+  "id": "e3",
+  "kind": "vo",
+  "text": "A big enough quantum computer, in theory, one day, could.",
+  "src": "S13"
+ },
+ {
+  "id": "e4",
+  "kind": "vo",
+  "text": "And Satoshi's coins sit in the oldest kind of address. The kind that shows its public key to the whole world.",
+  "src": "S13"
+ },
+ {
+  "id": "e5",
+  "kind": "vo",
+  "text": "Nobody can break them today. But if that day ever comes, the biggest prize on the blockchain is sitting in plain sight.",
+  "src": "S13"
+ },
+ {
+  "id": "e6",
+  "kind": "vo",
+  "text": "So in June, the founder of Binance, Changpeng Zhao, floated an idea on a podcast.",
+  "src": "S8"
+ },
+ {
+  "id": "e7",
+  "kind": "vo",
+  "text": "Upgrade Bitcoin to resist quantum computers. Give everyone six to twelve months to move their coins. And if Satoshi's coins still don't move, the community could decide to freeze them.",
+  "src": "S8"
+ },
+ {
+  "id": "e8",
+  "kind": "vo",
+  "text": "He said it was not his decision. But the idea split the Bitcoin world.",
+  "src": "S8"
+ },
+ {
+  "id": "e9",
+  "kind": "vo",
+  "text": "For some, freezing anyone's coins breaks the one promise Bitcoin makes. For others, leaving fifty billion dollars to the first quantum thief is worse.",
+  "src": "S8, S9"
+ },
+ {
+  "id": "e10",
+  "kind": "vo",
+  "text": "There is already a draft proposal, called BIP three six one, that would end the old signatures after a deadline. It's a draft. Nothing has been adopted.",
+  "src": "S9"
+ },
+ {
+  "id": "e11",
+  "kind": "vo",
+  "text": "And on the third of December, nine well-known Bitcoin developers made post-quantum signatures their top priority. With first drafts due by the end of January.",
+  "src": "S9"
+ },
+ {
+  "id": "e12",
+  "kind": "vo",
+  "text": "Whether any of it is adopted is up to the people who run Bitcoin. Not to them. And not to Satoshi.",
+  "src": "S9"
+ },
+ {
+  "id": "c6",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "6 \u00b7 THE LAST MOVE"
+ },
+ {
+  "id": "h1",
+  "kind": "vo",
+  "text": "Which brings us back to the fifth of December.",
+  "src": "S1"
+ },
+ {
+  "id": "h2",
+  "kind": "vo",
+  "text": "The coins that moved that morning were not Satoshi's. But they came from the same era.",
+  "src": "S1"
+ },
+ {
+  "id": "h3",
+  "kind": "vo",
+  "text": "Since the third of December, more than a hundred and thirty early fifty-coin rewards had moved. Most of them, the trackers said, from one early miner.",
+  "src": "S1"
+ },
+ {
+  "id": "h4",
+  "kind": "vo",
+  "text": "Someone from those first years still had the keys. Seventeen years later.",
+  "src": "S1"
+ },
+ {
+  "id": "h5",
+  "kind": "vo",
+  "text": "And that is what makes people wonder about the big pile.",
+  "src": "S6"
+ },
+ {
+  "id": "h6",
+  "kind": "vo",
+  "text": "On the twentieth of December, Adam Back wrote that he thinks Satoshi will move the coins. The idea that he's dead, or burned his keys, he called pure speculation.",
+  "src": "S6"
+ },
+ {
+  "id": "h7",
+  "kind": "vo",
+  "text": "A day later, he called his own prediction speculation too.",
+  "src": "S6"
+ },
+ {
+  "id": "h8",
+  "kind": "vo",
+  "text": "But he pointed to twenty twenty-seven, when a safer address type could arrive, as a kind of test.",
+  "src": "S6"
+ },
+ {
+  "id": "h9",
+  "kind": "vo",
+  "text": "If the coins are ever going to move, that may be the moment.",
+  "src": "S6"
+ },
+ {
+  "id": "h10",
+  "kind": "vo",
+  "text": "If they move, the world learns that someone still holds the keys.",
+  "src": "S6"
+ },
+ {
+  "id": "h11",
+  "kind": "vo",
+  "text": "If they don't, the question gets harder. Freeze them, or leave them to whoever breaks the lock first.",
+  "src": "S8, S9"
+ },
+ {
+  "id": "c7a",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "STATUS \u00b7 30 DECEMBER 2026"
+ },
+ {
+  "id": "f1",
+  "kind": "vo",
+  "text": "So, as of the end of December. About one point one million bitcoin, linked to Satoshi by a pattern in the oldest blocks.",
+  "src": "S4"
+ },
+ {
+  "id": "f2",
+  "kind": "vo",
+  "text": "Untouched since twenty ten, according to the trackers.",
+  "src": "S1"
+ },
+ {
+  "id": "f3",
+  "kind": "vo",
+  "text": "One man who claimed them was ruled a fraud by a court. Every other person named has denied it.",
+  "src": "S10, S12"
+ },
+ {
+  "id": "f4",
+  "kind": "vo",
+  "text": "A lawsuit that tried to take them has stalled. A plan to freeze them is still only a debate.",
+  "src": "S7, S8"
+ },
+ {
+  "id": "f5",
+  "kind": "vo",
+  "text": "And the only person who can settle all of it has not said a word since twenty eleven.",
+  "src": "S3"
+ },
+ {
+  "id": "f6",
+  "kind": "vo",
+  "text": "Fifty billion dollars. In plain sight. And nobody can touch it.",
+  "src": "S4"
+ },
+ {
+  "id": "f7",
+  "kind": "vo",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "src": null
+ },
+ {
+  "id": "c7",
+  "kind": "card",
+  "dur": 3.0,
+  "text": "SOURCES IN THE DESCRIPTION"
+ }
+]

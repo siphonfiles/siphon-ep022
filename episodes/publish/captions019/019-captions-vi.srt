@@ -1,0 +1,667 @@
+1
+00:00:00,600 --> 00:00:01,336
+Tháng 8 năm 2014.
+
+2
+00:00:01,336 --> 00:00:04,095
+Hai người đang lên kế hoạch cho một đồng tiền mã hóa mới.
+
+3
+00:00:04,095 --> 00:00:07,284
+Một trong hai viết email về việc mọi chuyện nên kết thúc thế nào.
+
+4
+00:00:07,644 --> 00:00:09,314
+Cô ta gọi đó là chiến lược rút lui.
+
+5
+00:00:09,314 --> 00:00:11,522
+Và lựa chọn đầu tiên trong danh sách là thế này.
+
+6
+00:00:11,882 --> 00:00:14,278
+Lấy tiền rồi chạy, và đổ lỗi cho người khác.
+
+7
+00:00:14,638 --> 00:00:17,811
+Ba năm sau, cô ta lên chuyến bay từ Sofia đến Athens,
+
+8
+00:00:17,811 --> 00:00:19,344
+và không bao giờ được nhìn thấy nữa.
+
+9
+00:00:19,704 --> 00:00:23,835
+Khi đó, người dân khắp thế giới đã đổ hơn $4 tỷ vào đồng tiền của cô ta.
+
+10
+00:00:24,195 --> 00:00:29,328
+Đến nay, công tố viên Mỹ có khoảng $40 triệu sẵn sàng hoàn trả.
+
+11
+00:00:29,328 --> 00:00:30,995
+Đại khái cứ $100 thì được $1.
+
+12
+00:00:31,355 --> 00:00:33,436
+Đây là câu chuyện về nơi phần còn lại đã đi.
+
+13
+00:00:38,686 --> 00:00:41,850
+Người phụ nữ viết email đó là Ruja Ignatova.
+
+14
+00:00:41,850 --> 00:00:43,271
+Tiến sĩ Ruja, trên sân khấu.
+
+15
+00:00:43,271 --> 00:00:45,144
+Cryptoqueen, với người hâm mộ.
+
+16
+00:00:45,504 --> 00:00:50,536
+Cô có bằng tiến sĩ luật và một công ty ở Sofia, Bulgaria, tên là OneCoin.
+
+17
+00:00:50,896 --> 00:00:54,518
+Đồng sáng lập là một người bán hàng Thụy Điển gốc Anh tên Sebastian Greenwood.
+
+18
+00:00:54,878 --> 00:00:56,091
+Lời chào mời rất đơn giản.
+
+19
+00:00:56,091 --> 00:00:58,113
+Bitcoin đã làm giàu cho những người mua sớm.
+
+20
+00:00:58,113 --> 00:00:59,846
+OneCoin sẽ là cái tiếp theo.
+
+21
+00:00:59,846 --> 00:01:01,810
+Có người gọi nó là sát thủ Bitcoin.
+
+22
+00:01:02,170 --> 00:01:03,849
+Bạn không mua đồng tiền trực tiếp.
+
+23
+00:01:03,849 --> 00:01:06,901
+Bạn mua một gói giáo dục, và tiền đi kèm theo.
+
+24
+00:01:07,261 --> 00:01:09,880
+Rồi bạn được trả tiền vì kéo thêm người mua tiếp theo.
+
+25
+00:01:09,880 --> 00:01:10,995
+Và người sau nữa.
+
+26
+00:01:11,355 --> 00:01:13,098
+Trên màn hình, số tiền của bạn tăng lên.
+
+27
+00:01:13,098 --> 00:01:15,562
+Giá dường như chỉ đi theo một hướng.
+
+28
+00:01:15,922 --> 00:01:19,793
+Nhưng tiền mã hóa thật có một sổ cái công khai mà ai cũng kiểm tra được.
+
+29
+00:01:19,793 --> 00:01:21,120
+OneCoin không có.
+
+30
+00:01:21,480 --> 00:01:24,531
+Theo công tố viên, giá chỉ đơn giản do công ty đặt ra.
+
+31
+00:01:24,531 --> 00:01:28,345
+Trong một email, cô ta nói về việc giả lập lên xuống, để trông như thật.
+
+32
+00:01:28,705 --> 00:01:31,538
+Trong nội bộ, các nhà sáng lập có một cái tên cho sản phẩm.
+
+33
+00:01:31,538 --> 00:01:32,180
+Trashy coin.
+
+34
+00:01:32,540 --> 00:01:35,054
+Trong một email khác, cô ta nói còn thẳng hơn.
+
+35
+00:01:35,054 --> 00:01:36,980
+Họ thực ra chẳng đào gì cả.
+
+36
+00:01:36,980 --> 00:01:38,960
+Họ chỉ kể cho mọi người nghe đủ thứ.
+
+37
+00:01:39,320 --> 00:01:40,846
+Không ai truy được tiền của mình.
+
+38
+00:01:40,846 --> 00:01:43,259
+Và không ai tiêu được dù chỉ một đồng vào việc gì.
+
+39
+00:01:45,759 --> 00:01:47,409
+Không điều gì trong số đó làm nó chậm lại.
+
+40
+00:01:47,409 --> 00:01:49,472
+Nó vận hành nhờ người kéo người.
+
+41
+00:01:49,472 --> 00:01:51,063
+Bạn bè bán cho bạn bè.
+
+42
+00:01:51,063 --> 00:01:52,772
+Gia đình bán cho gia đình.
+
+43
+00:01:53,132 --> 00:01:54,505
+Rồi đến những sự kiện lớn.
+
+44
+00:01:54,505 --> 00:01:58,788
+Ruja trên sân khấu, dưới ánh đèn, hứa hẹn một đồng tiền sẽ thay đổi thế giới.
+
+45
+00:01:59,148 --> 00:02:02,507
+Chỉ trong hai năm, từ cuối 2014 đến cuối 2016,
+
+46
+00:02:02,507 --> 00:02:05,438
+công ty thu về hơn $4 tỷ.
+
+47
+00:02:05,798 --> 00:02:10,007
+Theo hồ sơ tòa án, gần $3 tỷ trong số đó được tính là lợi nhuận.
+
+48
+00:02:10,367 --> 00:02:13,660
+Riêng Greenwood mỗi tháng đều được chia phần doanh thu.
+
+49
+00:02:13,660 --> 00:02:15,623
+Cuối cùng, khoảng $300 triệu.
+
+50
+00:02:15,983 --> 00:02:17,405
+Trong một tin nhắn gửi em trai cô ta,
+
+51
+00:02:17,405 --> 00:02:19,822
+Greenwood gọi những người mua đồng tiền là lũ ngốc.
+
+52
+00:02:20,182 --> 00:02:22,322
+Hàng triệu người. Tiền thật đổ vào.
+
+53
+00:02:22,322 --> 00:02:23,833
+Con số trên màn hình đi ra.
+
+54
+00:02:24,193 --> 00:02:25,901
+Và lời hứa rằng, bất cứ ngày nào,
+
+55
+00:02:25,901 --> 00:02:30,011
+đồng tiền sẽ được niêm yết trên sàn thật, nơi cuối cùng bạn có thể bán nó.
+
+56
+00:02:30,371 --> 00:02:33,573
+Bên trong, một email của cô ta đặt mục tiêu cho giá.
+
+57
+00:02:33,573 --> 00:02:36,002
+Luôn đóng cửa ngày ở mức cao. Tạo niềm tin.
+
+58
+00:02:36,362 --> 00:02:37,613
+Ngày đó không bao giờ đến.
+
+59
+00:02:37,973 --> 00:02:40,569
+Vì bạn không thể niêm yết một đồng tiền không thật sự tồn tại.
+
+60
+00:02:40,929 --> 00:02:45,323
+Năm 2014, cô ta đã viết cho Greenwood rằng đây có lẽ không phải điều đáng tự hào.
+
+61
+00:02:45,323 --> 00:02:48,166
+Trừ khi trong nội bộ, cô ta nói thêm, lúc họ kiếm được tiền.
+
+62
+00:02:50,666 --> 00:02:54,265
+Đến năm 2017, các nhà điều tra ở nhiều nước đang áp sát.
+
+63
+00:02:54,625 --> 00:02:58,038
+Ở Ấn Độ, cảnh sát đã bắt 18 người vì bán nó.
+
+64
+00:02:58,398 --> 00:03:04,653
+Ngày 12 tháng 10, một tòa án ở New York lặng lẽ buộc tội Ruja Ignatova gian lận và rửa tiền.
+
+65
+00:03:04,653 --> 00:03:06,201
+Cáo trạng được niêm phong.
+
+66
+00:03:06,561 --> 00:03:08,942
+FBI tin rằng có thể cô ta đã được báo trước.
+
+67
+00:03:09,302 --> 00:03:11,394
+Mười ba ngày sau, vào ngày 25,
+
+68
+00:03:11,394 --> 00:03:15,133
+cô ta lên một chuyến bay giá rẻ bình thường từ Sofia đến Athens.
+
+69
+00:03:15,493 --> 00:03:16,150
+Cô ta hạ cánh.
+
+70
+00:03:16,150 --> 00:03:18,959
+Và đó là lần xuất hiện cuối cùng được xác nhận.
+
+71
+00:03:19,319 --> 00:03:20,638
+Không bị bắt. Không có thi thể.
+
+72
+00:03:20,638 --> 00:03:23,207
+Không có giao dịch ngân hàng nào để lần theo.
+
+73
+00:03:23,207 --> 00:03:24,387
+Cô ta cứ thế biến mất.
+
+74
+00:03:24,747 --> 00:03:27,097
+Ở Sofia, công ty của cô ta vẫn tiếp tục bán.
+
+75
+00:03:27,097 --> 00:03:30,270
+Em trai cô, Konstantin, đứng ra điều hành.
+
+76
+00:03:30,630 --> 00:03:34,581
+Anh ta nói với nhà đầu tư rằng đồng tiền là thật và sắp ra mắt công khai.
+
+77
+00:03:34,581 --> 00:03:37,017
+Sau đó công tố viên nói rằng không điều gì trong đó là thật.
+
+78
+00:03:37,377 --> 00:03:39,155
+Tiền vẫn tiếp tục được bán.
+
+79
+00:03:39,155 --> 00:03:40,687
+Tiền thật vẫn tiếp tục đổ vào.
+
+80
+00:03:41,047 --> 00:03:44,045
+Và câu hỏi của phần còn lại video này rất đơn giản.
+
+81
+00:03:44,045 --> 00:03:45,061
+Tất cả đã đi đâu?
+
+82
+00:03:47,561 --> 00:03:49,389
+Phần lớn, không ai chỉ ra được.
+
+83
+00:03:49,389 --> 00:03:52,646
+Nhưng có những dấu vết đã được lần theo tới tận phòng xử án.
+
+84
+00:03:53,006 --> 00:03:55,568
+Dấu vết lớn nhất đi qua một người tên Mark Scott.
+
+85
+00:03:55,568 --> 00:03:57,649
+Một luật sư thành viên của một hãng luật lớn ở Mỹ.
+
+86
+00:03:58,009 --> 00:04:02,575
+Năm 2016, ông ta lập các quỹ đầu tư ở Quần đảo Virgin thuộc Anh.
+
+87
+00:04:02,575 --> 00:04:04,523
+Ông ta gọi chúng là các quỹ Fenero.
+
+88
+00:04:04,883 --> 00:04:08,787
+Trên giấy tờ, tiền trong đó đến từ các gia đình giàu có châu Âu.
+
+89
+00:04:09,147 --> 00:04:14,598
+Thực tế, theo bồi thẩm đoàn, đó là khoảng $400 triệu tiền của OneCoin.
+
+90
+00:04:14,958 --> 00:04:18,113
+Các quỹ làm cho tiền trông như một khoản đầu tư đàng hoàng.
+
+91
+00:04:18,113 --> 00:04:19,007
+Rồi tiền lại đi tiếp.
+
+92
+00:04:19,367 --> 00:04:21,937
+Scott được trả hơn $50 triệu cho việc đó.
+
+93
+00:04:22,297 --> 00:04:24,625
+Ông ta mua du thuyền. Xe hơi hạng sang.
+
+94
+00:04:24,625 --> 00:04:25,977
+Nhà bên bờ biển.
+
+95
+00:04:26,337 --> 00:04:28,887
+Một du thuyền 57 feet. Nhà ở Cape Cod.
+
+96
+00:04:28,887 --> 00:04:32,529
+Tất cả được trả, theo công tố viên, bằng tiền của Ruja.
+
+97
+00:04:32,889 --> 00:04:33,811
+Dấu vết thứ hai.
+
+98
+00:04:33,811 --> 00:04:36,025
+Một doanh nhân tên Gilbert Armenta.
+
+99
+00:04:36,025 --> 00:04:37,316
+Bạn trai cũ của cô ta.
+
+100
+00:04:37,676 --> 00:04:41,272
+Ông ta thừa nhận đã rửa khoảng $300 triệu tiền OneCoin.
+
+101
+00:04:41,632 --> 00:04:42,095
+Dấu vết thứ ba.
+
+102
+00:04:42,095 --> 00:04:44,815
+Chính trưởng bộ phận pháp lý và tuân thủ của công ty,
+
+103
+00:04:44,815 --> 00:04:46,841
+người lẽ ra phải giữ cho nó trung thực.
+
+104
+00:04:47,201 --> 00:04:50,855
+Theo công tố viên, bà ta đã sắp xếp vụ chuyển $110 triệu.
+
+105
+00:04:51,215 --> 00:04:53,394
+Và khi Scott bị bắt năm 2018,
+
+106
+00:04:53,394 --> 00:04:57,026
+theo công tố viên, bà ta hoảng loạn và bắt đầu đốt tài liệu.
+
+107
+00:04:57,386 --> 00:04:59,025
+Rồi còn có nhà cửa.
+
+108
+00:04:59,025 --> 00:05:02,413
+Hai căn hộ ở London, đứng tên người phụ nữ đã biến mất.
+
+109
+00:05:02,773 --> 00:05:07,274
+Cộng các khoản được nêu trong những vụ án này, bạn được khoảng $1 tỷ.
+
+110
+00:05:07,634 --> 00:05:08,777
+Trên tổng số hơn bốn.
+
+111
+00:05:11,277 --> 00:05:13,260
+Những người quanh cô ta không may mắn như vậy.
+
+112
+00:05:13,620 --> 00:05:17,202
+Greenwood bị bắt tại nhà trên một hòn đảo ở Thái Lan năm 2018.
+
+113
+00:05:17,202 --> 00:05:18,276
+Ông ta nhận tội.
+
+114
+00:05:18,636 --> 00:05:22,577
+Năm 2023, một thẩm phán ở New York tuyên ông ta 20 năm tù,
+
+115
+00:05:22,577 --> 00:05:25,342
+và buộc ông ta nộp lại $300 triệu.
+
+116
+00:05:25,702 --> 00:05:27,786
+Tôi đã hủy hoại cuộc đời mình, ông ta nói trước tòa,
+
+117
+00:05:27,786 --> 00:05:30,084
+và gây ra tổn hại không thể cứu vãn cho rất nhiều người.
+
+118
+00:05:30,444 --> 00:05:32,861
+Mark Scott bị kết tội tại phiên xử.
+
+119
+00:05:32,861 --> 00:05:34,638
+Năm 2024, ông ta nhận 10 năm.
+
+120
+00:05:34,998 --> 00:05:37,095
+Công tố viên đã đề nghị 17.
+
+121
+00:05:37,455 --> 00:05:39,414
+Gilbert Armenta. 5 năm.
+
+122
+00:05:39,414 --> 00:05:41,451
+Trưởng bộ phận tuân thủ. 4.
+
+123
+00:05:41,811 --> 00:05:45,715
+Em trai cô ta hợp tác với công tố viên và làm chứng chống lại Scott.
+
+124
+00:05:45,715 --> 00:05:48,600
+Anh ta được tự do với thời gian đã thụ án.
+
+125
+00:05:48,960 --> 00:05:49,808
+Còn các nạn nhân?
+
+126
+00:05:49,808 --> 00:05:53,996
+Theo công tố viên, phần lớn có lẽ sẽ không bao giờ lấy lại được đồng nào.
+
+127
+00:05:54,356 --> 00:05:59,159
+Tháng 4 năm nay, Bộ Tư pháp cuối cùng đã mở quy trình yêu cầu bồi thường.
+
+128
+00:05:59,159 --> 00:06:03,193
+Khoảng $40 triệu, cho những người mua từ 2014 đến 2019.
+
+129
+00:06:03,553 --> 00:06:07,122
+Ở Đức, công tố viên đã bán hai căn hộ ở London.
+
+130
+00:06:07,122 --> 00:06:10,048
+Khoảng €10 triệu, để dành cho nạn nhân.
+
+131
+00:06:10,408 --> 00:06:13,515
+$50 triệu, xấp xỉ. So với $4 tỷ.
+
+132
+00:06:16,015 --> 00:06:18,791
+Còn lại một người duy nhất biết phần còn lại ở đâu.
+
+133
+00:06:19,151 --> 00:06:23,680
+Năm 2022, FBI đưa Ruja Ignatova vào danh sách mười kẻ bị truy nã gắt gao nhất.
+
+134
+00:06:23,680 --> 00:06:26,700
+Chỉ là người phụ nữ thứ 11 trong lịch sử danh sách này.
+
+135
+00:06:27,060 --> 00:06:30,734
+Mùa xuân năm đó, Europol đã đưa cô ta vào danh sách truy nã gắt gao nhất châu Âu.
+
+136
+00:06:31,094 --> 00:06:35,494
+Hai năm sau, chính phủ Mỹ nâng tiền thưởng lên $5 triệu.
+
+137
+00:06:35,854 --> 00:06:39,034
+FBI cho biết cô ta có thể đi lại bằng hộ chiếu Đức.
+
+138
+00:06:39,034 --> 00:06:41,248
+Đến Các Tiểu vương quốc, đến Nga, đến Đức,
+
+139
+00:06:41,248 --> 00:06:43,633
+đến Hy Lạp hoặc đâu đó ở Đông Âu.
+
+140
+00:06:43,993 --> 00:06:45,887
+Đức đã đưa ra cáo buộc riêng.
+
+141
+00:06:45,887 --> 00:06:46,778
+Bulgaria cũng vậy.
+
+142
+00:06:46,778 --> 00:06:49,842
+Cả hai vụ án đều đang chờ một bị cáo không có mặt.
+
+143
+00:06:50,202 --> 00:06:51,659
+Có một giả thuyết đen tối hơn.
+
+144
+00:06:51,659 --> 00:06:57,793
+Năm 2023, một cơ quan báo chí điều tra Bulgaria công bố tài liệu cảnh sát cho rằng cô ta đã bị giết năm 2018.
+
+145
+00:06:58,153 --> 00:06:59,879
+Nhưng các tài liệu không có chữ ký.
+
+146
+00:06:59,879 --> 00:07:01,606
+Nguồn tin được cho là đang say rượu.
+
+147
+00:07:01,606 --> 00:07:03,710
+Và chưa cơ quan chức năng nào từng xác nhận.
+
+148
+00:07:04,070 --> 00:07:07,637
+Tính đến thời điểm video này, FBI vẫn truy nã cô ta.
+
+149
+00:07:07,637 --> 00:07:10,244
+Còn sống, theo pháp luật.
+
+150
+00:07:10,604 --> 00:07:13,377
+Có thể cô ta đang sống đâu đó dưới một cái tên mới.
+
+151
+00:07:13,377 --> 00:07:15,366
+Có thể cô ta đã không còn. Không ai biết.
+
+152
+00:07:15,726 --> 00:07:19,140
+Và dù cô ta ở đâu, những tỷ đô la biến mất cũng đang ở đâu đó.
+
+153
+00:07:22,240 --> 00:07:24,276
+Vậy, tính đến cuối tháng 12.
+
+154
+00:07:24,276 --> 00:07:25,905
+Hơn $4 tỷ đổ vào.
+
+155
+00:07:26,265 --> 00:07:28,364
+Khoảng $1 tỷ được lần ra tại tòa.
+
+156
+00:07:28,364 --> 00:07:31,062
+Khoảng $50 triệu đang trên đường về với nạn nhân.
+
+157
+00:07:31,422 --> 00:07:32,819
+Đối tác của cô ta, luật sư,
+
+158
+00:07:32,819 --> 00:07:36,137
+bạn trai cũ và trưởng bộ phận tuân thủ, tất cả đều bị kết án.
+
+159
+00:07:36,137 --> 00:07:37,185
+Em trai cô ta, tự do.
+
+160
+00:07:37,185 --> 00:07:39,921
+Còn nhà sáng lập, mất tích hơn 9 năm.
+
+161
+00:07:40,281 --> 00:07:41,675
+Và một email từ năm 2014,
+
+162
+00:07:41,675 --> 00:07:45,312
+đã vạch ra kế hoạch trước khi đồng tiền đầu tiên được bán.
+
+163
+00:07:45,672 --> 00:07:48,070
+Lấy tiền. Chạy. Đổ lỗi cho người khác.
+
+164
+00:07:48,430 --> 00:07:51,932
+Chín năm sau, chỉ một phần của kế hoạch đó là chắc chắn.
+
+165
+00:07:51,932 --> 00:07:52,461
+Cô ta đã chạy.
+
+166
+00:07:52,821 --> 00:07:53,954
+Đây là Siphon Files.
+
+167
+00:07:53,954 --> 00:07:56,974
+Mọi khẳng định trong video này đều có nguồn trong phần mô tả.

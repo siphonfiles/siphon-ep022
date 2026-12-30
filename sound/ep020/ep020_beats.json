@@ -1,0 +1,578 @@
+[
+ {
+  "id": "t1",
+  "kind": "vo",
+  "text": "In twenty fourteen, a superyacht changed hands. Ninety metres long. A pool, a cinema, a helicopter pad.",
+  "src": "S5"
+ },
+ {
+  "id": "t2",
+  "kind": "vo",
+  "text": "It cost about two hundred and fifty million dollars. And according to American prosecutors, the money for it came out of a fund meant to build a country.",
+  "src": "S3, S5"
+ },
+ {
+  "id": "t3",
+  "kind": "vo",
+  "text": "Five years later, the yacht was seized off the coast of Bali. It was sold for half of what it cost.",
+  "src": "S5"
+ },
+ {
+  "id": "t4",
+  "kind": "vo",
+  "text": "It became one small piece of the largest case the American Justice Department has ever brought to seize stolen money.",
+  "src": "S1, S3"
+ },
+ {
+  "id": "t5",
+  "kind": "vo",
+  "text": "More than four and a half billion dollars, taken from a Malaysian state fund called one M D B.",
+  "src": "S2"
+ },
+ {
+  "id": "t6",
+  "kind": "vo",
+  "text": "The bill for that money is still being paid today. By Malaysian taxpayers. Until twenty thirty-nine.",
+  "src": "S10"
+ },
+ {
+  "id": "t6b",
+  "kind": "vo",
+  "text": "And the man accused of planning it has never spent a single day on trial.",
+  "src": "S13"
+ },
+ {
+  "id": "t7",
+  "kind": "vo",
+  "text": "This is where the money went.",
+  "src": null
+ },
+ {
+  "id": "c0",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "WHERE DID 1MDB'S $4.5 BILLION GO?"
+ },
+ {
+  "id": "c1",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "1 \u00b7 THE FUND"
+ },
+ {
+  "id": "a1",
+  "kind": "vo",
+  "text": "One M D B was created in two thousand and nine, by the Malaysian government.",
+  "src": "S1"
+ },
+ {
+  "id": "a2",
+  "kind": "vo",
+  "text": "The idea sounded sensible. Borrow money, invest it, and use the profits to build power plants, property and jobs.",
+  "src": "S1, S2"
+ },
+ {
+  "id": "a3",
+  "kind": "vo",
+  "text": "It was a state fund. Which meant that if it failed, the government, and the public, would be left holding its debts.",
+  "src": "S10"
+ },
+ {
+  "id": "a4",
+  "kind": "vo",
+  "text": "Around it, from the very start, was a young businessman with no official role at all. His name was Jho Low.",
+  "src": "S1, S13"
+ },
+ {
+  "id": "a5",
+  "kind": "vo",
+  "text": "He was in his late twenties, and he was famous for his parties.",
+  "src": "S13"
+ },
+ {
+  "id": "a6",
+  "kind": "vo",
+  "text": "The American government says he was the hidden hand behind the fund's biggest deals. He has always denied any wrongdoing.",
+  "src": "S1, S13"
+ },
+ {
+  "id": "a7",
+  "kind": "vo",
+  "text": "And a Malaysian court would later find that he managed the prime minister's affairs at the fund, and even his bank accounts.",
+  "src": "S9"
+ },
+ {
+  "id": "a8",
+  "kind": "vo",
+  "text": "According to the American complaints, the money left in three big waves. Each one through a different door.",
+  "src": "S1"
+ },
+ {
+  "id": "c2",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "2 \u00b7 THE FIRST DOOR"
+ },
+ {
+  "id": "b1",
+  "kind": "vo",
+  "text": "The first door opened in September two thousand and nine. Just months after the fund was born.",
+  "src": "S1"
+ },
+ {
+  "id": "b2",
+  "kind": "vo",
+  "text": "One M D B agreed to invest a billion dollars in a joint venture with an oil company, Petro Saudi.",
+  "src": "S1"
+ },
+ {
+  "id": "b3",
+  "kind": "vo",
+  "text": "It was told to send most of the money to a Swiss bank account, in the name of a company called Good Star.",
+  "src": "S1"
+ },
+ {
+  "id": "b4",
+  "kind": "vo",
+  "text": "Fund officials told the banks that Good Star belonged to the joint venture.",
+  "src": "S1"
+ },
+ {
+  "id": "b5",
+  "kind": "vo",
+  "text": "It didn't, according to the Justice Department. The account belonged to Jho Low.",
+  "src": "S1"
+ },
+ {
+  "id": "b6",
+  "kind": "vo",
+  "text": "Between two thousand and nine and two thousand and eleven, more than a billion dollars went through that one door.",
+  "src": "S1"
+ },
+ {
+  "id": "b7",
+  "kind": "vo",
+  "text": "Over four hundred million of it flowed on, into the United States.",
+  "src": "S1"
+ },
+ {
+  "id": "b8",
+  "kind": "vo",
+  "text": "So within two years, a fund created to build power plants had sent a billion dollars to an account its own officials had misdescribed.",
+  "src": "S1"
+ },
+ {
+  "id": "b9",
+  "kind": "vo",
+  "text": "And in America, the spending began.",
+  "src": "S3"
+ },
+ {
+  "id": "c3",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "3 \u00b7 THE FAKE NAME"
+ },
+ {
+  "id": "k1",
+  "kind": "vo",
+  "text": "The second door was cleverer. It needed a name that nobody would question.",
+  "src": "S1"
+ },
+ {
+  "id": "k1b",
+  "kind": "vo",
+  "text": "First, a word on how the fund got its money. It sold bonds. A bond is simply a loan from investors, paid back later, with interest.",
+  "src": "S2"
+ },
+ {
+  "id": "k2",
+  "kind": "vo",
+  "text": "In twenty twelve, the fund raised billions through two bond sales, arranged by the American bank Goldman Sachs.",
+  "src": "S1, S6"
+ },
+ {
+  "id": "k3",
+  "kind": "vo",
+  "text": "Almost immediately, about one point three seven billion dollars left again.",
+  "src": "S1"
+ },
+ {
+  "id": "k4",
+  "kind": "vo",
+  "text": "This time it went to a company in the British Virgin Islands, called Aabar Investments P J S Limited.",
+  "src": "S1"
+ },
+ {
+  "id": "k5",
+  "kind": "vo",
+  "text": "The name was almost identical to a real company. Aabar, a respected investment firm from Abu Dhabi.",
+  "src": "S1"
+ },
+ {
+  "id": "k6",
+  "kind": "vo",
+  "text": "The real Aabar was guaranteeing the bonds. So a payment to Aabar looked completely normal.",
+  "src": "S1"
+ },
+ {
+  "id": "k7",
+  "kind": "vo",
+  "text": "But prosecutors say the copy had nothing to do with the original. Same name. Different owners.",
+  "src": "S1"
+ },
+ {
+  "id": "k8",
+  "kind": "vo",
+  "text": "More than forty percent of the money raised from those bonds went through that fake name.",
+  "src": "S1"
+ },
+ {
+  "id": "k9",
+  "kind": "vo",
+  "text": "And then, in twenty thirteen, came the third door.",
+  "src": "S1"
+ },
+ {
+  "id": "k10",
+  "kind": "vo",
+  "text": "Another bond sale. And this time, according to the complaints, six hundred and eighty-one million dollars landed in the personal bank account of Malaysian Official One.",
+  "src": "S1"
+ },
+ {
+  "id": "k11",
+  "kind": "vo",
+  "text": "The complaints described him as a high-ranking official with authority over the fund. In Malaysia, it was the prime minister's account. Najib Razak.",
+  "src": "S1, S8"
+ },
+ {
+  "id": "k12",
+  "kind": "vo",
+  "text": "Najib said he believed the money was a donation from Saudi Arabia.",
+  "src": "S8"
+ },
+ {
+  "id": "c4",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "4 \u00b7 THE SHOPPING LIST"
+ },
+ {
+  "id": "d1",
+  "kind": "vo",
+  "text": "So where did the money actually go? The Justice Department wrote it down, item by item.",
+  "src": "S3"
+ },
+ {
+  "id": "d2",
+  "kind": "vo",
+  "text": "A mansion in Beverly Hills. An apartment in New York. A house in London.",
+  "src": "S3"
+ },
+ {
+  "id": "d3",
+  "kind": "vo",
+  "text": "A share in a boutique hotel in Beverly Hills.",
+  "src": "S4"
+ },
+ {
+  "id": "d4",
+  "kind": "vo",
+  "text": "Paintings by Van Gogh, Monet, Picasso and Basquiat.",
+  "src": "S3"
+ },
+ {
+  "id": "d5",
+  "kind": "vo",
+  "text": "Diamond jewellery worth millions.",
+  "src": "S3"
+ },
+ {
+  "id": "d5b",
+  "kind": "vo",
+  "text": "Chartered private jets. Lavish parties, prosecutors say.",
+  "src": "S7"
+ },
+ {
+  "id": "d6",
+  "kind": "vo",
+  "text": "Nights in casinos.",
+  "src": "S3"
+ },
+ {
+  "id": "d7",
+  "kind": "vo",
+  "text": "And a Hollywood film. The Wolf of Wall Street.",
+  "src": "S3"
+ },
+ {
+  "id": "d8",
+  "kind": "vo",
+  "text": "A film about a fraudster, paid for, prosecutors say, with stolen money.",
+  "src": "S3"
+ },
+ {
+  "id": "d9",
+  "kind": "vo",
+  "text": "And of course, the yacht. Equanimity.",
+  "src": "S5"
+ },
+ {
+  "id": "d10",
+  "kind": "vo",
+  "text": "In the complaints, page after page lists the transfers. Swiss accounts. Singapore accounts. Shell companies with empty offices.",
+  "src": "S1, S3"
+ },
+ {
+  "id": "d11",
+  "kind": "vo",
+  "text": "And the Malaysian public was told the fund was doing just fine.",
+  "src": "S2"
+ },
+ {
+  "id": "c5",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "5 \u00b7 THE BANKERS"
+ },
+ {
+  "id": "e1",
+  "kind": "vo",
+  "text": "Moving that much money needed help. And some of that help came from inside one of the biggest banks in the world.",
+  "src": "S6, S7"
+ },
+ {
+  "id": "e2",
+  "kind": "vo",
+  "text": "Goldman Sachs earned about six hundred million dollars in fees, for arranging bonds worth six and a half billion.",
+  "src": "S2, S6"
+ },
+ {
+  "id": "e3",
+  "kind": "vo",
+  "text": "Two of its senior bankers were later convicted. Tim Leissner and Roger Ng.",
+  "src": "S7"
+ },
+ {
+  "id": "e4",
+  "kind": "vo",
+  "text": "Prosecutors said more than one point six billion dollars in bribes went to officials in Malaysia and Abu Dhabi, to win the business.",
+  "src": "S6"
+ },
+ {
+  "id": "e4b",
+  "kind": "vo",
+  "text": "Inside the bank, the bond deals had code names. Project Magnolia. Project Maximus. Project Catalyze.",
+  "src": "S7"
+ },
+ {
+  "id": "e5",
+  "kind": "vo",
+  "text": "Leissner pleaded guilty, and testified against his colleague. Prosecutors say he made about seventy-three million dollars from the scheme.",
+  "src": "S7"
+ },
+ {
+  "id": "e6",
+  "kind": "vo",
+  "text": "Roger Ng went to trial. A jury found him guilty. Ten years in prison.",
+  "src": "S7"
+ },
+ {
+  "id": "e7",
+  "kind": "vo",
+  "text": "Leissner, the cooperator, got two.",
+  "src": "S7"
+ },
+ {
+  "id": "e8",
+  "kind": "vo",
+  "text": "Goldman itself paid more than two point nine billion dollars in America, and its Malaysian unit pleaded guilty.",
+  "src": "S6"
+ },
+ {
+  "id": "e8b",
+  "kind": "vo",
+  "text": "The bank also clawed back about a hundred and seventy-four million dollars in pay from its own executives.",
+  "src": "S7"
+ },
+ {
+  "id": "e9",
+  "kind": "vo",
+  "text": "It also agreed a separate deal with Malaysia. Two and a half billion in cash.",
+  "src": "S6"
+ },
+ {
+  "id": "e10",
+  "kind": "vo",
+  "text": "And Jho Low? Charged in America in twenty eighteen. Charged in Malaysia too.",
+  "src": "S13"
+ },
+ {
+  "id": "e11",
+  "kind": "vo",
+  "text": "He has never stood trial. He denies everything. And nobody can say publicly where he is.",
+  "src": "S13"
+ },
+ {
+  "id": "c6",
+  "kind": "card",
+  "dur": 1.8,
+  "text": "6 \u00b7 WHO PAYS"
+ },
+ {
+  "id": "h1",
+  "kind": "vo",
+  "text": "In twenty eighteen, as the scandal grew, Najib's government lost the election.",
+  "src": "S8"
+ },
+ {
+  "id": "h2",
+  "kind": "vo",
+  "text": "Najib was convicted in a first case in twenty twenty. Twelve years, later cut in half.",
+  "src": "S8"
+ },
+ {
+  "id": "h3",
+  "kind": "vo",
+  "text": "Then, on the twenty-sixth of December twenty twenty-five, the main one M D B verdict. Guilty on all twenty-five charges.",
+  "src": "S8"
+ },
+ {
+  "id": "h4",
+  "kind": "vo",
+  "text": "Fifteen more years in prison. And a fine of eleven point four billion ringgit. About two point eight billion dollars.",
+  "src": "S8"
+ },
+ {
+  "id": "h5",
+  "kind": "vo",
+  "text": "He is appealing. That appeal is still pending.",
+  "src": "S8"
+ },
+ {
+  "id": "h6",
+  "kind": "vo",
+  "text": "Meanwhile, the money hunt continued around the world. The yacht. The paintings. The houses. The film rights.",
+  "src": "S3, S4, S5"
+ },
+ {
+  "id": "h6b",
+  "kind": "vo",
+  "text": "In twenty nineteen, Jho Low and his family agreed to give up more than seven hundred million dollars in assets, in America, Britain and Switzerland. Without admitting guilt.",
+  "src": "S4"
+ },
+ {
+  "id": "h7",
+  "kind": "vo",
+  "text": "The Americans alone have returned, or helped return, about one point four billion dollars.",
+  "src": "S14"
+ },
+ {
+  "id": "h8",
+  "kind": "vo",
+  "text": "In total, Malaysia says it has recovered thirty-one point three billion ringgit. Roughly seven billion dollars.",
+  "src": "S6, S10"
+ },
+ {
+  "id": "h9",
+  "kind": "vo",
+  "text": "That sounds like a happy ending. It isn't.",
+  "src": "S10"
+ },
+ {
+  "id": "h10",
+  "kind": "vo",
+  "text": "Because one M D B had borrowed the money. And borrowed money comes with interest.",
+  "src": "S10"
+ },
+ {
+  "id": "h11",
+  "kind": "vo",
+  "text": "The government's bill for the fund's debts is fifty-one point four billion ringgit. It has already paid forty-two and a half.",
+  "src": "S10"
+ },
+ {
+  "id": "h12",
+  "kind": "vo",
+  "text": "Even after everything recovered so far, the public is still left with about twenty billion ringgit.",
+  "src": "S10"
+ },
+ {
+  "id": "h12b",
+  "kind": "vo",
+  "text": "As Malaysia's finance ministry put it, recovering assets does not give back the interest the public has already paid.",
+  "src": "S10"
+ },
+ {
+  "id": "h13",
+  "kind": "vo",
+  "text": "And the last payments are due in twenty thirty-nine.",
+  "src": "S10"
+ },
+ {
+  "id": "h14",
+  "kind": "vo",
+  "text": "In October, a court gave the fund a new chance to go after Jho Low and his father. For three point seven eight billion dollars.",
+  "src": "S11"
+ },
+ {
+  "id": "h15",
+  "kind": "vo",
+  "text": "Neither of them was in court. Neither of them sent a lawyer.",
+  "src": "S11"
+ },
+ {
+  "id": "c7a",
+  "kind": "card",
+  "dur": 2.4,
+  "text": "STATUS \u00b7 30 DECEMBER 2026"
+ },
+ {
+  "id": "f1",
+  "kind": "vo",
+  "text": "So, as of the end of December. More than four and a half billion dollars out of the fund.",
+  "src": "S2"
+ },
+ {
+  "id": "f2",
+  "kind": "vo",
+  "text": "Three doors. Good Star. A fake Aabar. A personal bank account.",
+  "src": "S1"
+ },
+ {
+  "id": "f3",
+  "kind": "vo",
+  "text": "A former prime minister in prison, appealing. Two bankers sentenced. A bank fined billions.",
+  "src": "S6, S7, S8"
+ },
+ {
+  "id": "f4",
+  "kind": "vo",
+  "text": "And the man at the centre of it all, charged, never tried, and still nowhere to be found.",
+  "src": "S13"
+ },
+ {
+  "id": "f5",
+  "kind": "vo",
+  "text": "The yacht that started this story now belongs to a casino company.",
+  "src": "S5"
+ },
+ {
+  "id": "f6",
+  "kind": "vo",
+  "text": "And every year until twenty thirty-nine, Malaysian taxpayers keep paying for the fund.",
+  "src": "S10"
+ },
+ {
+  "id": "f7",
+  "kind": "vo",
+  "text": "This is Siphon Files. Every claim in this video is sourced in the description.",
+  "src": null
+ },
+ {
+  "id": "c7",
+  "kind": "card",
+  "dur": 3.0,
+  "text": "SOURCES IN THE DESCRIPTION"
+ }
+]

@@ -1,0 +1,200 @@
+{
+ "a1_old_computer_2009": [
+  1674,
+  338,
+  70,
+  "slow"
+ ],
+ "a3_coins_falling_chute": [
+  820,
+  1009,
+  112,
+  "flicker"
+ ],
+ "a4_printout_pattern": [
+  1607,
+  68,
+  168,
+  "flicker"
+ ],
+ "a8_envelope_ten": [
+  886,
+  757,
+  70,
+  "slow"
+ ],
+ "a9_pile_untouched": [
+  809,
+  907,
+  95,
+  "flicker"
+ ],
+ "b2_floppy_disk": [
+  1398,
+  91,
+  220,
+  "flicker"
+ ],
+ "b5_dust_keyboard": [
+  632,
+  78,
+  210,
+  "flicker"
+ ],
+ "b6_blank_frame": [
+  919,
+  183,
+  84,
+  "slow"
+ ],
+ "b7_three_keys": [
+  1630,
+  101,
+  96,
+  "flicker"
+ ],
+ "b8_fog_window": [
+  519,
+  210,
+  93,
+  "flicker"
+ ],
+ "d11_lights_coming_on": [
+  1154,
+  1019,
+  70,
+  "slow"
+ ],
+ "d1_lost_and_found": [
+  879,
+  17,
+  127,
+  "flicker"
+ ],
+ "d5_wallet_on_train": [
+  1196,
+  77,
+  145,
+  "flicker"
+ ],
+ "d6_police_desk": [
+  511,
+  703,
+  70,
+  "slow"
+ ],
+ "e11_whiteboard_room": [
+  129,
+  509,
+  70,
+  "slow"
+ ],
+ "e4_glass_safe": [
+  757,
+  280,
+  107,
+  "flicker"
+ ],
+ "e6_podcast_studio": [
+  448,
+  213,
+  220,
+  "flicker"
+ ],
+ "e7_ice_coins": [
+  649,
+  684,
+  105,
+  "flicker"
+ ],
+ "e8_crack_in_ground": [
+  523,
+  42,
+  70,
+  "slow"
+ ],
+ "e9_balance_ice_fire": [
+  1462,
+  625,
+  70,
+  "slow"
+ ],
+ "f3_two_doors": [
+  109,
+  319,
+  70,
+  "slow"
+ ],
+ "f6_glass_vault_final": [
+  678,
+  253,
+  77,
+  "slow"
+ ],
+ "h6_laptop_night_post": [
+  483,
+  162,
+  71,
+  "slow"
+ ],
+ "h9_door_ajar_light": [
+  767,
+  365,
+  220,
+  "flicker"
+ ],
+ "k10_forged_documents": [
+  1281,
+  100,
+  220,
+  "flicker"
+ ],
+ "k1b_lineup_wall_empty": [
+  778,
+  71,
+  220,
+  "flicker"
+ ],
+ "k3_cards_on_table": [
+  1063,
+  27,
+  78,
+  "slow"
+ ],
+ "k4_two_candles": [
+  917,
+  626,
+  75,
+  "slow"
+ ],
+ "k5_newspaper_stack": [
+  1054,
+  69,
+  70,
+  "slow"
+ ],
+ "t2_old_coin_dust": [
+  1031,
+  683,
+  70,
+  "slow"
+ ],
+ "t4_label_peeled": [
+  550,
+  190,
+  70,
+  "slow"
+ ],
+ "t6_vault_gold_coins": [
+  976,
+  616,
+  130,
+  "flicker"
+ ],
+ "t7_glass_vault": [
+  981,
+  741,
+  128,
+  "flicker"
+ ]
+}
