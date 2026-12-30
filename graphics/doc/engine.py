@@ -318,6 +318,20 @@ elif THEME == "ep021":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep022 (Chen Zhi / 127,271 BTC): wine-black night, cold jade accent (the key), red only for force;
+# backdrop: a faint key outline on the right whose teeth are "guessed" one by one, then reset.
+elif THEME == "ep022":
+    BG = (0x0F / 255, 0x0A / 255, 0x0E / 255)
+    AMBER = (0x4F / 255, 0xD1 / 255, 0xB0 / 255)
+    INK = (0xF0 / 255, 0xEC / 255, 0xEE / 255)
+    GREY = (0x9E / 255, 0x93 / 255, 0x9A / 255)
+    DIM = (0x1C / 255, 0x13 / 255, 0x19 / 255)
+    RED = (0xE5 / 255, 0x48 / 255, 0x4A / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -1127,6 +1141,35 @@ def backdrop_blocks(ctx, t):
         ctx.stroke()
     ctx.restore()
 
+def backdrop_key(ctx, t):
+    """ep022 backdrop: a faint key outline on the right; its teeth are tried one by one (guessed), the right
+    one lights up in jade, then the cycle resets — the weak key being guessed."""
+    ctx.save()
+    cx, cy = W - 430, 560
+    a0 = 0.045
+    ctx.set_line_width(1.6)
+    ctx.set_source_rgba(INK[0], INK[1], INK[2], a0)
+    ctx.arc(cx, cy, 120, 0, 2 * math.pi)
+    ctx.stroke()
+    ctx.arc(cx, cy, 52, 0, 2 * math.pi)
+    ctx.stroke()
+    ctx.rectangle(cx + 120, cy - 22, 520, 44)
+    ctx.stroke()
+    cyc = 14.0
+    ph = (t % cyc) / cyc
+    for i in range(7):
+        x = cx + 220 + i * 62
+        on = ph * 9 > i + 1
+        h = 30 + 26 * ((i * 37) % 3)
+        if on:
+            ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.10)
+        else:
+            flick = 0.5 + 0.5 * math.sin(t * 7 + i * 1.3)
+            ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.02 + 0.03 * flick * (ph * 9 > i))
+        ctx.rectangle(x, cy + 22, 40, h)
+        ctx.fill()
+    ctx.restore()
+
 def backdrop_keypad(ctx, t):
     """ep018 backdrop: a faint 3x4 keypad on the right, a dispenser slot whose light breathes, notes sliding out."""
     ctx.save()
@@ -1252,6 +1295,8 @@ def _render_frame(i):
         backdrop_doors(ctx, t)
     elif THEME == "ep021":
         backdrop_blocks(ctx, t)
+    elif THEME == "ep022":
+        backdrop_key(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
