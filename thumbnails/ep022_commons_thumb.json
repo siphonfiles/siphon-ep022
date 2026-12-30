@@ -1,0 +1,12 @@
+{
+ "photo": "assets/commons/pam_bondi_doj_2025.jpg",
+ "pre": [1030, 0, 1920, 1280],
+ "pw": 760, "px": 520, "feather": 200,
+ "focus": [0.5, 0.33],
+ "side": "left",
+ "dark": [700, 420],
+ "maxw": 600,
+ "y": 70,
+ "bright": 1.03,
+ "lines": [["$15 BILLION", "Y", 150], ["IN BITCOIN.", "W", 120], ["WHO HAS", "W", 120], ["THE KEYS?", "R", 130]]
+}

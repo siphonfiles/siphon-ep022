@@ -1,4 +1,4 @@
-name: render ep022 Satoshi (CPU, parallel parts)
+name: render ep022 Chen Zhi (CPU, parallel parts)
 
 # Episode 012 documentary montage in GitHub Actions: parts in parallel -> concat + sound -> Release.
 # scale=1 -> 1920x1080 (preview, ~4x fewer pixels than 4K); scale=2 -> 3840x2160 (final).
